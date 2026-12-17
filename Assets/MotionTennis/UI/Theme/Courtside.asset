@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5b0c426b6059540459ba51a05f4844c4, type: 3}
+  m_Name: Courtside
+  m_EditorClassIdentifier: MotionTennis.Presentation::MotionTennis.Presentation.MotionTennisTheme
+  Ink: {r: 0.078431375, g: 0.18431373, b: 0.22745098, a: 1}
+  Paper: {r: 0.9647059, g: 0.9529412, b: 0.92156863, a: 1}
+  Surface: {r: 1, g: 0.99607843, b: 0.98039216, a: 1}
+  MutedInk: {r: 0.32156864, g: 0.3882353, b: 0.41960785, a: 1}
+  Border: {r: 0.8352941, g: 0.85882354, b: 0.8392157, a: 1}
+  TeamA: {r: 0.21568628, g: 0.6666667, b: 0.64705884, a: 1}
+  TeamB: {r: 0.93333334, g: 0.6117647, b: 0.50980395, a: 1}
+  Primary: {r: 0.8784314, g: 0.9372549, b: 0.34509805, a: 1}
+  Ready: {r: 0.11372549, g: 0.44705883, b: 0.32941177, a: 1}
+  Error: {r: 0.67058825, g: 0.22352941, b: 0.23921569, a: 1}
+  Font: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  ReferenceResolution: {x: 1920, y: 1080}
+  BodySize: 30
+  TitleSize: 48
+  SupportingSize: 24

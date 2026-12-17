@@ -1,0 +1,106 @@
+{
+  "status": "generated_assets_unity_acceptance_pending",
+  "blender": "5.3.0",
+  "assets": [
+    {
+      "name": "RacketTeal",
+      "triangles": 2112,
+      "materials": 1,
+      "nominalBallRadiusM": null,
+      "gripPivotM": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "RacketCoral",
+      "triangles": 2112,
+      "materials": 1,
+      "nominalBallRadiusM": null,
+      "gripPivotM": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "RacketProxy",
+      "triangles": 320,
+      "materials": 1,
+      "nominalBallRadiusM": null,
+      "gripPivotM": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "TennisBall",
+      "triangles": 1472,
+      "materials": 1,
+      "nominalBallRadiusM": 0.0335,
+      "gripPivotM": null
+    },
+    {
+      "name": "BallProxy",
+      "triangles": 384,
+      "materials": 1,
+      "nominalBallRadiusM": 0.0335,
+      "gripPivotM": null
+    }
+  ],
+  "units": "metres; Unity target +X right, +Y face normal/up, +Z shaft forward; grip at origin",
+  "sourceFrame": "Blender +X right, +Z up, +Y forward; reflected Unity design coordinates (x,z,y)",
+  "fbx": {
+    "forward": "-Z",
+    "up": "Y",
+    "globalScale": 1,
+    "applyUnitScale": true,
+    "embeddedAtlas": true
+  },
+  "mountOffsets": {
+    "leftPositionM": [
+      0,
+      0,
+      0
+    ],
+    "rightPositionM": [
+      0,
+      0,
+      0
+    ],
+    "leftEulerDegrees": [
+      0,
+      0,
+      0
+    ],
+    "rightEulerDegrees": [
+      0,
+      0,
+      0
+    ],
+    "assetFacingCorrection": "Derived as a proper rotation from named FBX basis probes before applying these offsets"
+  },
+  "faceCenterM": [
+    0,
+    0,
+    0.43
+  ],
+  "ballNominalRadiusM": 0.0335,
+  "collisionGeometry": "Not defined; production collision belongs to the Pi contract",
+  "atlas": {
+    "resolution": [
+      1024,
+      1024
+    ],
+    "islands": 107,
+    "strings": "opaque bed plus five coarse strips; no transparent/tiny-cylinder lattice"
+  },
+  "verified": {
+    "unityImport": false,
+    "leftRightAttachment": false,
+    "twoCameraReadability": false,
+    "effectRendering": false
+  }
+}

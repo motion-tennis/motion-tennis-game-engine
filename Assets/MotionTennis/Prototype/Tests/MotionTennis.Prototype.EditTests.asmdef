@@ -1,0 +1,7 @@
+{
+  "name": "MotionTennis.Prototype.EditTests",
+  "rootNamespace": "MotionTennis.Presentation.Tests",
+  "references": ["MotionTennis.Presentation"],
+  "includePlatforms": ["Editor"],
+  "optionalUnityReferences": ["TestAssemblies"]
+}

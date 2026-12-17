@@ -1,0 +1,57 @@
+# Approximate DCC diffuse palette; native URP materials are the rendering reference.
+newmtl CourtTeal
+Kd 0.219608 0.560784 0.568627
+Ks 0 0 0
+Ns 1
+d 1
+
+newmtl WarmLines
+Kd 1 0.996078 0.980392
+Ks 0 0 0
+Ns 1
+d 1
+
+newmtl Runoff
+Kd 0.156863 0.431373 0.45098
+Ks 0 0 0
+Ns 1
+d 1
+
+newmtl Grass
+Kd 0.568627 0.682353 0.552941
+Ks 0 0 0
+Ns 1
+d 1
+
+newmtl NetGrid
+Kd 0.14902 0.247059 0.278431
+Ks 0 0 0
+Ns 1
+d 1
+map_Kd ../Textures/NetGrid_1024.png
+map_d -imfchan a ../Textures/NetGrid_1024.png
+
+newmtl InkMetal
+Kd 0.14902 0.247059 0.278431
+Ks 0 0 0
+Ns 1
+d 1
+
+newmtl WarmWood
+Kd 0.709804 0.54902 0.396078
+Ks 0 0 0
+Ns 1
+d 1
+
+newmtl Leaves
+Kd 0.423529 0.596078 0.478431
+Ks 0 0 0
+Ns 1
+d 1
+
+newmtl LeavesLight
+Kd 0.545098 0.694118 0.545098
+Ks 0 0 0
+Ns 1
+d 1
+

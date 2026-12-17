@@ -1,0 +1,233 @@
+syntax = "proto3";
+package motion.unity.v04;
+option csharp_namespace = "MotionTennis.Protocol.V04";
+
+// Reviewable Pi/Unity successor, not a deployed protocol. See docs/pi-unity-v04.md.
+// uint64 values are at most 2^56-1. Session/run IDs are 16 bytes, SHA-256 values 32.
+message Envelope {
+  uint32 major = 1; // 0, including its omitted proto3 default representation.
+  uint32 minor = 2; // 4; reject other versions.
+  uint32 sender_id = 3; // Provisioned nonzero Pi or Unity node ID.
+  bytes sender_session_id = 4; // Sender process/boot session, exactly 16 bytes.
+  uint64 message_seq = 5; // Strictly increasing per sender session and channel, starting at 1.
+  uint64 sent_time_us = 6; // Native sender monotonic microseconds, not UTC or remote time.
+  uint32 clock_id = 7; // Sender monotonic clock identity, nonzero.
+  bytes run_id = 8; // Experiment/run ID, exactly 16 bytes, shared by both peers.
+  bytes game_session_id = 9; // Unity-created 16-byte game ID; empty only in Hello.
+  oneof body {
+    Hello hello = 20;
+    HelloResult hello_result = 21;
+    MatchSetup match_setup = 22;
+    CommandResult command_result = 23;
+    ControlCommand control_command = 24;
+    ClockRequest clock_request = 25;
+    ClockResponse clock_response = 26;
+    ClockMap clock_map = 27;
+    Heartbeat heartbeat = 28;
+    DeviceStatus device_status = 29;
+    RacketBatch racket_batch = 30;
+    ResultBatch result_batch = 31;
+    ProtocolError protocol_error = 32;
+  }
+}
+
+enum Role { ROLE_UNSPECIFIED = 0; ROLE_PI = 1; ROLE_UNITY = 2; }
+enum NodeState { NODE_UNSPECIFIED = 0; NODE_CONNECTING = 1; NODE_PAIRING = 2; NODE_READY = 3; NODE_SUSPENDED = 4; NODE_FAULT = 5; }
+enum Hand { HAND_UNSPECIFIED = 0; HAND_RIGHT = 1; HAND_LEFT = 2; }
+enum ErrorCode {
+  ERROR_NONE = 0; ERROR_VERSION = 1; ERROR_HASH = 2; ERROR_ROLE = 3;
+  ERROR_SESSION = 4; ERROR_MESSAGE = 5; ERROR_ORDER = 6; ERROR_BINDING = 7;
+  ERROR_STALE = 8; ERROR_OVERLOAD = 9; ERROR_CLOCK = 10; ERROR_NOT_READY = 11;
+  ERROR_CHANGED_DUPLICATE = 12; ERROR_COMMAND = 13; ERROR_CAMERA = 14; ERROR_CONTROLLER = 15;
+}
+enum CommandKind { COMMAND_UNSPECIFIED = 0; COMMAND_SETUP = 1; COMMAND_CONTROL = 2; }
+enum ControlOperation { CONTROL_UNSPECIFIED = 0; CONTROL_PAUSE = 1; CONTROL_RESUME = 2; CONTROL_RESET_INPUTS = 3; CONTROL_RECALIBRATE = 4; }
+enum InputQuality { QUALITY_UNSPECIFIED = 0; QUALITY_VALID = 1; QUALITY_TRACKING_UNAVAILABLE = 2; QUALITY_STALE = 3; QUALITY_CLOCK_INVALID = 4; QUALITY_CALIBRATION_INVALID = 5; QUALITY_SENSOR_FAULT = 6; }
+enum GestureKind { GESTURE_NONE = 0; GESTURE_TOSS = 1; GESTURE_OVERHEAD = 2; }
+enum InputDisposition { INPUT_UNSPECIFIED = 0; INPUT_NO_CONTACT = 1; INPUT_HIT = 2; INPUT_COMPLETED_MISS = 3; INPUT_INVALID = 4; INPUT_STALE = 5; INPUT_WRONG_BINDING = 6; INPUT_PAUSED = 7; INPUT_OVERLOADED = 8; }
+enum ServeDisposition { SERVE_NONE = 0; SERVE_TOSS_ACCEPTED = 1; SERVE_OVERHEAD_ACCEPTED = 2; SERVE_IGNORED_PHASE = 3; SERVE_WRONG_SERVER = 4; SERVE_STALE = 5; SERVE_DUPLICATE = 6; SERVE_INVALID = 7; }
+enum CueKind { CUE_NONE = 0; CUE_HIT = 1; CUE_MISS = 2; CUE_FAULT = 3; }
+
+message Hello {
+  Role role = 1; // Actual sender role, Pi for the initial request.
+  bytes schema_sha256 = 2; // SHA-256 of exact LF pi_unity_v04.proto bytes.
+  bytes profile_sha256 = 3; // SHA-256 of exact LF pi-unity-v04-profile.json bytes.
+  uint32 input_hz = 4; // 200 per controller, as defined by the profile.
+  uint32 data_port = 5; // Unity TCP data listener, 41010.
+}
+message HelloResult {
+  bool accepted = 1; // True only when version, role, run and both hashes match.
+  ErrorCode code = 2; // ERROR_NONE on acceptance.
+  string reason = 3; // Human-readable detail, at most 128 UTF-8 bytes.
+  Role role = 4; // ROLE_UNITY.
+  bytes schema_sha256 = 5; // Unity's exact schema hash, 32 bytes.
+  bytes profile_sha256 = 6; // Unity's exact profile hash, 32 bytes.
+}
+message PlayerBinding {
+  uint32 player_slot = 1; // 1=A1, 2=A2, 3=B1, 4=B2, stable through end changes.
+  uint32 controller_id = 2; // Provisioned ESP32 ID.
+  bytes controller_session_id = 3; // Current ESP32 boot session, 16 bytes.
+  bytes tracking_session_id = 4; // Current tracker session, 16 bytes.
+  uint32 person_id = 5; // Person ID within that tracker session.
+  uint32 association_version = 6; // Confirmed physical-person/controller binding revision.
+  uint32 calibration_id = 7; // Calibration producing the declared body-local racket pose.
+  Hand hand = 8; // Confirmed playing hand.
+}
+message MatchSetup {
+  uint64 command_id = 1; // Idempotent setup command identity within the game session.
+  uint32 roster_revision = 2; // Positive monotonic roster revision.
+  repeated PlayerBinding players = 3; // Sorted by slot, exactly four in a full match, at most four.
+  bool diagnostic_mode = 4; // Explicit one-to-three-player test; never a full doubles match.
+}
+message CommandResult {
+  uint64 command_id = 1; // Echo the setup/control command identity.
+  CommandKind kind = 2; // Distinguishes setup and control acknowledgements.
+  bool accepted = 3; // Application acceptance, not merely TCP delivery.
+  ErrorCode code = 4; // ERROR_NONE iff accepted.
+  string reason = 5; // At most 128 UTF-8 bytes.
+  uint32 roster_revision = 6; // Installed roster revision, or the unchanged current revision on rejection.
+}
+message ControlCommand {
+  uint64 command_id = 1; // Idempotent command identity within the game session.
+  ControlOperation operation = 2; // Pause, resume, retire pending inputs, or request recalibration.
+  uint32 player_slot = 3; // 0=all players, otherwise 1..4.
+  uint32 expected_roster_revision = 4; // Reject when it differs from the installed roster.
+}
+message ClockRequest {
+  uint64 exchange_id = 1; // Unique exchange within Pi session.
+  uint64 pi_send_us = 2; // A: Pi control-frame send boundary.
+}
+message ClockResponse {
+  uint64 exchange_id = 1; // Echo exchange identity.
+  uint64 pi_send_us = 2; // Echo A without converting it.
+  uint64 unity_receive_us = 3; // B: Unity complete-control-frame receipt.
+  uint64 unity_send_us = 4; // C: Unity response send boundary; Pi retains D locally.
+}
+message ClockMap {
+  uint64 mapping_id = 1; // Immutable Pi-issued map identity.
+  bytes unity_session_id = 2; // Unity session to which this map applies, 16 bytes.
+  uint32 unity_clock_id = 3; // Unity native clock to map.
+  uint64 unity_anchor_us = 4; // Source anchor; use differences to avoid large-double cancellation.
+  uint64 pi_anchor_us = 5; // Pi time corresponding to the source anchor.
+  double rate = 6; // T_pi=pi_anchor+(t_unity-unity_anchor)*rate.
+  uint32 uncertainty_us = 7; // Conservative error bound at the anchor, not a fit residual.
+  uint64 valid_until_pi_us = 8; // Upper validity boundary in the current Pi epoch.
+  uint32 rate_uncertainty_ppb = 9; // Nonnegative rate-error bound, added with elapsed time.
+}
+message Heartbeat {
+  uint64 heartbeat_seq = 1; // Per sender session, starts at 1; skipped sends leave gaps.
+  NodeState state = 2; // State of the actual sender, never a relayed ESP32 state.
+  uint32 association_version = 3; // 0 for Pi/Unity; per-controller value in ControllerHealth.
+  bool battery_valid = 4; // True only when both battery readings below are valid.
+  uint32 battery_millivolts = 5; // Actual battery voltage in mV.
+  uint32 battery_soc_percent = 6; // Actual charge percentage, 0..100.
+  bool temperature_valid = 7; // True when CPU temperature is measured.
+  sint32 cpu_temperature_centi_c = 8; // Temperature in 0.01 degrees Celsius.
+  bool wifi_valid = 9; // True when sender Wi-Fi RSSI is measured.
+  sint32 wifi_rssi_dbm = 10; // Wi-Fi RSSI in dBm, not the wired link's quality.
+  uint32 control_frames_dropped = 11; // Cumulative skipped control frames in this sender session.
+}
+message ControllerHealth {
+  uint32 controller_id = 1; // ESP32 ID; at most four distinct records.
+  bytes controller_session_id = 2; // Last known boot session, 16 bytes.
+  NodeState link_state = 3; // Pi's current link/readiness classification for this controller.
+  uint64 last_seen_pi_us = 4; // Pi receipt time of the last valid source control frame.
+  Heartbeat health = 5; // Last actual source heartbeat, with original validity flags.
+  uint32 calibration_id = 6; // Current source calibration; 0 while unavailable.
+}
+message CameraHealth {
+  NodeState state = 1; // Current camera/tracker readiness classification.
+  bytes tracking_session_id = 2; // Active or last-known tracker session, 16 bytes when known.
+  uint64 frame_id = 3; // Last source frame identity.
+  uint64 capture_pi_us = 4; // Mapped capture time, only meaningful when timing_valid.
+  uint64 last_frame_received_pi_us = 5; // Pi receipt time of the last genuinely new frame.
+  bool timing_valid = 6; // Whether the capture time has a valid mapping and bound.
+  repeated uint32 person_ids = 7; // At most four distinct observed person IDs, sorted.
+  uint64 frames_dropped = 8; // Cumulative tracker-reported dropped-frame count.
+}
+message DeviceStatus {
+  uint32 roster_revision = 1; // Currently installed roster revision, 0 before setup.
+  repeated ControllerHealth controllers = 2; // Full snapshot, at most four records sorted by controller ID.
+  CameraHealth camera = 3; // Explicit not-ready/fault state even when no camera is available.
+  uint32 ready_slot_mask = 4; // Bits 0..3 mean ready A1,A2,B1,B2; other bits zero.
+}
+message Transaction {
+  uint32 controller_id = 1; // Original ESP32 ID, never the forwarding Pi ID.
+  bytes controller_session_id = 2; // Original ESP32 boot session, exactly 16 bytes.
+  uint64 request_seq = 3; // Original regular-sample transaction sequence.
+}
+message Vector3 { float x = 1; float y = 2; float z = 3; }
+message Quaternion { float x = 1; float y = 2; float z = 3; float w = 4; }
+message RacketPose {
+  Vector3 position_m = 1; // String-bed centre relative to the calibrated player reference.
+  Quaternion orientation = 2; // Active racket-local to player-reference rotation, normalized xyzw.
+}
+message ServeGesture {
+  GestureKind kind = 1; // NONE, TOSS or OVERHEAD; neither gesture asserts a ball hit.
+  uint64 gesture_id = 2; // Pi-session-scoped event ID; retain it when repeating one observation.
+  uint64 observed_pi_us = 3; // Pi-reference time at which the motion was recognized.
+}
+message RacketInput {
+  Transaction transaction = 1; // Original regular-sample identity.
+  uint64 sample_id = 2; // Original sensor sample ID.
+  uint32 player_slot = 3; // Confirmed slot, 1..4.
+  uint32 association_version = 4; // Binding revision used for fusion.
+  uint32 calibration_id = 5; // Calibration used for pose and coordinate conventions.
+  uint64 t0_controller_us = 6; // Original ESP32 sampling boundary in its native clock.
+  uint64 imu_pi_us = 7; // Current sample capture mapped to Pi time.
+  uint64 pose_pi_us = 8; // Supporting camera capture mapped to Pi time.
+  uint64 pose_frame_id = 9; // Supporting camera source frame identity.
+  uint64 fusion_pi_us = 10; // Pi fusion-completion time.
+  uint64 controller_mapping_id = 11; // Immutable map used for controller source time.
+  uint64 tracking_mapping_id = 12; // Immutable map used for supporting camera time.
+  uint32 time_uncertainty_us = 13; // Conservative event-placement bound for these input times.
+  RacketPose pose = 14; // Required when quality is VALID; absent when unavailable.
+  Vector3 linear_velocity_m_s = 15; // Racket-centre velocity in player-reference axes.
+  Vector3 angular_velocity_rad_s = 16; // Racket angular rate in player-reference axes.
+  bool velocity_valid = 17; // Both velocity vectors valid iff true.
+  InputQuality quality = 18; // Explicit validity or failure; not a confidence probability.
+  ServeGesture serve = 19; // Required; NONE with zero event/time means no new observation.
+}
+message RacketBatch {
+  uint64 batch_id = 1; // Unique batch within Pi session and game session.
+  uint32 roster_revision = 2; // Exact installed roster revision.
+  repeated RacketInput inputs = 3; // 1..8, at most two per controller; source order retained.
+}
+message Contact {
+  uint64 contact_id = 1; // Unique Unity-session/game contact event; not a callback counter.
+  Vector3 world_position_m = 2; // Contact point in the shared right-handed court frame.
+  Vector3 world_normal = 3; // Unit surface normal in that same frame.
+  float relative_speed_m_s = 4; // Nonnegative racket/ball relative speed at contact.
+}
+message Cue {
+  CueKind kind = 1; // NONE for ordinary no-contact input.
+  uint64 cue_id = 2; // Stable Unity-session/game identity for deduplicating the semantic cue.
+  float intensity = 3; // Normalized 0..1, subject to controller characterization.
+  uint32 duration_ms = 4; // At most 50 ms; zero for no cue.
+  bool electrical_eligible = 5; // Explicit eligibility, not permission to bypass controller expiry.
+}
+message InputResult {
+  Transaction transaction = 1; // Echo the originating input identity exactly.
+  uint64 sample_id = 2; // Echo the source sample ID.
+  uint32 player_slot = 3; // Echo the confirmed slot.
+  InputDisposition disposition = 4; // One terminal outcome for this input.
+  uint64 simulation_tick = 5; // Unity physics tick at evaluation, independent of render frames.
+  uint64 evaluated_pi_us = 6; // Evaluation time mapped using the named Unity-to-Pi map.
+  uint64 unity_mapping_id = 7; // Immutable Pi-issued map used for the evaluation time.
+  Contact contact = 8; // Present iff disposition is HIT.
+  uint64 gesture_id = 9; // Echo supplied gesture ID, or zero when none.
+  ServeDisposition serve_disposition = 10; // Independent of the racket input/contact outcome.
+  Cue cue = 11; // Explicit NONE or an eligible semantic cue.
+  ErrorCode code = 12; // Technical reason; ERROR_NONE for ordinary gameplay outcomes.
+}
+message ResultBatch {
+  uint64 batch_id = 1; // Echo the input batch identity.
+  uint32 roster_revision = 2; // Echo the input roster revision.
+  repeated InputResult results = 3; // Exactly one result per input, same order, at most eight.
+}
+message ProtocolError {
+  uint64 offending_message_seq = 1; // Received message sequence; zero only if unavailable.
+  ErrorCode code = 2; // Nonzero protocol/lifecycle failure.
+  string reason = 3; // At most 128 UTF-8 bytes; no personal data or credentials.
+  uint64 command_id = 4; // Related command if known, otherwise zero.
+}

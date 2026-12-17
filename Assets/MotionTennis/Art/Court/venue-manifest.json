@@ -1,0 +1,273 @@
+{
+    "status": "proposed_visual_art_only",
+    "units": "1 Unity unit = 1 metre; OBJ values are metres",
+    "nativeFrame": "Unity LH: X right, Y up, +Z toward far baseline. Origin is court center; all root scales are one.",
+    "canonicalToUnity": "Canonical RH metres (x,y,z) -> Unity (x,y,-z); quaternion (x,y,z,w) -> (-x,-y,z,w).",
+    "objFrame": "Right-handed Y-up asset frame. Export mirrors native X, transforms normals and reverses triangle winding. This is an asset frame, not the canonical match frame.",
+    "limits": "Native prefab uses URP materials. OBJ/MTL transfers geometry, UVs and approximate diffuse/cutout appearance, not Unity LODGroups or URP shader settings. Reapply the included URP palette after external edits. Review player/ball proxies are excluded from venue, exports and budget. No authoritative collision/rules configuration was created.",
+    "objImport": {
+        "verified": true,
+        "unityVersion": "6000.2.0f1",
+        "result": "Native Unity OBJ import round-trips the three asymmetric metre axes without a rotation correction.",
+        "unityRootYawCorrectionDegrees": 0.0,
+        "globalScale": 1.0
+    },
+    "rootPosition": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+    },
+    "rootScale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+    },
+    "colliders": 0,
+    "rigidbodies": 0,
+    "highTriangles": 5804,
+    "distantTriangles": 3192,
+    "triangleBudget": 60000,
+    "modules": 38,
+    "settings": {
+        "status": "proposed_visual_only_not_physics",
+        "units": "metres",
+        "courtLength": 24.0,
+        "doublesWidth": 11.0,
+        "singlesWidth": 8.199999809265137,
+        "serviceDistance": 6.400000095367432,
+        "lineWidth": 0.05000000074505806,
+        "baselineWidth": 0.07999999821186066,
+        "centerMarkLength": 0.15000000596046449,
+        "netSpan": 12.800000190734864,
+        "netPostHeight": 1.0700000524520875,
+        "netCenterHeight": 0.9200000166893005,
+        "netTapeHeight": 0.054999999701976779,
+        "runoffWidth": 22.0,
+        "runoffLength": 40.0
+    },
+    "meshes": [
+        {
+            "name": "CourtSurface",
+            "path": "Assets/MotionTennis/Art/Court/Meshes/CourtSurface.asset",
+            "vertices": 120,
+            "triangles": 60,
+            "submeshes": 1
+        },
+        {
+            "name": "CourtMarkings",
+            "path": "Assets/MotionTennis/Art/Court/Meshes/CourtMarkings.asset",
+            "vertices": 364,
+            "triangles": 182,
+            "submeshes": 1
+        },
+        {
+            "name": "Runoff",
+            "path": "Assets/MotionTennis/Art/Court/Meshes/Runoff.asset",
+            "vertices": 16,
+            "triangles": 8,
+            "submeshes": 1
+        },
+        {
+            "name": "GroundSurround",
+            "path": "Assets/MotionTennis/Art/Court/Meshes/GroundSurround.asset",
+            "vertices": 4,
+            "triangles": 2,
+            "submeshes": 1
+        },
+        {
+            "name": "NetCloth",
+            "path": "Assets/MotionTennis/Art/Court/Meshes/NetCloth.asset",
+            "vertices": 256,
+            "triangles": 128,
+            "submeshes": 1
+        },
+        {
+            "name": "NetTopTape",
+            "path": "Assets/MotionTennis/Art/Court/Meshes/NetTopTape.asset",
+            "vertices": 1536,
+            "triangles": 768,
+            "submeshes": 1
+        },
+        {
+            "name": "CenterStrap",
+            "path": "Assets/MotionTennis/Art/Court/Meshes/CenterStrap.asset",
+            "vertices": 24,
+            "triangles": 12,
+            "submeshes": 1
+        },
+        {
+            "name": "NetPost",
+            "path": "Assets/MotionTennis/Art/Court/Meshes/NetPost.asset",
+            "vertices": 312,
+            "triangles": 132,
+            "submeshes": 1
+        },
+        {
+            "name": "FenceSegment_LOD0",
+            "path": "Assets/MotionTennis/Art/Court/Meshes/FenceSegment_LOD0.asset",
+            "vertices": 212,
+            "triangles": 90,
+            "submeshes": 2
+        },
+        {
+            "name": "FenceSegment_LOD1",
+            "path": "Assets/MotionTennis/Art/Court/Meshes/FenceSegment_LOD1.asset",
+            "vertices": 104,
+            "triangles": 44,
+            "submeshes": 2
+        },
+        {
+            "name": "Bench_LOD0",
+            "path": "Assets/MotionTennis/Art/Court/Meshes/Bench_LOD0.asset",
+            "vertices": 264,
+            "triangles": 132,
+            "submeshes": 2
+        },
+        {
+            "name": "Bench_LOD1",
+            "path": "Assets/MotionTennis/Art/Court/Meshes/Bench_LOD1.asset",
+            "vertices": 96,
+            "triangles": 48,
+            "submeshes": 2
+        },
+        {
+            "name": "LightPole_LOD0",
+            "path": "Assets/MotionTennis/Art/Court/Meshes/LightPole_LOD0.asset",
+            "vertices": 220,
+            "triangles": 100,
+            "submeshes": 2
+        },
+        {
+            "name": "LightPole_LOD1",
+            "path": "Assets/MotionTennis/Art/Court/Meshes/LightPole_LOD1.asset",
+            "vertices": 136,
+            "triangles": 64,
+            "submeshes": 2
+        },
+        {
+            "name": "Tree_LOD0",
+            "path": "Assets/MotionTennis/Art/Court/Meshes/Tree_LOD0.asset",
+            "vertices": 422,
+            "triangles": 184,
+            "submeshes": 3
+        },
+        {
+            "name": "Tree_LOD1",
+            "path": "Assets/MotionTennis/Art/Court/Meshes/Tree_LOD1.asset",
+            "vertices": 110,
+            "triangles": 44,
+            "submeshes": 3
+        }
+    ],
+    "materials": [
+        {
+            "name": "CourtTeal",
+            "path": "Assets/MotionTennis/Materials/Court/CourtTeal.mat",
+            "shader": "Universal Render Pipeline/Lit",
+            "color": {
+                "r": 0.21960780024528504,
+                "g": 0.5607842803001404,
+                "b": 0.5686274170875549,
+                "a": 1.0
+            }
+        },
+        {
+            "name": "WarmLines",
+            "path": "Assets/MotionTennis/Materials/Court/WarmLines.mat",
+            "shader": "Universal Render Pipeline/Lit",
+            "color": {
+                "r": 1.0,
+                "g": 0.9960784316062927,
+                "b": 0.9803921580314636,
+                "a": 1.0
+            }
+        },
+        {
+            "name": "Runoff",
+            "path": "Assets/MotionTennis/Materials/Court/Runoff.mat",
+            "shader": "Universal Render Pipeline/Lit",
+            "color": {
+                "r": 0.15686270594596864,
+                "g": 0.4313724935054779,
+                "b": 0.45098036527633669,
+                "a": 1.0
+            }
+        },
+        {
+            "name": "Grass",
+            "path": "Assets/MotionTennis/Materials/Court/Grass.mat",
+            "shader": "Universal Render Pipeline/Lit",
+            "color": {
+                "r": 0.5686274170875549,
+                "g": 0.6823529601097107,
+                "b": 0.5529411435127258,
+                "a": 1.0
+            }
+        },
+        {
+            "name": "NetGrid",
+            "path": "Assets/MotionTennis/Materials/Court/NetGrid.mat",
+            "shader": "Universal Render Pipeline/Lit",
+            "color": {
+                "r": 0.14901956915855409,
+                "g": 0.24705877900123597,
+                "b": 0.27843135595321658,
+                "a": 1.0
+            }
+        },
+        {
+            "name": "InkMetal",
+            "path": "Assets/MotionTennis/Materials/Court/InkMetal.mat",
+            "shader": "Universal Render Pipeline/Lit",
+            "color": {
+                "r": 0.14901956915855409,
+                "g": 0.24705877900123597,
+                "b": 0.27843135595321658,
+                "a": 1.0
+            }
+        },
+        {
+            "name": "WarmWood",
+            "path": "Assets/MotionTennis/Materials/Court/WarmWood.mat",
+            "shader": "Universal Render Pipeline/Lit",
+            "color": {
+                "r": 0.7098039388656616,
+                "g": 0.5490195751190186,
+                "b": 0.3960784077644348,
+                "a": 1.0
+            }
+        },
+        {
+            "name": "Leaves",
+            "path": "Assets/MotionTennis/Materials/Court/Leaves.mat",
+            "shader": "Universal Render Pipeline/Lit",
+            "color": {
+                "r": 0.42352938652038576,
+                "g": 0.5960783958435059,
+                "b": 0.4784312844276428,
+                "a": 1.0
+            }
+        },
+        {
+            "name": "LeavesLight",
+            "path": "Assets/MotionTennis/Materials/Court/LeavesLight.mat",
+            "shader": "Universal Render Pipeline/Lit",
+            "color": {
+                "r": 0.5450980067253113,
+                "g": 0.6941176652908325,
+                "b": 0.5450980067253113,
+                "a": 1.0
+            }
+        }
+    ],
+    "textures": [
+        "Textures/NetGrid_1024.png / 1024x1024 RGBA / alpha cutout / mipmaps / no other venue textures"
+    ],
+    "exports": [
+        "Exports/Venue_LOD0.obj",
+        "Exports/Venue_LOD1.obj",
+        "Exports/SharedVenue.mtl",
+        "Exports/<mesh name>.obj",
+        "Exports/AxisProbe.obj"
+    ]
+}

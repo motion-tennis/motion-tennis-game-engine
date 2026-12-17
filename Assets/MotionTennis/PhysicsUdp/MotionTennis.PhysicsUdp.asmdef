@@ -1,0 +1,6 @@
+{
+  "name": "MotionTennis.PhysicsUdp",
+  "rootNamespace": "MotionTennis.PhysicsUdp",
+  "noEngineReferences": true,
+  "references": []
+}

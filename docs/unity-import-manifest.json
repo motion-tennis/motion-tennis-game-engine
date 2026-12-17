@@ -1,0 +1,4089 @@
+{
+  "format": "motion-tennis-unity-import-v1",
+  "task": "Copy the current Unity game into the game-engine repository",
+  "copied_file_count": 816,
+  "copied_bytes": 32832398,
+  "verification": "Retained project files: source/destination SHA-256 compared before portability edits; local Blender cache excluded; no Unity, Blender, Python, compiler or tests executed",
+  "files": [
+    {
+      "path": "Assets/InputSystem_Actions.inputactions",
+      "bytes": 41005,
+      "sha256": "1c6cbb519d65ecfe19a29231735b7f54741a20ac1a8ad4f46a18e1bfb28a3c39"
+    },
+    {
+      "path": "Assets/InputSystem_Actions.inputactions.meta",
+      "bytes": 376,
+      "sha256": "3b4e424a80f5b4fa76b6abd774884a24285eaa61f22ff9bb20e5ad505fd8b569"
+    },
+    {
+      "path": "Assets/MotionTennis.meta",
+      "bytes": 172,
+      "sha256": "8dfd8ef906ddcd6eaa9a2856eb5abe3226bf7b914e661629846bd754acbe18fe"
+    },
+    {
+      "path": "Assets/Readme.asset",
+      "bytes": 1144,
+      "sha256": "6d098604e909b6a0e64fe5910c2719704864d49678bcf5413bd47b67e5490107"
+    },
+    {
+      "path": "Assets/Readme.asset.meta",
+      "bytes": 182,
+      "sha256": "46c6b89ac1d47bd0c0d1a8b141ae3e32cd95d3e74c49381f0d9f942488c254ce"
+    },
+    {
+      "path": "Assets/Scenes.meta",
+      "bytes": 172,
+      "sha256": "92598ef42aeaa7813a50e780bcee1ad6c832b257592d09ffb0e6fb6116bb703f"
+    },
+    {
+      "path": "Assets/Settings.meta",
+      "bytes": 172,
+      "sha256": "73c8e19843240273facb0af6bdbf430d719e397aded705629594060ce25ce7ad"
+    },
+    {
+      "path": "Assets/TutorialInfo.meta",
+      "bytes": 172,
+      "sha256": "07f022e5932c833d026e020b27d73452ebd781993b616d76003494af1e140946"
+    },
+    {
+      "path": "Assets/MotionTennis/Art.meta",
+      "bytes": 172,
+      "sha256": "d1dcfe405e7157bc1c75310968bb3ea95ebb89bb75628e5e224d3e50047d5226"
+    },
+    {
+      "path": "Assets/MotionTennis/Design.meta",
+      "bytes": 172,
+      "sha256": "0790fdf33f7aa4925cc3a07c12f22021d1de1b13ea5f17c23444f4ab0f11282d"
+    },
+    {
+      "path": "Assets/MotionTennis/Editor.meta",
+      "bytes": 172,
+      "sha256": "ca2c77da657ce737abd763e2e2715cbb5ac70983a9c8ded47e1c559245f5f231"
+    },
+    {
+      "path": "Assets/MotionTennis/Materials.meta",
+      "bytes": 172,
+      "sha256": "0d47375f7999d99b210f0aa95029906ac1e93e955312d448ba7ab7dda240a854"
+    },
+    {
+      "path": "Assets/MotionTennis/MotionTennis.Presentation.asmdef",
+      "bytes": 220,
+      "sha256": "5c28c12242f4d6c75ca355a3c16b09bb6cfc1a1987f452878e1dfac143aeb6ac"
+    },
+    {
+      "path": "Assets/MotionTennis/MotionTennis.Presentation.asmdef.meta",
+      "bytes": 166,
+      "sha256": "80c32961f83b56db88cdace8c9a6a146f8a675642221967aee7fd10bc9d723ec"
+    },
+    {
+      "path": "Assets/MotionTennis/PhysicsUdp.meta",
+      "bytes": 172,
+      "sha256": "4f0338859fdf1402b2bdf0997b20d5e1bf8c1bf6c6122a08f40756edf1949b9b"
+    },
+    {
+      "path": "Assets/MotionTennis/Prefabs.meta",
+      "bytes": 172,
+      "sha256": "7cc07612976967c078995f792acace09e559767a51538d35e2655816659443be"
+    },
+    {
+      "path": "Assets/MotionTennis/ProtocolV04.meta",
+      "bytes": 180,
+      "sha256": "015a4661b44e66870e43f5484f38cfaf4825be4f864d189f625b38d3cb75080d"
+    },
+    {
+      "path": "Assets/MotionTennis/Prototype.meta",
+      "bytes": 172,
+      "sha256": "7db621331e71859477e3337871b2d2d2439876ac2a553b594a5ba716a3432c87"
+    },
+    {
+      "path": "Assets/MotionTennis/README.md",
+      "bytes": 18050,
+      "sha256": "691d729b6e9b42cd57d244800a431a18db26bcc9ad2d22a4e9c8b7266d9b742e"
+    },
+    {
+      "path": "Assets/MotionTennis/README.md.meta",
+      "bytes": 158,
+      "sha256": "4f8f821dcfff86db89056733505e52506f64dd2fda57d2e5e5416e126d16a4ec"
+    },
+    {
+      "path": "Assets/MotionTennis/Scenes.meta",
+      "bytes": 172,
+      "sha256": "91cd7a3ac25649710bcfb1434510e9581f794fab7da7f1b195713bb8077a6d2c"
+    },
+    {
+      "path": "Assets/MotionTennis/Scripts.meta",
+      "bytes": 172,
+      "sha256": "47766352991e3434ab685329a4a2932ab48eb6c91c613886e89d5f8bccdf489c"
+    },
+    {
+      "path": "Assets/MotionTennis/Tests.meta",
+      "bytes": 172,
+      "sha256": "5b8ec7e781d10d1d39e8c832ea7990a90070d7a953bc0c7151c99ee732ed534f"
+    },
+    {
+      "path": "Assets/MotionTennis/UI.meta",
+      "bytes": 172,
+      "sha256": "4092d001a7fb36b6039ab5b101d9d39c19c0e606811b3b2c1d16c85753650e10"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Characters.meta",
+      "bytes": 172,
+      "sha256": "01ca848bea3f84c31d554d453701086bbe76fe106e118823be8bfe7445f627f1"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Court.meta",
+      "bytes": 172,
+      "sha256": "f82705a424fc8dbaf52de76d9b395f59e236097672174e303e61cb9dbb2b9919"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Equipment.meta",
+      "bytes": 172,
+      "sha256": "2a3398df2ab7c67c69551e75af59a0bd99a4e56bd6cc04158fd2990027de5ef4"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Characters/character-manifest.json",
+      "bytes": 7343,
+      "sha256": "f62471ea1a5af879e7144da42e8c1cf2a79743dcd75e80cd62a36c54f454904d"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Characters/character-manifest.json.meta",
+      "bytes": 158,
+      "sha256": "fcfa90220c1f37d81a98169bd104fcebdff6eef1a0680f8ac6ce4bf81eaaa092"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Characters/MT_AthleteAtlas.mat",
+      "bytes": 3945,
+      "sha256": "c1387116af45747e54c6fd24b7ad5bdb4113e2023b3faa49c970d0ff74bdaf8c"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Characters/MT_AthleteAtlas.mat.meta",
+      "bytes": 137,
+      "sha256": "8d91a8c986db45bd372c44cfc7062efa36c929a0abd21cdc2e99b54a8a08add6"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Characters/PLAYER-MOTION.md",
+      "bytes": 15289,
+      "sha256": "1267bdfc67f227f2509ce81532903a4c4ce5f8198062565cb8c247b0c9d7b071"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Characters/PLAYER-MOTION.md.meta",
+      "bytes": 157,
+      "sha256": "5a39636f6d668ac53093e8b66aa31bfd278f9ce2a080fd785fbc8d153dd14f8e"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Characters/README.md",
+      "bytes": 13992,
+      "sha256": "09d8ab3fc11f625805eceb0d5133e4ca67d910f344806dcdf9a6b0682156a50f"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Characters/README.md.meta",
+      "bytes": 158,
+      "sha256": "2a939daf1e2028769548d756e2305226eb01f625353309b5fb8089ead0593559"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Characters/Resources.meta",
+      "bytes": 172,
+      "sha256": "c9d3e0e6b429045e4ae72e342189bb6d396cdaf6e31b00847e669ad7404af2c3"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Characters/Textures.meta",
+      "bytes": 172,
+      "sha256": "0da433a655779773cd9420ffa95a8560ba5bccf95cad3554e7f71fd3eced9952"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Characters/Resources/MotionTennis.meta",
+      "bytes": 172,
+      "sha256": "fdedbb4ed08cccf48b7ea6f931de59faf1687cbc721228d23daab3173d9790cd"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Characters/Resources/MotionTennis/Players.meta",
+      "bytes": 172,
+      "sha256": "b33b962ccc84aa546ae2ee78aba9ec1204ae9f6463c365e993ad23c61185cde2"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Characters/Resources/MotionTennis/Players/A1.fbm.meta",
+      "bytes": 172,
+      "sha256": "d82c3f89817cecbec0360d97ca9d8cca3cca9574a4feb12efc756cad09b56d5e"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Characters/Resources/MotionTennis/Players/A1.fbx",
+      "bytes": 687756,
+      "sha256": "f5bb57d115903da29d0fa2cd3cf0b94eec504f74ae8bd926aaf404c058293a24"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Characters/Resources/MotionTennis/Players/A1.fbx.meta",
+      "bytes": 14288,
+      "sha256": "bdaaaa42d091140dc2fc092bbe1a3783b7430aef54cd84bc70aae3987bd60bde"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Characters/Resources/MotionTennis/Players/A2.fbm.meta",
+      "bytes": 172,
+      "sha256": "aed0ef6cc808f5925da2a789151899460368c0075676a8cf38190674618c26b7"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Characters/Resources/MotionTennis/Players/A2.fbx",
+      "bytes": 701372,
+      "sha256": "a29f1077c2438e3b8d9419001323378eebfba6312e4bf9d2724f737368e1e86d"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Characters/Resources/MotionTennis/Players/A2.fbx.meta",
+      "bytes": 14288,
+      "sha256": "7bea5900d7635bdd1758afc46f81e6dbdccf583c7fb0b7c373cc15d6f28fcb28"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Characters/Resources/MotionTennis/Players/B1.fbm.meta",
+      "bytes": 172,
+      "sha256": "8501d5d31fb1604edc636ab839bc67bce48abb3b030ad26a50d10dbf4ed14ccd"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Characters/Resources/MotionTennis/Players/B1.fbx",
+      "bytes": 721884,
+      "sha256": "6357ca79ecd236d33505c2a95a34773c39f7b3e28897cf1508342f879c6fe96d"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Characters/Resources/MotionTennis/Players/B1.fbx.meta",
+      "bytes": 14288,
+      "sha256": "0ce1f9bd30d33a38e227e5c8530c19548f692ddd0cdb7ff1ffc2511cf5f130d2"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Characters/Resources/MotionTennis/Players/B2.fbm.meta",
+      "bytes": 172,
+      "sha256": "061953d206089e2d4a648c38ae1b8abf9a681d96f1431f7389b340da34c0c855"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Characters/Resources/MotionTennis/Players/B2.fbx",
+      "bytes": 698012,
+      "sha256": "07bfac5f55e3c20ba7425b3cc26828951d25bfb01b36cea46548ad3234a5fcc6"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Characters/Resources/MotionTennis/Players/B2.fbx.meta",
+      "bytes": 14288,
+      "sha256": "465a0c6c217b6279308e434dab9d43ea160385f94cad90b795c5b98ae7902203"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Characters/Resources/MotionTennis/Players/Base.fbm.meta",
+      "bytes": 172,
+      "sha256": "fc46c23eb0c02a61cbf8c9eed9f7f1a3a87897b0d69991ed081fe312c98a6b19"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Characters/Resources/MotionTennis/Players/Base.fbx",
+      "bytes": 638172,
+      "sha256": "cec153ba9612ccc32ddae34693da1a6005b1895b62a8ccc4833ad7b467588ff9"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Characters/Resources/MotionTennis/Players/Base.fbx.meta",
+      "bytes": 14222,
+      "sha256": "61a62f0e8d00ef1df2ef00efe730b2a48be7fea32625fee141a94e3d15aacb0d"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Characters/Resources/MotionTennis/Players/PlayerAppearanceLibrary.asset",
+      "bytes": 648,
+      "sha256": "506ae2e7263bc64b703f3661639d009219cebbd52e595b4a239cca63250adab0"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Characters/Resources/MotionTennis/Players/PlayerAppearanceLibrary.asset.meta",
+      "bytes": 190,
+      "sha256": "3f2ffbe42c3f5768b00914ee3039e8fa1474353aff2661bef080cab534b64448"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Characters/Resources/MotionTennis/Players/PlayerMotionSettings.asset",
+      "bytes": 1285,
+      "sha256": "6ebaded70397aa188f4d9e0a6deb30fb0f8415048ee0bca63949288596918d6e"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Characters/Resources/MotionTennis/Players/PlayerMotionSettings.asset.meta",
+      "bytes": 190,
+      "sha256": "71352cb3279f733c764b71d858872bed40290c6e6f954679fb048153867995a2"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Characters/Resources/MotionTennis/Players/SeparateRacket.fbm.meta",
+      "bytes": 172,
+      "sha256": "303ff64114381316aea1d2b3549c82493484c48b7e837bfa7cd68ea57ea0e39b"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Characters/Resources/MotionTennis/Players/SeparateRacket.fbx",
+      "bytes": 93644,
+      "sha256": "c23f8df3315b2bf6999c17318b3b87fcd4310d52e9f70bca09a4b34eaf53f10b"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Characters/Resources/MotionTennis/Players/SeparateRacket.fbx.meta",
+      "bytes": 2861,
+      "sha256": "7786d0aa3017c401437a4b7170d2b457653606ae32f016e5dd85d7a5b2d00601"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Characters/Resources/MotionTennis/Players/A1.fbm/AthleteAtlas.png",
+      "bytes": 43698,
+      "sha256": "cd643a250c8b60c6a7154bb690d94b71561685502c35b7431c8deaa8112aca79"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Characters/Resources/MotionTennis/Players/A1.fbm/AthleteAtlas.png.meta",
+      "bytes": 3364,
+      "sha256": "20dbd95b1d4dd7b76e36358d8de66805272ed0208b1c0edd848cb8d52147639e"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Characters/Resources/MotionTennis/Players/A2.fbm/AthleteAtlas.png",
+      "bytes": 43698,
+      "sha256": "cd643a250c8b60c6a7154bb690d94b71561685502c35b7431c8deaa8112aca79"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Characters/Resources/MotionTennis/Players/A2.fbm/AthleteAtlas.png.meta",
+      "bytes": 3364,
+      "sha256": "719fbc41a6f44169704d73a5d2f0f60d7cf52d66f54d4839a781da188d76c17b"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Characters/Resources/MotionTennis/Players/B1.fbm/AthleteAtlas.png",
+      "bytes": 43698,
+      "sha256": "cd643a250c8b60c6a7154bb690d94b71561685502c35b7431c8deaa8112aca79"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Characters/Resources/MotionTennis/Players/B1.fbm/AthleteAtlas.png.meta",
+      "bytes": 3364,
+      "sha256": "1f7a3fc32c7c20dae556f8891c6074f5192bfd7da720a6845b822a3167eef0a5"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Characters/Resources/MotionTennis/Players/B2.fbm/AthleteAtlas.png",
+      "bytes": 43698,
+      "sha256": "cd643a250c8b60c6a7154bb690d94b71561685502c35b7431c8deaa8112aca79"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Characters/Resources/MotionTennis/Players/B2.fbm/AthleteAtlas.png.meta",
+      "bytes": 3364,
+      "sha256": "5d3a477e4e843bc2e9f01669ba9b621c3e5baf29c69b549fe8e8b8146b08875a"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Characters/Resources/MotionTennis/Players/Base.fbm/AthleteAtlas.png",
+      "bytes": 43698,
+      "sha256": "cd643a250c8b60c6a7154bb690d94b71561685502c35b7431c8deaa8112aca79"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Characters/Resources/MotionTennis/Players/Base.fbm/AthleteAtlas.png.meta",
+      "bytes": 3364,
+      "sha256": "46d885b972288a8d1785182c093ae50d69675fc5395a69d1dc80f35dbd6b931f"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Characters/Resources/MotionTennis/Players/SeparateRacket.fbm/AthleteAtlas.png",
+      "bytes": 43698,
+      "sha256": "cd643a250c8b60c6a7154bb690d94b71561685502c35b7431c8deaa8112aca79"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Characters/Resources/MotionTennis/Players/SeparateRacket.fbm/AthleteAtlas.png.meta",
+      "bytes": 3364,
+      "sha256": "d441a3fe1fea328bebfbd5d85dbd349440677541bd8ddca06a3dd7bd7c90b601"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Characters/Textures/AthleteAtlas.png",
+      "bytes": 43698,
+      "sha256": "cd643a250c8b60c6a7154bb690d94b71561685502c35b7431c8deaa8112aca79"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Characters/Textures/AthleteAtlas.png.meta",
+      "bytes": 3364,
+      "sha256": "6e8d21aabd82d6acd58d8e0b365223458e5f14e8213d49d22bbb0b4056993569"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Court/CourtArtSettings.asset",
+      "bytes": 870,
+      "sha256": "1431f4da48619cbba9da9302d2951991d409aff8278771fb21509cc8f93783a4"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Court/CourtArtSettings.asset.meta",
+      "bytes": 189,
+      "sha256": "103def0dcd996446c1206a483fe8fe0748206591469bf1b19d909d6d71ec317d"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Court/Exports.meta",
+      "bytes": 172,
+      "sha256": "9ae684a8563aad3ed34373b6878d7a649ccd66733491809ed798e833695715d2"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Court/Meshes.meta",
+      "bytes": 172,
+      "sha256": "10a82424a2b065fcf8733c34cdb185000bbbc0dd0e26bf3b7d44cbfd292e24b5"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Court/README.md",
+      "bytes": 7986,
+      "sha256": "7e0c14b4e94600234de558ffcaca46d1e4f35dc794e4489705d5ae7fe6b496d9"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Court/README.md.meta",
+      "bytes": 158,
+      "sha256": "83265005615ed5de6de1edf95b1faf972cf6767cdc2760eed32cc5b07fdc4d2c"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Court/Textures.meta",
+      "bytes": 172,
+      "sha256": "6d8b3e4f622972ed492ff291b6658f250bc7912288165ae962d9e059846654a3"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Court/venue-manifest.json",
+      "bytes": 9252,
+      "sha256": "b1a69537e8ddf71476d74acffb3dac3d2ed67bf17d07a2fe503fa0bf90fa68b1"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Court/venue-manifest.json.meta",
+      "bytes": 158,
+      "sha256": "9f968c1083fce61d96330b146643ac0803ded679be34bb836217a14c3bb286e1"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Court/Exports/AxisProbe.obj",
+      "bytes": 144,
+      "sha256": "0b479c6b247f98316958a1d81ceb3b51ae1499ffe6f8b3a7511169b604d5ae96"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Court/Exports/AxisProbe.obj.meta",
+      "bytes": 2861,
+      "sha256": "82099458f866b16efb2798545d4b3fe5866398b37e0a332b87d488808a90f2a1"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Court/Exports/Bench_LOD0.obj",
+      "bytes": 14064,
+      "sha256": "f91db45d62b8828c346ce8930896ff18a5532bc432522fa5c5cf298695870e2e"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Court/Exports/Bench_LOD0.obj.meta",
+      "bytes": 2861,
+      "sha256": "3817b608fc241e82486e0c0e35cbeb568908f72457761e2cc77ce1d899373c7e"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Court/Exports/Bench_LOD1.obj",
+      "bytes": 4719,
+      "sha256": "8673f9c380b8faa379199f1fc80ff471962795d406ca9c6cce0e2bd513597057"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Court/Exports/Bench_LOD1.obj.meta",
+      "bytes": 2861,
+      "sha256": "77baa9aa08b327c7dd867bf2c31283eb0c0c352f99185cbacf127861b21195b8"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Court/Exports/CenterStrap.obj",
+      "bytes": 1340,
+      "sha256": "adc149830ad31d2ed905214702190c63a1605f3140f49f9c74f97c522960c59a"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Court/Exports/CenterStrap.obj.meta",
+      "bytes": 2861,
+      "sha256": "73a1c0449e16879209570164533c915779bae9c985a130ade4519bc29b539956"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Court/Exports/CourtMarkings.obj",
+      "bytes": 18012,
+      "sha256": "84b716aab58e092af7ab59ff21697ffc8b29f4b720f395468732a01e936ed397"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Court/Exports/CourtMarkings.obj.meta",
+      "bytes": 2861,
+      "sha256": "dd4349dc89fd3865c5e28426fe43b22f64eb11c0f7755551f05c8db33dbee0de"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Court/Exports/CourtSurface.obj",
+      "bytes": 5846,
+      "sha256": "ccd4f9f7704123f82937cc23c24d5856702aed9d199dd2bd2ce4f2d19b624f52"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Court/Exports/CourtSurface.obj.meta",
+      "bytes": 2861,
+      "sha256": "cad17d69b9cd542b379773bbbfd2bf4bd4049f18021b6b1b9c19cd5418d1a425"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Court/Exports/FenceSegment_LOD0.obj",
+      "bytes": 11668,
+      "sha256": "62f08473463c2cc9882ce1856edc225a74894a8effe845d1466410b475039dab"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Court/Exports/FenceSegment_LOD0.obj.meta",
+      "bytes": 2861,
+      "sha256": "e2e8fe8c57f755488297caa9946ae17becaf7c53b663ddd337bce5ebb1e3e361"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Court/Exports/FenceSegment_LOD1.obj",
+      "bytes": 5336,
+      "sha256": "d718416c558dd0ceb0af357d9cfbbfaf9e18ab3ce1bf43678b09ce0c25ccf1ce"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Court/Exports/FenceSegment_LOD1.obj.meta",
+      "bytes": 2861,
+      "sha256": "54e167ab78f5ca7351886f8f1963f2426ba994f99f9a36a0bc70c24cc4c774f6"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Court/Exports/GroundSurround.obj",
+      "bytes": 321,
+      "sha256": "3b119e243e3e9e27d2efe3e007f23a1460a97ebc305d9375dc9ab034e9cbc0e9"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Court/Exports/GroundSurround.obj.meta",
+      "bytes": 2861,
+      "sha256": "fe21ef5ac7ea6fe524968ae4d09663cdc9815c6f6c1c0664c2ac6bc2a4a820c5"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Court/Exports/LightPole_LOD0.obj",
+      "bytes": 12546,
+      "sha256": "fc6c14321c726e1593d60a4e778a1fbd93936bf50d1656cccdb7d98b34fb5c0f"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Court/Exports/LightPole_LOD0.obj.meta",
+      "bytes": 2861,
+      "sha256": "bdd8bbfd68319476c31710f0a08c4c4b3ecfa9dd58aea014b9089b6b9142d848"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Court/Exports/LightPole_LOD1.obj",
+      "bytes": 7546,
+      "sha256": "850d101b263f1283f272725ef478e621abf7c3f888dd1cef406d4225747fd665"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Court/Exports/LightPole_LOD1.obj.meta",
+      "bytes": 2861,
+      "sha256": "ea8f7a5f3cfa2fdcb0d38f3a40e8cf12ec37a1560a56c74203fba69b675d1953"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Court/Exports/NetCloth.obj",
+      "bytes": 15248,
+      "sha256": "64532c101a65cbb39281a1b6fd8049349121a9f7c68888d5a4d0c4f497a80308"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Court/Exports/NetCloth.obj.meta",
+      "bytes": 2861,
+      "sha256": "b0154ee742ccdaa8deab921457d39877b3c259e3f77b97bdc21f102bfdf68629"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Court/Exports/NetPost.obj",
+      "bytes": 20836,
+      "sha256": "9d3c56d4ae82106dad6b7bbdefe0d81909170798cd7228fc64669d386438b3ce"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Court/Exports/NetPost.obj.meta",
+      "bytes": 2861,
+      "sha256": "d06e30a26efc21e46e217f1914c5eac2bb96ab105cf7785404b880a33b9b8bdc"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Court/Exports/NetTopTape.obj",
+      "bytes": 113410,
+      "sha256": "5685e89400baf7fbbb0d9a7839839bfef1a5a8c67abc47a77dc8dc4cb9f02502"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Court/Exports/NetTopTape.obj.meta",
+      "bytes": 2861,
+      "sha256": "a02f37692350d0775bbcc3ef5e3f8d7bd3dc6620b5ee60aa8b0f8ed77c2fd834"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Court/Exports/Runoff.obj",
+      "bytes": 787,
+      "sha256": "cceb9b4770b9efef8116e352c8cbb563b9b74cfa580d57ac48b47f820728860b"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Court/Exports/Runoff.obj.meta",
+      "bytes": 2861,
+      "sha256": "604cfe4b8f2491213cba23362d46f6e92448ed37eb7a2f0e5d3564bd4045d508"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Court/Exports/SharedVenue.mtl",
+      "bytes": 738,
+      "sha256": "6f3ee1c94fca8c15280c05c0aa2a47b93eac8d943814074f19070c8b89ddd688"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Court/Exports/SharedVenue.mtl.meta",
+      "bytes": 155,
+      "sha256": "d59956fa2b27eab488c9e27b2d1dceab05a251bbee6a3dbfd0bd4f23b4f590aa"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Court/Exports/Tree_LOD0.obj",
+      "bytes": 30436,
+      "sha256": "bda6907a88a3bd6eaa38d455bfeec0b0414081a043912bbe14dc2be1e60b4bdb"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Court/Exports/Tree_LOD0.obj.meta",
+      "bytes": 2861,
+      "sha256": "0929732cd656855f9a3f001709275e2231bf062aaf5aeb4028a28c3aeba41988"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Court/Exports/Tree_LOD1.obj",
+      "bytes": 6577,
+      "sha256": "a84334c1ae73d86ae66e4bb0ab2ebfaf2a1ebad4b672224ab3b0e0bf96fb4152"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Court/Exports/Tree_LOD1.obj.meta",
+      "bytes": 2861,
+      "sha256": "77b4eb6a88fca5b0a53b4e7f2a6cf240ede75bd3793953093f43f7e761fbcabe"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Court/Exports/Venue_LOD0.obj",
+      "bytes": 874936,
+      "sha256": "054886ba5e16f566459330cfb86dc7f745e5099dcff1e7b2fdfd0a57cc86a2e4"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Court/Exports/Venue_LOD0.obj.meta",
+      "bytes": 2861,
+      "sha256": "ac45a86b215a87177ad4f0863ee65ad7d77d07953ee9bd4f76a1170956b1a912"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Court/Exports/Venue_LOD1.obj",
+      "bytes": 451721,
+      "sha256": "66a8ccc0cd9a987757020c7f5f28465e862a6215165a335b1d720314b8393356"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Court/Exports/Venue_LOD1.obj.meta",
+      "bytes": 2861,
+      "sha256": "e530226be493bbaa1146c287cc15b97403a64784770abd4b98662556cb59005a"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Court/Meshes/Bench_LOD0.asset",
+      "bytes": 30759,
+      "sha256": "625c548d547c24fff1f8cd6d4361cf0db25c380d8e905c068a0d9c80dc95087d"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Court/Meshes/Bench_LOD0.asset.meta",
+      "bytes": 188,
+      "sha256": "f7098d1749b3c995f7fd8652caf38e6783c299c2ec66fafdafa5abbdcd739bff"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Court/Meshes/Bench_LOD1.asset",
+      "bytes": 13598,
+      "sha256": "b007c2f7bf57e162c480572135444b0ecff24db5bd874a68feed7e091f9766a4"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Court/Meshes/Bench_LOD1.asset.meta",
+      "bytes": 188,
+      "sha256": "26a6c54ef79a7df1b2697553312939a8180237d930bd7dd0424f820f1ad869ed"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Court/Meshes/CenterStrap.asset",
+      "bytes": 5881,
+      "sha256": "2efd5e8ed8ca79db0524850504bfc2fd5e6e81c9df533d47ed0d6fa0e8c8752b"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Court/Meshes/CenterStrap.asset.meta",
+      "bytes": 188,
+      "sha256": "29d374e4fa5e2ea1d5f413522741e368a566325fa956094ad6e7eadf29a575a0"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Court/Meshes/CourtMarkings.asset",
+      "bytes": 40541,
+      "sha256": "f538435c2ba71c9a20101170ac35bc3508ea99706ba167dae7faf9c0b18c5521"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Court/Meshes/CourtMarkings.asset.meta",
+      "bytes": 188,
+      "sha256": "e2c61ea84f541156bafd2e4ffc2a47a4697af3b1cf7513050690202e594eff42"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Court/Meshes/CourtSurface.asset",
+      "bytes": 15659,
+      "sha256": "4cad1bd9b62a5c3323e499559d285cd7ae82cfe59b483b662e7792579584b4c5"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Court/Meshes/CourtSurface.asset.meta",
+      "bytes": 188,
+      "sha256": "d59e82b32f8ffb527af6e1dab07f686e0ef042205f4fac844e3280b46f2759ad"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Court/Meshes/FenceSegment_LOD0.asset",
+      "bytes": 25217,
+      "sha256": "c403bac2469adeb4c71f606b4427b79551374d2f8e800db08c91dc5dc49aeb77"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Court/Meshes/FenceSegment_LOD0.asset.meta",
+      "bytes": 188,
+      "sha256": "83f88dc8cc7b9907f33e8c782d49a2065bd5e8f1af13c0d4214756abe446f8e8"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Court/Meshes/FenceSegment_LOD1.asset",
+      "bytes": 14281,
+      "sha256": "536d7c09842adc1d00c40602897d29db9239f2d0fd318e80ea7e3cd13ac469cd"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Court/Meshes/FenceSegment_LOD1.asset.meta",
+      "bytes": 188,
+      "sha256": "46228f99bf67e2401a2472df01702df75719790f0e540ad0cfb276229f5d67a5"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Court/Meshes/GroundSurround.asset",
+      "bytes": 3826,
+      "sha256": "3381214c54ab2ad71558a879eb0bc9ce2e20a09021ae8455aeb011c587e5b17d"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Court/Meshes/GroundSurround.asset.meta",
+      "bytes": 188,
+      "sha256": "5664d60165194252a3e12c0dca3fc8c66d8ed6810385de0f5fc4f1d0b93a1b0c"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Court/Meshes/LightPole_LOD0.asset",
+      "bytes": 26170,
+      "sha256": "ede5f767cd35f3785eac1b58020ce455be130504307af88e4d2bb6c4349623fa"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Court/Meshes/LightPole_LOD0.asset.meta",
+      "bytes": 188,
+      "sha256": "cccc81dadca5203ec2f2987c1d28281a1aa2fd416f5d8d0023d3804b87533cac"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Court/Meshes/LightPole_LOD1.asset",
+      "bytes": 17649,
+      "sha256": "063da8ee5ea34402714f0b454081661ebf9068fcf58f5c204d647b6fbdc86ec4"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Court/Meshes/LightPole_LOD1.asset.meta",
+      "bytes": 188,
+      "sha256": "4e1bf2f275fa1887dda356f1504699eee5028d83ecedca4b75cabd531002f87c"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Court/Meshes/NetCloth.asset",
+      "bytes": 29554,
+      "sha256": "4d27105d87473002bcbfda7b3739a32d1a628040e094b45b8593244847109d2d"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Court/Meshes/NetCloth.asset.meta",
+      "bytes": 188,
+      "sha256": "1d54a86180c882a02dc5e077c3cf475cc8a682d1993da814a368dec41fc8e8fa"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Court/Meshes/NetPost.asset",
+      "bytes": 34985,
+      "sha256": "e170b1bf23fbca2faaba6700229d927d9ed58eb0adf6365096cf0f2ed15696d8"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Court/Meshes/NetPost.asset.meta",
+      "bytes": 188,
+      "sha256": "2af97257fe725c24f7b9365be0cf704064a492f710becbb22e637f774689f16a"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Court/Meshes/NetTopTape.asset",
+      "bytes": 160139,
+      "sha256": "8f0a447ac4e9228ebfe558c0d5c1d87710e820cab4e216f892cd9d57345adc46"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Court/Meshes/NetTopTape.asset.meta",
+      "bytes": 188,
+      "sha256": "407c0d52766caa6a3dd2f2ba4f3d49954acac23ba68b67b28d236ffa2e5c0d35"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Court/Meshes/Runoff.asset",
+      "bytes": 5031,
+      "sha256": "3e124a56269321e9025ac7de3a9fdd9453fb8bbc7a4ad96bc8b3220078627a1b"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Court/Meshes/Runoff.asset.meta",
+      "bytes": 188,
+      "sha256": "eadb5fde573f3d9243ae7255916bfcd5d91526e45bde2e4bb20334afe08ec012"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Court/Meshes/Tree_LOD0.asset",
+      "bytes": 46917,
+      "sha256": "7fe1284e45ff5112b5c0e9e0c42f9a0900ed4fa46fadfc834d71bf7b0d8de18f"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Court/Meshes/Tree_LOD0.asset.meta",
+      "bytes": 188,
+      "sha256": "2b94a909f2dbe2b63f1184261c9b8c8fdfbc421d54a4364b365020943a480a8e"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Court/Meshes/Tree_LOD1.asset",
+      "bytes": 15261,
+      "sha256": "d71276048cb7d57038468b958457c2949dc26c68dc84584322a316f2037f61b8"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Court/Meshes/Tree_LOD1.asset.meta",
+      "bytes": 188,
+      "sha256": "675b6a9b91cb03ac5b4f6651eb5bc74178c36ab6ef0b1639ffe4cddc6fc14126"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Court/Textures/NetGrid_1024.png",
+      "bytes": 22612,
+      "sha256": "b6d57de6cb3a3bb4f323433a6c7e6c72691a7c3cff9df095eb03ef0db68dc25e"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Court/Textures/NetGrid_1024.png.meta",
+      "bytes": 3364,
+      "sha256": "e7ee24c2cc5f88341d02df2ceb3e097ee26fc4c788a5daf20194eff38997eadc"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Equipment/equipment-manifest.json",
+      "bytes": 2242,
+      "sha256": "f9c656d03722c74ff076b1fa0a7036c8cbdaa1ef69429094e25b4f72db29f12d"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Equipment/equipment-manifest.json.meta",
+      "bytes": 158,
+      "sha256": "6d2c825295735bc59d0477e559871f8861253012967163e5c567a132b53dedd0"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Equipment/MT_EquipmentAtlas.mat",
+      "bytes": 3947,
+      "sha256": "c0abf029561d5d8b3f57a0313852076cdb85102d34b48856249ef4e4522249b8"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Equipment/MT_EquipmentAtlas.mat.meta",
+      "bytes": 137,
+      "sha256": "c3c275d6378a0bdb8e516e0b5f83daa79d7c37260beafccbe5c61a71cdeba990"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Equipment/README.md",
+      "bytes": 14335,
+      "sha256": "b7b49f894d13fcaedb4152dab794cb86d04569d72613d4d6cbc177d495cdb9f1"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Equipment/README.md.meta",
+      "bytes": 158,
+      "sha256": "0ce22fa651c30b07772cc92f736bf08a14f6b358669d1d0c31bbeaa64d988d6d"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Equipment/Resources.meta",
+      "bytes": 172,
+      "sha256": "d34729b0fee045033f7c94d6ac9de5f49a4aaa0685032652fe36229c5c91836d"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Equipment/Textures.meta",
+      "bytes": 172,
+      "sha256": "53336b283de7b51866c7d99257d320678277c871a73061372a814986d1fa6047"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Equipment/Resources/MotionTennis.meta",
+      "bytes": 172,
+      "sha256": "1137b9128743e7d839899c27f3e5d83361bea736d393d086e94b3a9da4b2bf9a"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Equipment/Resources/MotionTennis/Equipment.meta",
+      "bytes": 172,
+      "sha256": "e82762335e8e44135653dcec3e22134ab84cfc934110763e58cb8849f430cf4c"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Equipment/Resources/MotionTennis/Equipment/BallProxy.fbm.meta",
+      "bytes": 172,
+      "sha256": "afcbc312b294078fb8e5db8ea70948ee6b3ffb2ed9ddacd20692660e096218a4"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Equipment/Resources/MotionTennis/Equipment/BallProxy.fbx",
+      "bytes": 36316,
+      "sha256": "45dc7630c516425bd07180b1cc014bb13cfb98540d23f4015a310b01f79cc968"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Equipment/Resources/MotionTennis/Equipment/BallProxy.fbx.meta",
+      "bytes": 2861,
+      "sha256": "29ef80e95969f7235b7abe7deb9c633c0ec85dab2f2a308034ca11150975f650"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Equipment/Resources/MotionTennis/Equipment/EquipmentPresentationSettings.asset",
+      "bytes": 709,
+      "sha256": "fbeccda195900c64992926469e19148aef97d3b4a0f5b8136c5d86d70edc568d"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Equipment/Resources/MotionTennis/Equipment/EquipmentPresentationSettings.asset.meta",
+      "bytes": 189,
+      "sha256": "bc33636fb2ea62c690047fbf770054201097bf79ada55d3e36d8b9f83e71c4b0"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Equipment/Resources/MotionTennis/Equipment/RacketCoral.fbm.meta",
+      "bytes": 172,
+      "sha256": "de25ed564cafb22d47449ad115d9210c3a76daf84e80de953a1e2d65980b16ce"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Equipment/Resources/MotionTennis/Equipment/RacketCoral.fbx",
+      "bytes": 71020,
+      "sha256": "af294368e17b20c147881b8119b41067466cbb7d2e9732a49b6d84f609bc9f8a"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Equipment/Resources/MotionTennis/Equipment/RacketCoral.fbx.meta",
+      "bytes": 2861,
+      "sha256": "500b1e2c9c9905113a8b2e4d5b669f8fe24916763242320ec7ced0267a0daada"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Equipment/Resources/MotionTennis/Equipment/RacketProxy.fbm.meta",
+      "bytes": 172,
+      "sha256": "efb6fb97e47cec7eb066a6f1a6bef8ced727a26717a4834eac85518bf300531c"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Equipment/Resources/MotionTennis/Equipment/RacketProxy.fbx",
+      "bytes": 38204,
+      "sha256": "69dcf48ba8c3698e494b52161b32ae41baa150f3e69e87728b2ab02ad24fad0f"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Equipment/Resources/MotionTennis/Equipment/RacketProxy.fbx.meta",
+      "bytes": 2861,
+      "sha256": "3abb35862b11c000a5aef546cc281fbab38bd9bcb807ced7ed28f852d49c1295"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Equipment/Resources/MotionTennis/Equipment/RacketTeal.fbm.meta",
+      "bytes": 172,
+      "sha256": "62f46fb2de3a4a4b39db236a5da6b87ac3e72daead9bc003ab3fe5a49fffede0"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Equipment/Resources/MotionTennis/Equipment/RacketTeal.fbx",
+      "bytes": 71324,
+      "sha256": "d81a013bbe60dd5ad0dc0a0f8a9ddde958e211f12cccbc68e745e9c06026b014"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Equipment/Resources/MotionTennis/Equipment/RacketTeal.fbx.meta",
+      "bytes": 2861,
+      "sha256": "683e6e73006b9832443872df1d0aec4c63d545e4af0d89a9c9624107c6e9ca6e"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Equipment/Resources/MotionTennis/Equipment/SoftDisc.png",
+      "bytes": 2175,
+      "sha256": "56258720605f20cabcbe29d2a0251f509b2e9da4066d28315ffe83f6eaf71675"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Equipment/Resources/MotionTennis/Equipment/SoftDisc.png.meta",
+      "bytes": 3362,
+      "sha256": "1c7acee391fdf34fafaebfe731b09b276ec4419dcc6fb2a84a86ac5875505d94"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Equipment/Resources/MotionTennis/Equipment/SoftEffect.mat",
+      "bytes": 4087,
+      "sha256": "bcf0b2fcd6ce85f9031acab88ca81903ccb3a4e32cb22e139a9d7c3ba233d71d"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Equipment/Resources/MotionTennis/Equipment/SoftEffect.mat.meta",
+      "bytes": 188,
+      "sha256": "a30fd2d52f9d742a7785c457e1c1dd30e1df6bab8a328bb4444422ee460df135"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Equipment/Resources/MotionTennis/Equipment/TennisBall.fbm.meta",
+      "bytes": 172,
+      "sha256": "d1bb2cdd7fbab38989c60ccc4b388e7e19e9540ce754a51f001e137ebb47ddd2"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Equipment/Resources/MotionTennis/Equipment/TennisBall.fbx",
+      "bytes": 54652,
+      "sha256": "418fc8deea79f14cc06bc09fb8f63d09b00088947b11fef0cd80c6ce141d5df2"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Equipment/Resources/MotionTennis/Equipment/TennisBall.fbx.meta",
+      "bytes": 2861,
+      "sha256": "16d7d2d5c277e7e5d195786d41ee51745587b93c6df067492b8fc21d13c5f4da"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Equipment/Resources/MotionTennis/Equipment/BallProxy.fbm/EquipmentAtlas.png",
+      "bytes": 7534,
+      "sha256": "9619fce6bf4c46eff98c1cecfb90f526c91b132327fa7f7293a01a2bf118b08c"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Equipment/Resources/MotionTennis/Equipment/BallProxy.fbm/EquipmentAtlas.png.meta",
+      "bytes": 3364,
+      "sha256": "d58c5b57e3240185a1fdd755d448c4c2219eaa6df462fa39b082466423253953"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Equipment/Resources/MotionTennis/Equipment/RacketCoral.fbm/EquipmentAtlas.png",
+      "bytes": 7534,
+      "sha256": "9619fce6bf4c46eff98c1cecfb90f526c91b132327fa7f7293a01a2bf118b08c"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Equipment/Resources/MotionTennis/Equipment/RacketCoral.fbm/EquipmentAtlas.png.meta",
+      "bytes": 3364,
+      "sha256": "51a726ce1983a73278fd296a908d6f8a1b9a9c0e2f0150e4acf5c08fa8cb43a8"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Equipment/Resources/MotionTennis/Equipment/RacketProxy.fbm/EquipmentAtlas.png",
+      "bytes": 7534,
+      "sha256": "9619fce6bf4c46eff98c1cecfb90f526c91b132327fa7f7293a01a2bf118b08c"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Equipment/Resources/MotionTennis/Equipment/RacketProxy.fbm/EquipmentAtlas.png.meta",
+      "bytes": 3364,
+      "sha256": "b37ec007f44c45e1d458940c92cc48025ff1eaffec7d6e3452273e09bb5346fb"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Equipment/Resources/MotionTennis/Equipment/RacketTeal.fbm/EquipmentAtlas.png",
+      "bytes": 7534,
+      "sha256": "9619fce6bf4c46eff98c1cecfb90f526c91b132327fa7f7293a01a2bf118b08c"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Equipment/Resources/MotionTennis/Equipment/RacketTeal.fbm/EquipmentAtlas.png.meta",
+      "bytes": 3364,
+      "sha256": "3c99b11afeb11a994e63af29dd597e111c3d313942543dfdc92abe17775a2959"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Equipment/Resources/MotionTennis/Equipment/TennisBall.fbm/EquipmentAtlas.png",
+      "bytes": 7534,
+      "sha256": "9619fce6bf4c46eff98c1cecfb90f526c91b132327fa7f7293a01a2bf118b08c"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Equipment/Resources/MotionTennis/Equipment/TennisBall.fbm/EquipmentAtlas.png.meta",
+      "bytes": 3364,
+      "sha256": "043b429bd41ba7a9bee22bd112d1f77c502b9a6bc3a94ffcc4f55dd671aef8a1"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Equipment/Textures/EquipmentAtlas.png",
+      "bytes": 7534,
+      "sha256": "9619fce6bf4c46eff98c1cecfb90f526c91b132327fa7f7293a01a2bf118b08c"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Equipment/Textures/EquipmentAtlas.png.meta",
+      "bytes": 3364,
+      "sha256": "eea5ea60c8e5d98a26e42c0bf170fb97c824d29b9f0183be3079a57d76c05bc7"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Equipment/Textures/SoftDisc.png",
+      "bytes": 2175,
+      "sha256": "56258720605f20cabcbe29d2a0251f509b2e9da4066d28315ffe83f6eaf71675"
+    },
+    {
+      "path": "Assets/MotionTennis/Art/Equipment/Textures/SoftDisc.png.meta",
+      "bytes": 3362,
+      "sha256": "b804f774eda7810512d30edc8773751c08bfe3bcd7d58fea45f7e050ed16cd61"
+    },
+    {
+      "path": "Assets/MotionTennis/Design/Arm-Down-Calibration.md",
+      "bytes": 6079,
+      "sha256": "7cb29e4f50e2b77f6a6b89892809ea7ebaf49e7f3fd1bc75c9ed00a8cc3756f5"
+    },
+    {
+      "path": "Assets/MotionTennis/Design/Arm-Down-Calibration.md.meta",
+      "bytes": 155,
+      "sha256": "cabced45ca1a393aa654c8865d8d6e097ab6a99e40ae077dd1af9264c76d3b22"
+    },
+    {
+      "path": "Assets/MotionTennis/Design/Physics-UDP.md",
+      "bytes": 5994,
+      "sha256": "93d29054705765e02c77922319979a2129b9e7dd490beec51ecacd85d8092014"
+    },
+    {
+      "path": "Assets/MotionTennis/Design/Physics-UDP.md.meta",
+      "bytes": 155,
+      "sha256": "5b09ff33ccf1a175c95a15b4a649bf1a744649f612135be013e940a17a78e54a"
+    },
+    {
+      "path": "Assets/MotionTennis/Design/Pi-Mock-Lobby.md",
+      "bytes": 1021,
+      "sha256": "a606dfebf055b43e7a6e1ba0ffbfd818d1a7d84e0d1b79b8e34d881dc8a8b011"
+    },
+    {
+      "path": "Assets/MotionTennis/Design/Pi-Mock-Lobby.md.meta",
+      "bytes": 158,
+      "sha256": "c9392761f46dccf3cf57c2190b5caa209e73a254bffb365ceedd81cb15c2ac54"
+    },
+    {
+      "path": "Assets/MotionTennis/Design/Pi-Mock-Rackets.md",
+      "bytes": 12847,
+      "sha256": "73ec090a59eaa7a6abd0a9a3b09f9ac44ae19988093f1b8b6e4be15a90effd19"
+    },
+    {
+      "path": "Assets/MotionTennis/Design/Pi-Mock-Rackets.md.meta",
+      "bytes": 158,
+      "sha256": "c15b877f1be53ca4982aaceb81cbfdcf698005f475c2316430bddf27c64f52a6"
+    },
+    {
+      "path": "Assets/MotionTennis/Editor/Court.meta",
+      "bytes": 172,
+      "sha256": "4a508c3bf149a7a7501ab296b33289ce9bd8f3912e93b8135d37baf14e8a09a4"
+    },
+    {
+      "path": "Assets/MotionTennis/Editor/EquipmentModelImporter.cs",
+      "bytes": 5214,
+      "sha256": "a5a075b9594d418770057ebec7a4f46db29f6751e9071341ea12ed585e2e97fd"
+    },
+    {
+      "path": "Assets/MotionTennis/Editor/EquipmentModelImporter.cs.meta",
+      "bytes": 243,
+      "sha256": "327e7d22ea316aa897054fb563cfd7d24a5aae7b18a6642f1578418269b6c31f"
+    },
+    {
+      "path": "Assets/MotionTennis/Editor/InGameHudBuilder.cs",
+      "bytes": 10236,
+      "sha256": "10d050b34c12be0f84ca61cbb87d9d584d75487c5863a02babe2372153ca2b78"
+    },
+    {
+      "path": "Assets/MotionTennis/Editor/InGameHudBuilder.cs.meta",
+      "bytes": 59,
+      "sha256": "49904595f95fb2159e02ef980e21d4540250ac5507409b0640c9b67cc6b94bba"
+    },
+    {
+      "path": "Assets/MotionTennis/Editor/InGameHudReview.cs",
+      "bytes": 8859,
+      "sha256": "9863c3a35d200cdcb242844eb5cca3572e9cd499cf15cf2af8a8a092449e3156"
+    },
+    {
+      "path": "Assets/MotionTennis/Editor/InGameHudReview.cs.meta",
+      "bytes": 59,
+      "sha256": "820e5eb19de4462cb1fe2f940f7559cd8ecb5f2c93da448db301ccc2e01ea37a"
+    },
+    {
+      "path": "Assets/MotionTennis/Editor/LobbyBuilder.cs",
+      "bytes": 14045,
+      "sha256": "bb8b07c54cf1326732d7dd01caf49f49b57eb5d86ec139ee9877422d40ce5cc7"
+    },
+    {
+      "path": "Assets/MotionTennis/Editor/LobbyBuilder.cs.meta",
+      "bytes": 59,
+      "sha256": "2170c7959f89cec1c7caa79231a9d928a2fee21ea7bcdb9f6bbdf69c12d28c4d"
+    },
+    {
+      "path": "Assets/MotionTennis/Editor/LobbyReview.cs",
+      "bytes": 7274,
+      "sha256": "3c1a4292f03d82cb197554a9e76edf8d84c994bcd417e86fbcf1db2f055755c7"
+    },
+    {
+      "path": "Assets/MotionTennis/Editor/LobbyReview.cs.meta",
+      "bytes": 59,
+      "sha256": "b115681d0186dc38c260ac1e3ce0e495a21193dbbd0b459caf139b70b7cc05b3"
+    },
+    {
+      "path": "Assets/MotionTennis/Editor/MotionTennis.Presentation.Editor.asmdef",
+      "bytes": 313,
+      "sha256": "e8d617842740002c08cc4b621e2f63924f148a2e5797c5ec8a0702d019ba2900"
+    },
+    {
+      "path": "Assets/MotionTennis/Editor/MotionTennis.Presentation.Editor.asmdef.meta",
+      "bytes": 166,
+      "sha256": "2eac69acfde3f88b827cc275572cc56170ff6a23b9cfb1b90d80f81d101e21f6"
+    },
+    {
+      "path": "Assets/MotionTennis/Editor/PiMockSceneBuilder.cs",
+      "bytes": 2598,
+      "sha256": "1cd056f207fea6cfaa6be18288aa186fe2362ab0e5df4ff20594088c680b3768"
+    },
+    {
+      "path": "Assets/MotionTennis/Editor/PiMockSceneBuilder.cs.meta",
+      "bytes": 254,
+      "sha256": "62e67a7ef7f330b52dfcb344319da595f480d7b1909a81b4cc7aa827e14610d5"
+    },
+    {
+      "path": "Assets/MotionTennis/Editor/PlayerAppearanceSetup.cs",
+      "bytes": 4342,
+      "sha256": "14fc7b21c730ee0d0adbf8ba476810049dd048bcdce70878698b151fbadfdcf9"
+    },
+    {
+      "path": "Assets/MotionTennis/Editor/PlayerAppearanceSetup.cs.meta",
+      "bytes": 244,
+      "sha256": "b11d389f432b74cfb417e28f2fb8a8db7c1b36352c325156ee22f7bf3c8eb950"
+    },
+    {
+      "path": "Assets/MotionTennis/Editor/PlayerModelImporter.cs",
+      "bytes": 13539,
+      "sha256": "38e437f7886fb209840279f5a858f88e63c3d8b3d983bf91cada72121656b49b"
+    },
+    {
+      "path": "Assets/MotionTennis/Editor/PlayerModelImporter.cs.meta",
+      "bytes": 243,
+      "sha256": "dfc1895ee7b2ffaf1d56d7afdd1c7be90171c440c9c35f599e0462d1ea1c65d7"
+    },
+    {
+      "path": "Assets/MotionTennis/Editor/PlayerReviewBuilder.cs",
+      "bytes": 7418,
+      "sha256": "f64e2310d3146b1467697bcc4674137ae084a3733547c99ffad8997fde4be577"
+    },
+    {
+      "path": "Assets/MotionTennis/Editor/PlayerReviewBuilder.cs.meta",
+      "bytes": 243,
+      "sha256": "6c9105223b671d620b4d3085d095d36e11bad78d07338a3da238a92ac2df25c4"
+    },
+    {
+      "path": "Assets/MotionTennis/Editor/PresentationFoundationBuilder.cs",
+      "bytes": 20874,
+      "sha256": "a8d7c379159505e1300e8d3ae3d34d516b382608cb312299cfc50c13161df8b2"
+    },
+    {
+      "path": "Assets/MotionTennis/Editor/PresentationFoundationBuilder.cs.meta",
+      "bytes": 59,
+      "sha256": "a0846247e84699b2441a09a864711ac1daeb98fd2d4538aef6dd869e6f1e9cb3"
+    },
+    {
+      "path": "Assets/MotionTennis/Editor/SplitScreenBuilder.cs",
+      "bytes": 12414,
+      "sha256": "470802e0b31526264fab4fed46b62db3544b17f116937994343f89c8df1635c9"
+    },
+    {
+      "path": "Assets/MotionTennis/Editor/SplitScreenBuilder.cs.meta",
+      "bytes": 59,
+      "sha256": "0b16874d45f1e5f6beb741eb7d41709a58d14e7db49dcc6367231cd5ca8c3d4e"
+    },
+    {
+      "path": "Assets/MotionTennis/Editor/SplitScreenReview.cs",
+      "bytes": 8707,
+      "sha256": "fa824c64b91e77f546137e90a7b78481c40dd6fa335116494324c68aa28de049"
+    },
+    {
+      "path": "Assets/MotionTennis/Editor/SplitScreenReview.cs.meta",
+      "bytes": 59,
+      "sha256": "2a9b6ea092ce804bbeb2fd00928748f6ec8d4aed570b3b41eaa94fbcee0cc8a0"
+    },
+    {
+      "path": "Assets/MotionTennis/Editor/StartInterfaceBuilder.cs",
+      "bytes": 21085,
+      "sha256": "51540324e0176fb1c6bec81ca3ddec551bc91d613edc881305d35c047a7dd98c"
+    },
+    {
+      "path": "Assets/MotionTennis/Editor/StartInterfaceBuilder.cs.meta",
+      "bytes": 59,
+      "sha256": "1ffe644cc2fac743d54f2ea16e0bdc14b20b14fa54246e3e1686ab3d836cd690"
+    },
+    {
+      "path": "Assets/MotionTennis/Editor/StartInterfaceReview.cs",
+      "bytes": 6562,
+      "sha256": "d33e6fc912c4bdf8521a94c4eaa2e9807d088506f92ce90a65e00879ad6c820c"
+    },
+    {
+      "path": "Assets/MotionTennis/Editor/StartInterfaceReview.cs.meta",
+      "bytes": 59,
+      "sha256": "4d3c7d36d7d492bef899ef6db3e447a32f5182cbd7b8e011ba85665e7d793219"
+    },
+    {
+      "path": "Assets/MotionTennis/Editor/Court/CourtAssetExporter.cs",
+      "bytes": 12773,
+      "sha256": "69a02c9cad7e1bc745b9b37f0229a4227652128467401b45a87e255f84e8b994"
+    },
+    {
+      "path": "Assets/MotionTennis/Editor/Court/CourtAssetExporter.cs.meta",
+      "bytes": 59,
+      "sha256": "24eef238a5cfc9f6042829f86ecaaf1f95572ecdabefa7f4d3b07f74494eefe9"
+    },
+    {
+      "path": "Assets/MotionTennis/Editor/Court/CourtReviewRenderer.cs",
+      "bytes": 3803,
+      "sha256": "17806d829e63f1e4ca91ddc5c56897bc20fa226f478fa4ea8c51bd4bb1c41147"
+    },
+    {
+      "path": "Assets/MotionTennis/Editor/Court/CourtReviewRenderer.cs.meta",
+      "bytes": 59,
+      "sha256": "eae884e8b6276fd8aacf99940bbb807bc457d3c9b4b8fc5284f41fe1b5d9ba12"
+    },
+    {
+      "path": "Assets/MotionTennis/Editor/Court/CourtVenueBuilder.cs",
+      "bytes": 23520,
+      "sha256": "3a332f6b44dec5239d7787bbfd5ae31c5bbd92994e7717995baa690880e76f49"
+    },
+    {
+      "path": "Assets/MotionTennis/Editor/Court/CourtVenueBuilder.cs.meta",
+      "bytes": 59,
+      "sha256": "0c547b78219120757a514deac48845c5a425f43a76fb8745ddb2f53a624d152a"
+    },
+    {
+      "path": "Assets/MotionTennis/Editor/Court/MeshComposer.cs",
+      "bytes": 5452,
+      "sha256": "c13b1008dc337f37d43b6ecd406fd7089d375d756cc1d7a34de5037589cdce82"
+    },
+    {
+      "path": "Assets/MotionTennis/Editor/Court/MeshComposer.cs.meta",
+      "bytes": 59,
+      "sha256": "91fd7503a8c7c337102b0446c397c338f57731a6797e9a888e9fe283d253d6f0"
+    },
+    {
+      "path": "Assets/MotionTennis/Materials/Court.meta",
+      "bytes": 172,
+      "sha256": "d5f3131f83063c8aae98aa7d89350d538f727a196517853e55f9c0c75377e951"
+    },
+    {
+      "path": "Assets/MotionTennis/Materials/Court/CourtTeal.mat",
+      "bytes": 3878,
+      "sha256": "17929f558b0ae9ba8d9362b9fc613216759a6d3e0f5e1a6cb495ea430cbfe754"
+    },
+    {
+      "path": "Assets/MotionTennis/Materials/Court/CourtTeal.mat.meta",
+      "bytes": 188,
+      "sha256": "e7239b9a5e5caaeb6e5bd3e701211d986d1c143f0f1d259ff031dd52153aafe1"
+    },
+    {
+      "path": "Assets/MotionTennis/Materials/Court/Grass.mat",
+      "bytes": 3876,
+      "sha256": "26333e943deb428e002e92d8410b24d09e199bb5a071a2ed1c33861033717205"
+    },
+    {
+      "path": "Assets/MotionTennis/Materials/Court/Grass.mat.meta",
+      "bytes": 188,
+      "sha256": "1da948fd76f46f54ff4792bba2efd1b70947abd685c426fe7bbf9dc46e07bd58"
+    },
+    {
+      "path": "Assets/MotionTennis/Materials/Court/InkMetal.mat",
+      "bytes": 3880,
+      "sha256": "faec9f3b3267bc2663d26cd26e22420b33f29be4416ae207948717ec9929d34b"
+    },
+    {
+      "path": "Assets/MotionTennis/Materials/Court/InkMetal.mat.meta",
+      "bytes": 188,
+      "sha256": "8e3b8ee84f7ff2fe2b6f7e6f465e5c888e0d6e8d4f02b2c885052b697fae5e6e"
+    },
+    {
+      "path": "Assets/MotionTennis/Materials/Court/Leaves.mat",
+      "bytes": 3876,
+      "sha256": "5cc2a6cb1b5c3586492758bf7ba436134d0a894e046d122352ca2fe27ef9a766"
+    },
+    {
+      "path": "Assets/MotionTennis/Materials/Court/Leaves.mat.meta",
+      "bytes": 188,
+      "sha256": "b5d8f23e59dc2c433ffbb4f976cc95648df7144d0e94bc4d50ef2472e88d492f"
+    },
+    {
+      "path": "Assets/MotionTennis/Materials/Court/LeavesLight.mat",
+      "bytes": 3880,
+      "sha256": "a00646cbc05e0424500ce398fa2ca03ef466b87a2caa8e6d1c0f293d3dbe811a"
+    },
+    {
+      "path": "Assets/MotionTennis/Materials/Court/LeavesLight.mat.meta",
+      "bytes": 188,
+      "sha256": "42aef2bcef9f03e26ebf7f1501519b02462880c09eb1f530b4692730925c7e88"
+    },
+    {
+      "path": "Assets/MotionTennis/Materials/Court/NetGrid.mat",
+      "bytes": 4020,
+      "sha256": "e13c9b913189069c71de22bef60dd80b2768a839b5a00d856f793722353873ac"
+    },
+    {
+      "path": "Assets/MotionTennis/Materials/Court/NetGrid.mat.meta",
+      "bytes": 188,
+      "sha256": "8e0feddfdaed2a113f2dad719a3264b276fe6fce2ee4a9e84380d487fc29cb4c"
+    },
+    {
+      "path": "Assets/MotionTennis/Materials/Court/ReviewBall.mat",
+      "bytes": 3880,
+      "sha256": "3b231752ce01414dda7c820723617215bd3f8cc04b5a022ed83b64fdf8a284c9"
+    },
+    {
+      "path": "Assets/MotionTennis/Materials/Court/ReviewBall.mat.meta",
+      "bytes": 188,
+      "sha256": "61e8e0aabace9c180f4a9f8bb93aacbb0b4fca2b085de129fda0cdb9c3343e51"
+    },
+    {
+      "path": "Assets/MotionTennis/Materials/Court/ReviewSkin.mat",
+      "bytes": 3878,
+      "sha256": "788060aa72001653ecd2f337567d089a638d9f4db0fd42ce969ece6ef094fad4"
+    },
+    {
+      "path": "Assets/MotionTennis/Materials/Court/ReviewSkin.mat.meta",
+      "bytes": 188,
+      "sha256": "6e29df53885c3c39ecf9d26f0911efebbaa3705fcb493e19c91af60bb2dae851"
+    },
+    {
+      "path": "Assets/MotionTennis/Materials/Court/ReviewTeamA.mat",
+      "bytes": 3882,
+      "sha256": "b1a4dde7b3b26f9ba707d634630b5b80ea687531713c75787524d8e3c1ea4584"
+    },
+    {
+      "path": "Assets/MotionTennis/Materials/Court/ReviewTeamA.mat.meta",
+      "bytes": 188,
+      "sha256": "98b84778d90f7d34b7bc59f021d7c2ddecf12d11227c89721a77faf7427b6e01"
+    },
+    {
+      "path": "Assets/MotionTennis/Materials/Court/ReviewTeamB.mat",
+      "bytes": 3882,
+      "sha256": "7e098212bc59c0822af173032b63771416eee7a81333be0ad19fef30e667d2a1"
+    },
+    {
+      "path": "Assets/MotionTennis/Materials/Court/ReviewTeamB.mat.meta",
+      "bytes": 188,
+      "sha256": "c05a2cbfb2e19835a5145c73e0ff913fb41a95021ceb16c8d13f7b691f4bc851"
+    },
+    {
+      "path": "Assets/MotionTennis/Materials/Court/Runoff.mat",
+      "bytes": 3877,
+      "sha256": "94d93d087e1b778777a06d2d13c356856a8f4163b2428c3b6915bdf177bf0a7d"
+    },
+    {
+      "path": "Assets/MotionTennis/Materials/Court/Runoff.mat.meta",
+      "bytes": 188,
+      "sha256": "c6eba1ea86f97ec8901beb076ca23f9ba59c06be6b2736b9d1f26722f43826df"
+    },
+    {
+      "path": "Assets/MotionTennis/Materials/Court/WarmLines.mat",
+      "bytes": 3865,
+      "sha256": "6cf26a69b241161e18811c2c6b9415b23dd7a61c410d3dd5ff32199699b24220"
+    },
+    {
+      "path": "Assets/MotionTennis/Materials/Court/WarmLines.mat.meta",
+      "bytes": 188,
+      "sha256": "b4ac1e37bd33bca9542f8718e6c991d8dd8372405e8a2a59b28f43fa20689330"
+    },
+    {
+      "path": "Assets/MotionTennis/Materials/Court/WarmWood.mat",
+      "bytes": 3879,
+      "sha256": "b1c366e28dbe4f90ed4748c8dab428bc15845c65bb9996a1267f65697a6d9d4a"
+    },
+    {
+      "path": "Assets/MotionTennis/Materials/Court/WarmWood.mat.meta",
+      "bytes": 188,
+      "sha256": "b81f7d703ab67f38732722aee638d614e8285ad99316b6c1e00505dacbf3072f"
+    },
+    {
+      "path": "Assets/MotionTennis/PhysicsUdp/MotionTennis.PhysicsUdp.asmdef",
+      "bytes": 136,
+      "sha256": "55bfd2d20548f3fe30632515008d3b61bc302652b8de4637d88f65ca002a404f"
+    },
+    {
+      "path": "Assets/MotionTennis/PhysicsUdp/MotionTennis.PhysicsUdp.asmdef.meta",
+      "bytes": 166,
+      "sha256": "bfc5b4b5fa000b3a73af95054d0f8b1cc7d33787fab9c41cf39e56fd63465992"
+    },
+    {
+      "path": "Assets/MotionTennis/PhysicsUdp/PhysicsCodec.cs",
+      "bytes": 10481,
+      "sha256": "6b915506e32bd4deea7171abc62526c77408d959c09afb49946e8fdca69da086"
+    },
+    {
+      "path": "Assets/MotionTennis/PhysicsUdp/PhysicsCodec.cs.meta",
+      "bytes": 59,
+      "sha256": "ea63aa780f716ffc1542309a476487d6fdfb3ebd857299327d42d24eddc917bf"
+    },
+    {
+      "path": "Assets/MotionTennis/PhysicsUdp/PhysicsMessages.cs",
+      "bytes": 5573,
+      "sha256": "92b340e2e62d3e64127e2125322980a5fed2e04657cc9ea045cf0d2e58b58cba"
+    },
+    {
+      "path": "Assets/MotionTennis/PhysicsUdp/PhysicsMessages.cs.meta",
+      "bytes": 59,
+      "sha256": "fcaadc920826aeb5e3402da88c199148ea80b24925a2ce2e004a8257e9ebba50"
+    },
+    {
+      "path": "Assets/MotionTennis/PhysicsUdp/PhysicsUdpEndpoint.cs",
+      "bytes": 23606,
+      "sha256": "651f14f8eb79deefad57cea99e7bb2dc084343cf3affb3f4b0ee65c1fb32b66f"
+    },
+    {
+      "path": "Assets/MotionTennis/PhysicsUdp/PhysicsUdpEndpoint.cs.meta",
+      "bytes": 59,
+      "sha256": "856a6290e7da7b0b90b5ea5bda77fc20b145416bf4918ff32f589b328939a9f5"
+    },
+    {
+      "path": "Assets/MotionTennis/PhysicsUdp/RawUdpDiagnostics.cs",
+      "bytes": 2465,
+      "sha256": "262732a32367b19dd6ce7c507e3ec4ccbea8e2df4a7e6dde0209f99eeb0ec43c"
+    },
+    {
+      "path": "Assets/MotionTennis/PhysicsUdp/RawUdpDiagnostics.cs.meta",
+      "bytes": 243,
+      "sha256": "66f313f01795e9aeea4512e10feebc31801b2476dca26c37db41da09b2d07f41"
+    },
+    {
+      "path": "Assets/MotionTennis/PhysicsUdp/UdpPacketCapture.cs",
+      "bytes": 9966,
+      "sha256": "c222da152d2f6f8558957819b4b76df1975a8634f7aa64a4784b1acc9476a0a7"
+    },
+    {
+      "path": "Assets/MotionTennis/PhysicsUdp/UdpPacketCapture.cs.meta",
+      "bytes": 59,
+      "sha256": "787f92f8557c0dc31293e3f2a40f11e56c44fca3a86b7fb38b9967cae0d45f19"
+    },
+    {
+      "path": "Assets/MotionTennis/Prefabs/Court.meta",
+      "bytes": 172,
+      "sha256": "e06d36710f7c038774b63127962e7eb83e5d7a777bd005909e504a40c7f90aec"
+    },
+    {
+      "path": "Assets/MotionTennis/Prefabs/Equipment.meta",
+      "bytes": 172,
+      "sha256": "483d58f1380a77a7c3c1691306ee4bf7e3f0cefef69dca6a5f3fa3570e897551"
+    },
+    {
+      "path": "Assets/MotionTennis/Prefabs/Players.meta",
+      "bytes": 172,
+      "sha256": "5e452c60ba0cd85351d00558b58d79faa123feb705c5e0462c4d4078ffe64c5b"
+    },
+    {
+      "path": "Assets/MotionTennis/Prefabs/UI.meta",
+      "bytes": 172,
+      "sha256": "71fd3a1ac41b1696f262121e9ab376a95fd48ed13fdda10bf7ac94ba17848b33"
+    },
+    {
+      "path": "Assets/MotionTennis/Prefabs/Court/Court.prefab",
+      "bytes": 148147,
+      "sha256": "2f2ace8c5bbd50988a4e66538b471fc3fc8d8e466a191e36bd369bacab0b1b6c"
+    },
+    {
+      "path": "Assets/MotionTennis/Prefabs/Court/Court.prefab.meta",
+      "bytes": 154,
+      "sha256": "5e58c79424063c79a09def9eaf87e6bd9991112dd26e00ffa489a7966d7adda0"
+    },
+    {
+      "path": "Assets/MotionTennis/Prefabs/Court/Modules.meta",
+      "bytes": 172,
+      "sha256": "87e0c5aaacd6fd534947ecdaeb740fb836105b8cb4832bf1a29c23e6a471bd5b"
+    },
+    {
+      "path": "Assets/MotionTennis/Prefabs/Court/Modules/Bench.prefab",
+      "bytes": 6969,
+      "sha256": "711e4c3d19d5523e9d52b2510f39907e4ae2d5fd863ee597073bab9a3d28a7c3"
+    },
+    {
+      "path": "Assets/MotionTennis/Prefabs/Court/Modules/Bench.prefab.meta",
+      "bytes": 154,
+      "sha256": "85ed550c6e510eace7f8ebb17245de64ff4f15ddf3df79ba7bd48a2e45b0e131"
+    },
+    {
+      "path": "Assets/MotionTennis/Prefabs/Court/Modules/FenceSegment.prefab",
+      "bytes": 6959,
+      "sha256": "ea67b083fd3cfcea2110b61662cdbc3b170394a0d660ce497042192fd8ccbee5"
+    },
+    {
+      "path": "Assets/MotionTennis/Prefabs/Court/Modules/FenceSegment.prefab.meta",
+      "bytes": 154,
+      "sha256": "a7dee16330e7be960aef3c1228882cab6ca8ecce7cc7703be429eb61f206f7b4"
+    },
+    {
+      "path": "Assets/MotionTennis/Prefabs/Court/Modules/LightPole.prefab",
+      "bytes": 6983,
+      "sha256": "fef9cddbaf5a45e5d459414172e3ffedf3862499a702901db87bbf39dc44fd0c"
+    },
+    {
+      "path": "Assets/MotionTennis/Prefabs/Court/Modules/LightPole.prefab.meta",
+      "bytes": 154,
+      "sha256": "b59a493e9fcd0e521c1c62fb646580a65c836070f12dceb588cde58aa99830ee"
+    },
+    {
+      "path": "Assets/MotionTennis/Prefabs/Court/Modules/Tree.prefab",
+      "bytes": 7101,
+      "sha256": "a82cbab57e056718f31b83a1d516448edd3e7d42fb178ba5887e459c3436d8ac"
+    },
+    {
+      "path": "Assets/MotionTennis/Prefabs/Court/Modules/Tree.prefab.meta",
+      "bytes": 154,
+      "sha256": "f312f443e0c20bc1faeb1155e632989e0475407883f197323cd082b3e181c712"
+    },
+    {
+      "path": "Assets/MotionTennis/Prefabs/Equipment/BallProxy.prefab",
+      "bytes": 2468,
+      "sha256": "5ca13e001ea25c7550cad1b4c2e8d7a063940a6728ec9d4f101ef5b0a5502782"
+    },
+    {
+      "path": "Assets/MotionTennis/Prefabs/Equipment/BallProxy.prefab.meta",
+      "bytes": 154,
+      "sha256": "0be994e5b005472f23638e1870235c8e163aaa69f9d274ed272f345ed230b265"
+    },
+    {
+      "path": "Assets/MotionTennis/Prefabs/Equipment/ContactEffects.prefab",
+      "bytes": 1412,
+      "sha256": "27ddebef050eaee820a6328bff9b7e33bb6f34e19d1277d1f4600183bedc4fc7"
+    },
+    {
+      "path": "Assets/MotionTennis/Prefabs/Equipment/ContactEffects.prefab.meta",
+      "bytes": 154,
+      "sha256": "d5bb2e9346486327e0b8b04454b35433b61a6ec514a0b80eb3df9220527e6d4b"
+    },
+    {
+      "path": "Assets/MotionTennis/Prefabs/Equipment/RacketCoral.prefab",
+      "bytes": 2469,
+      "sha256": "646b5d0ba485ecbee5102207ba7a9c20f075b7eaa44d0fce4276b6cff52a3f69"
+    },
+    {
+      "path": "Assets/MotionTennis/Prefabs/Equipment/RacketCoral.prefab.meta",
+      "bytes": 154,
+      "sha256": "83350b586dde96be133b82bfccbd0be5fb69e571b3a5d2bd4944b8ef9295f170"
+    },
+    {
+      "path": "Assets/MotionTennis/Prefabs/Equipment/RacketProxy.prefab",
+      "bytes": 2470,
+      "sha256": "e27cd04456745817de48f330558d118d021dd36619dc26ea404e223de5102542"
+    },
+    {
+      "path": "Assets/MotionTennis/Prefabs/Equipment/RacketProxy.prefab.meta",
+      "bytes": 154,
+      "sha256": "b0c02b9fb90418954216ee248dc035f6b0a6b8b48171910a09c8148230304a86"
+    },
+    {
+      "path": "Assets/MotionTennis/Prefabs/Equipment/RacketTeal.prefab",
+      "bytes": 2469,
+      "sha256": "34dc79a61c28f8c709a8f583b5a74fc805b11a0a5f81410e00f0406b5f14ac48"
+    },
+    {
+      "path": "Assets/MotionTennis/Prefabs/Equipment/RacketTeal.prefab.meta",
+      "bytes": 154,
+      "sha256": "3237e17f7f27c1f41a269e69da95873f8459196d571ae31da59c5233ba3d6b13"
+    },
+    {
+      "path": "Assets/MotionTennis/Prefabs/Equipment/TennisBall.prefab",
+      "bytes": 2469,
+      "sha256": "54aa5024a2345daf0078cc9ce72a5b383f75191bd5c845692900e30949c5d3e8"
+    },
+    {
+      "path": "Assets/MotionTennis/Prefabs/Equipment/TennisBall.prefab.meta",
+      "bytes": 154,
+      "sha256": "452773da0dc034c8991c71780edbdeda850043bdfbf529ce65c773c9f113a661"
+    },
+    {
+      "path": "Assets/MotionTennis/Prefabs/Players/A1.prefab",
+      "bytes": 8103,
+      "sha256": "fb39303776bf265ee09f6161da39b8d494b3d9a24740b841437de28d49e8df7a"
+    },
+    {
+      "path": "Assets/MotionTennis/Prefabs/Players/A1.prefab.meta",
+      "bytes": 154,
+      "sha256": "0866f705e9a18fdc5168f8766d18e449c1b8d6aed9372b835be32240ba631a41"
+    },
+    {
+      "path": "Assets/MotionTennis/Prefabs/Players/A2.prefab",
+      "bytes": 8279,
+      "sha256": "6ac6f3aa1c0dda3d53cc1b9684a810b1e6845a25359cdbb5ed8d4061c3a9db88"
+    },
+    {
+      "path": "Assets/MotionTennis/Prefabs/Players/A2.prefab.meta",
+      "bytes": 154,
+      "sha256": "06db4602f49ff8677fd4f489a2414aa26bf99fe464d74e40ef42cd4f42eb62c8"
+    },
+    {
+      "path": "Assets/MotionTennis/Prefabs/Players/B1.prefab",
+      "bytes": 8100,
+      "sha256": "9d1f620530ef7b3fd031f5127cc93b1a37a9f96cfeeb03a1a7ab577ba5c786da"
+    },
+    {
+      "path": "Assets/MotionTennis/Prefabs/Players/B1.prefab.meta",
+      "bytes": 154,
+      "sha256": "b5c042254bbf65b8bb17f7b73602633f684bbf0440d382ff974d23d76caadd0c"
+    },
+    {
+      "path": "Assets/MotionTennis/Prefabs/Players/B2.prefab",
+      "bytes": 8279,
+      "sha256": "1212dd6c84de58302b08ae61540f91b53038c88aa2a498cea77284be763fe2b5"
+    },
+    {
+      "path": "Assets/MotionTennis/Prefabs/Players/B2.prefab.meta",
+      "bytes": 154,
+      "sha256": "f4ccc6aafb8ce141769ceafab022c3e8a79f7ad54782c822919cb7a4448fdcb6"
+    },
+    {
+      "path": "Assets/MotionTennis/Prefabs/UI/Button.prefab",
+      "bytes": 8764,
+      "sha256": "dc0f258858f9add0cf8fa87110cc11d7ce3660cfc889c27b2421944eba7eef75"
+    },
+    {
+      "path": "Assets/MotionTennis/Prefabs/UI/Button.prefab.meta",
+      "bytes": 154,
+      "sha256": "72e1d4017dc6e307146228b9dbdb59dbc6e050909ebb132674703e228f2d137c"
+    },
+    {
+      "path": "Assets/MotionTennis/Prefabs/UI/FirstUse.meta",
+      "bytes": 172,
+      "sha256": "9aa1ee45deef601c4f373d642ab32dd1ee6e40d886d422cdebf83c92d1466c53"
+    },
+    {
+      "path": "Assets/MotionTennis/Prefabs/UI/HUD.meta",
+      "bytes": 172,
+      "sha256": "8443fc07d7505cca87ab454bd4f8ffd7790c6ea31a943d6c6f6c78b0304521f7"
+    },
+    {
+      "path": "Assets/MotionTennis/Prefabs/UI/Lobby.meta",
+      "bytes": 172,
+      "sha256": "6b2c8feb72f9c33a3c2267104e6658476aec6ffb0d99e6217160a1be25333351"
+    },
+    {
+      "path": "Assets/MotionTennis/Prefabs/UI/Panel.prefab",
+      "bytes": 2225,
+      "sha256": "ace817c90c4e53ba6690a5806b4f2a93134f0c510f4b26ac63167387786b0e61"
+    },
+    {
+      "path": "Assets/MotionTennis/Prefabs/UI/Panel.prefab.meta",
+      "bytes": 154,
+      "sha256": "d2999fd7a6ec32d2d8df97130165db958a386251b46bb9a60bf82e17d57d4e31"
+    },
+    {
+      "path": "Assets/MotionTennis/Prefabs/UI/PlayerSlot.prefab",
+      "bytes": 17163,
+      "sha256": "cbc03d164e495c379516319368dba1ee25ed0464895a20c3954a1bcc99754b20"
+    },
+    {
+      "path": "Assets/MotionTennis/Prefabs/UI/PlayerSlot.prefab.meta",
+      "bytes": 154,
+      "sha256": "e8c0ce20c469b44c9b123c939a3122f2def5b7503a472871d4fff63c7809b409"
+    },
+    {
+      "path": "Assets/MotionTennis/Prefabs/UI/StatusBadge.prefab",
+      "bytes": 6269,
+      "sha256": "d2ed710bfaa294470d6820edc4a34b5c47ab6568ac7e11ebae5a903e098c2668"
+    },
+    {
+      "path": "Assets/MotionTennis/Prefabs/UI/StatusBadge.prefab.meta",
+      "bytes": 154,
+      "sha256": "e398f7e5fab231657d5c88f027a0c96a0d25fc085cb94d865f17b0e5ce3b25a2"
+    },
+    {
+      "path": "Assets/MotionTennis/Prefabs/UI/FirstUse/ConnectedPanel.prefab",
+      "bytes": 37201,
+      "sha256": "2d82be15bcffe355f0c76ed35a2a74e4cbb106f6ca4c1d42dbdf8d1b2f6def66"
+    },
+    {
+      "path": "Assets/MotionTennis/Prefabs/UI/FirstUse/ConnectedPanel.prefab.meta",
+      "bytes": 154,
+      "sha256": "9a39100fb0aae94675cfac597e9368a48dede4dc2d3d3e21c8590e0202c0e76f"
+    },
+    {
+      "path": "Assets/MotionTennis/Prefabs/UI/FirstUse/ControllersPanel.prefab",
+      "bytes": 67046,
+      "sha256": "c9527084f10a6d6c5976ac0451901fcd5e1fa2d0a3369d0e5667b6a28c2f205b"
+    },
+    {
+      "path": "Assets/MotionTennis/Prefabs/UI/FirstUse/ControllersPanel.prefab.meta",
+      "bytes": 154,
+      "sha256": "a28f0c2408f11e5cad5c953d168df488f1f133fac090722f0bf6748fc88f32d7"
+    },
+    {
+      "path": "Assets/MotionTennis/Prefabs/UI/FirstUse/HelpPanel.prefab",
+      "bytes": 40365,
+      "sha256": "c268c93e27ec6bbb990f23ae436a6bd03a0c4fd77d343cebfee27b2057fd1c40"
+    },
+    {
+      "path": "Assets/MotionTennis/Prefabs/UI/FirstUse/HelpPanel.prefab.meta",
+      "bytes": 154,
+      "sha256": "9060445bb8abdb1648f2600ab37f442bdc890655dc58e01c968d3a941ebcc434"
+    },
+    {
+      "path": "Assets/MotionTennis/Prefabs/UI/FirstUse/MenuButton.prefab",
+      "bytes": 8763,
+      "sha256": "d4e636f68b8397d8b7241299d69164c45d9e740aba4f55f5c826a0739e2daf8b"
+    },
+    {
+      "path": "Assets/MotionTennis/Prefabs/UI/FirstUse/MenuButton.prefab.meta",
+      "bytes": 154,
+      "sha256": "ff3a316b67232d01984fa90bf265f7184829402895b1ee43c577994e024da273"
+    },
+    {
+      "path": "Assets/MotionTennis/Prefabs/UI/FirstUse/QuitPanel.prefab",
+      "bytes": 25620,
+      "sha256": "129a5c6f366bb064ebf96cb548f0d826f7337c6064f01dccbcd32fa938a96378"
+    },
+    {
+      "path": "Assets/MotionTennis/Prefabs/UI/FirstUse/QuitPanel.prefab.meta",
+      "bytes": 154,
+      "sha256": "4ab924604e7df5d58d3b1fab822a243dd94842d0f8bb3f6a44c94283b160a76b"
+    },
+    {
+      "path": "Assets/MotionTennis/Prefabs/UI/FirstUse/SettingsPanel.prefab",
+      "bytes": 88135,
+      "sha256": "5af6913c2f6dbd07aa2424e0476ed34f25040f39ea8c6e22f96137a39a0063c4"
+    },
+    {
+      "path": "Assets/MotionTennis/Prefabs/UI/FirstUse/SettingsPanel.prefab.meta",
+      "bytes": 154,
+      "sha256": "c90e68ab11d870e264b58bcaaebfe79f205b4c99301f136b937f41ca21eb287d"
+    },
+    {
+      "path": "Assets/MotionTennis/Prefabs/UI/FirstUse/StartInterface.prefab",
+      "bytes": 358294,
+      "sha256": "9924009db044ec00aa5fd7ce02b85cb998d20594fdc2fc3deead00811501e78c"
+    },
+    {
+      "path": "Assets/MotionTennis/Prefabs/UI/FirstUse/StartInterface.prefab.meta",
+      "bytes": 154,
+      "sha256": "5083dbd40c6f96eb6ef96a3f9c182e4f2aa1d30b5bc7946519ed655b53cc15c5"
+    },
+    {
+      "path": "Assets/MotionTennis/Prefabs/UI/FirstUse/Wordmark.prefab",
+      "bytes": 18481,
+      "sha256": "2384797020c3d90b2c7da0b60370885a23c42381880925cb6162cab988ff22c2"
+    },
+    {
+      "path": "Assets/MotionTennis/Prefabs/UI/FirstUse/Wordmark.prefab.meta",
+      "bytes": 154,
+      "sha256": "b941b0a5a6478cff6f93dd2392b1dcf55c6b8341c16587c112920ad6a326fa81"
+    },
+    {
+      "path": "Assets/MotionTennis/Prefabs/UI/HUD/DiagnosticsPanel.prefab",
+      "bytes": 11460,
+      "sha256": "f89b4cadb5399635c31f2dc985238cc9d207ec77403075ee8222b0b5317315d4"
+    },
+    {
+      "path": "Assets/MotionTennis/Prefabs/UI/HUD/DiagnosticsPanel.prefab.meta",
+      "bytes": 154,
+      "sha256": "6f8318094188230fa7ed04df5a0529abd65914793314526dda5e0c40f7fc88a5"
+    },
+    {
+      "path": "Assets/MotionTennis/Prefabs/UI/HUD/TeamAStatus.prefab",
+      "bytes": 24660,
+      "sha256": "a67244423cc91b3df82a32d378950a3f846394171ede5b480dc2740fc09c83c5"
+    },
+    {
+      "path": "Assets/MotionTennis/Prefabs/UI/HUD/TeamAStatus.prefab.meta",
+      "bytes": 154,
+      "sha256": "312fefc39b5140f6a2f2ebf8750eacbbb18f17b4948bce414fef6738d7a1ec8d"
+    },
+    {
+      "path": "Assets/MotionTennis/Prefabs/UI/HUD/TeamATiming.prefab",
+      "bytes": 14364,
+      "sha256": "2851e27a1c88305279097e694faef77b8c6e1067523aa5f65650cf032665594b"
+    },
+    {
+      "path": "Assets/MotionTennis/Prefabs/UI/HUD/TeamATiming.prefab.meta",
+      "bytes": 154,
+      "sha256": "db18dc6de5b087955f53748374fb91a235497ca0e093ec4fdad013c06a28d92a"
+    },
+    {
+      "path": "Assets/MotionTennis/Prefabs/UI/HUD/TeamBStatus.prefab",
+      "bytes": 24661,
+      "sha256": "10b656bd7d4ac41084216047d09fe19b7dc679023966f2e3920c21144b71cdee"
+    },
+    {
+      "path": "Assets/MotionTennis/Prefabs/UI/HUD/TeamBStatus.prefab.meta",
+      "bytes": 154,
+      "sha256": "f3deee3c5238d402d42fc8e42f1aaaffc7ebc5555588c35e025d5d61ffd3ab96"
+    },
+    {
+      "path": "Assets/MotionTennis/Prefabs/UI/HUD/TeamBTiming.prefab",
+      "bytes": 14363,
+      "sha256": "5f8316b35c478caffe68c5d068308c10feddd552d9ae7da33f66dc523f6b20ad"
+    },
+    {
+      "path": "Assets/MotionTennis/Prefabs/UI/HUD/TeamBTiming.prefab.meta",
+      "bytes": 154,
+      "sha256": "a1aa56695bfa6385539e95efb0ce38a246f80f750a2bbb8fad84a20a3e2b7c27"
+    },
+    {
+      "path": "Assets/MotionTennis/Prefabs/UI/Lobby/A1PlayerCard.prefab",
+      "bytes": 72563,
+      "sha256": "7d523e77242bd1a78db34d1a12c6c2ca522947e2268687465e85d49b4261b955"
+    },
+    {
+      "path": "Assets/MotionTennis/Prefabs/UI/Lobby/A1PlayerCard.prefab.meta",
+      "bytes": 154,
+      "sha256": "de9258e5dec48b41991a5492c344b9f400ecbbb42e2d9455a53ce8ce9a5b6db1"
+    },
+    {
+      "path": "Assets/MotionTennis/Prefabs/UI/Lobby/A2PlayerCard.prefab",
+      "bytes": 72551,
+      "sha256": "c653ce86f8eeb805be3db18e60af29f1ecd85df1f09cbe4436fabdcad4ac0d5f"
+    },
+    {
+      "path": "Assets/MotionTennis/Prefabs/UI/Lobby/A2PlayerCard.prefab.meta",
+      "bytes": 154,
+      "sha256": "93463b1c5e40ddcad30f30c013cf6aee1b56c96188ff2e922200fe366b0afdd8"
+    },
+    {
+      "path": "Assets/MotionTennis/Prefabs/UI/Lobby/B1PlayerCard.prefab",
+      "bytes": 72579,
+      "sha256": "0c5a7b2735ba2be74aaa2a5acee3f628e806fc44b9a5c83a6d1cc35fd2324fa3"
+    },
+    {
+      "path": "Assets/MotionTennis/Prefabs/UI/Lobby/B1PlayerCard.prefab.meta",
+      "bytes": 154,
+      "sha256": "537c481cfb5f53393ca0df0d75028db826b0f536d67ad0084d37e68c552c1d97"
+    },
+    {
+      "path": "Assets/MotionTennis/Prefabs/UI/Lobby/B2PlayerCard.prefab",
+      "bytes": 72559,
+      "sha256": "ddb8713dc366b867ad2091adf605fcf939bdbf06b04a4486a943fe7612631904"
+    },
+    {
+      "path": "Assets/MotionTennis/Prefabs/UI/Lobby/B2PlayerCard.prefab.meta",
+      "bytes": 154,
+      "sha256": "8d5e6c5c2f3bb3378d145c87c23565ad502f5ca332e8dac8154fcda4c3709da7"
+    },
+    {
+      "path": "Assets/MotionTennis/Prefabs/UI/Lobby/FourPlayerLobby.prefab",
+      "bytes": 253321,
+      "sha256": "802a88adb32995685cb02d7bad15eb503201b6c3309e37f29935192f8dde5548"
+    },
+    {
+      "path": "Assets/MotionTennis/Prefabs/UI/Lobby/FourPlayerLobby.prefab.meta",
+      "bytes": 154,
+      "sha256": "2ad7d78ad25bc8e02a0fb38f7c9862d6444b021bbb5b28ad2af8b46006d8be61"
+    },
+    {
+      "path": "Assets/MotionTennis/ProtocolV04/DiagnosticExchangeLoop.cs",
+      "bytes": 4589,
+      "sha256": "ed6700c2bbb5afb9138906ea172b842e5e8e3c9e6837c69b5ea58c59de71c144"
+    },
+    {
+      "path": "Assets/MotionTennis/ProtocolV04/DiagnosticExchangeLoop.cs.meta",
+      "bytes": 243,
+      "sha256": "f9c721090f1f8feba03781b425c1b508f2692eefffe7f7c4caed191ee92842d1"
+    },
+    {
+      "path": "Assets/MotionTennis/ProtocolV04/FramedConnection.cs",
+      "bytes": 9523,
+      "sha256": "fb8f50cdca6aee6452fdf945618fc1c368402748ad762bbf185bfd33f66c8e14"
+    },
+    {
+      "path": "Assets/MotionTennis/ProtocolV04/FramedConnection.cs.meta",
+      "bytes": 254,
+      "sha256": "d5c975b34f5ff3351ba471d03f832ba691b5e262077502f9eac6a3e72e1f30fe"
+    },
+    {
+      "path": "Assets/MotionTennis/ProtocolV04/GeneratedSchema.cs",
+      "bytes": 7118,
+      "sha256": "86152b6e6f3dc95431c50775eb36095e0cdb0410d518eff97ef203daf43fe17d"
+    },
+    {
+      "path": "Assets/MotionTennis/ProtocolV04/GeneratedSchema.cs.meta",
+      "bytes": 254,
+      "sha256": "04211a329efc1a617d13b322b7ff66a931aa0293e03ce7dd39bf562253fa66ad"
+    },
+    {
+      "path": "Assets/MotionTennis/ProtocolV04/MotionTennis.Protocol.V04.asmdef",
+      "bytes": 140,
+      "sha256": "b3371ca4fe8b03e90a99d4ac665a919fbe956569eb91594db3e82e055d17d7d0"
+    },
+    {
+      "path": "Assets/MotionTennis/ProtocolV04/MotionTennis.Protocol.V04.asmdef.meta",
+      "bytes": 173,
+      "sha256": "0d173af606e7704ba149358b71edc9217e369a2e7dba856689c81efd3417a4e2"
+    },
+    {
+      "path": "Assets/MotionTennis/ProtocolV04/NoBallDiagnosticEvaluator.cs",
+      "bytes": 2024,
+      "sha256": "81923e84c5f96dbbe4f8ee6e9ca0530abada7eacc7d7c6cd0569eba9da13e3c1"
+    },
+    {
+      "path": "Assets/MotionTennis/ProtocolV04/NoBallDiagnosticEvaluator.cs.meta",
+      "bytes": 243,
+      "sha256": "f277765765a97ccbdc0ba1e0246ab62b53ad429c337e3f402b6067150b054590"
+    },
+    {
+      "path": "Assets/MotionTennis/ProtocolV04/PiLobbyFrame.cs",
+      "bytes": 3604,
+      "sha256": "40aeff7e421ebdaa35b0eb7e805f73cc84583984d314b12e3299d7505b81e5e9"
+    },
+    {
+      "path": "Assets/MotionTennis/ProtocolV04/PiLobbyFrame.cs.meta",
+      "bytes": 243,
+      "sha256": "d473b6d9ea0ed99b61476635d72c087c0e5d58b57f4bd0a2d36501482b6f69ac"
+    },
+    {
+      "path": "Assets/MotionTennis/ProtocolV04/PiUnityServer.cs",
+      "bytes": 37447,
+      "sha256": "a1069456bb88ed39ae87d1319b30623774280e670c4e027aecdd759c0035b5b2"
+    },
+    {
+      "path": "Assets/MotionTennis/ProtocolV04/PiUnityServer.cs.meta",
+      "bytes": 254,
+      "sha256": "dd4f38489f37e6f8984d2dd165c4387aa17e255ea89ee7540609321e0c075966"
+    },
+    {
+      "path": "Assets/MotionTennis/ProtocolV04/ProtocolContract.cs",
+      "bytes": 7403,
+      "sha256": "daed7dae555b6b4ec13e96452b9fade48ea3a119e0fd92bd356f76fdc8272c0e"
+    },
+    {
+      "path": "Assets/MotionTennis/ProtocolV04/ProtocolContract.cs.meta",
+      "bytes": 254,
+      "sha256": "9d699feeee2dc1f7c3198885c84324344794ae5396d6403a57987b908b9798a0"
+    },
+    {
+      "path": "Assets/MotionTennis/ProtocolV04/RacketVisualFrame.cs",
+      "bytes": 1506,
+      "sha256": "1bfa06352a3a34de11e7f07b8580d34a48ccdd24bcb45a38e9ec28ec620067c4"
+    },
+    {
+      "path": "Assets/MotionTennis/ProtocolV04/RacketVisualFrame.cs.meta",
+      "bytes": 243,
+      "sha256": "dd6cff2736dca50fee548461b973eea284defeae3a409d85ae2265452d64fbfb"
+    },
+    {
+      "path": "Assets/MotionTennis/ProtocolV04/ResumeReadiness.cs",
+      "bytes": 5659,
+      "sha256": "c73cc59b11c67acdd9ccd054a61910aa3850ef37a739459b8cfdb5a192e67486"
+    },
+    {
+      "path": "Assets/MotionTennis/ProtocolV04/ResumeReadiness.cs.meta",
+      "bytes": 254,
+      "sha256": "67b33f1932e3b122f5f9bb54ed417b4b6ed13b487927fd457d98859e815e3810"
+    },
+    {
+      "path": "Assets/MotionTennis/ProtocolV04/WireCodec.cs",
+      "bytes": 12865,
+      "sha256": "3d068b870950942013d222fc84d167e15c18e267563de64bae56fafc6767cf81"
+    },
+    {
+      "path": "Assets/MotionTennis/ProtocolV04/WireCodec.cs.meta",
+      "bytes": 254,
+      "sha256": "f1232ebf334fb269b451df176ea3876db70f5475b30d321b765e58d671f71ced"
+    },
+    {
+      "path": "Assets/MotionTennis/Prototype/CharacterRigReview.cs",
+      "bytes": 5372,
+      "sha256": "7ce695147be66e175a6b8680b5106fc75a426d0049fea43f64b9ecc9e28307b9"
+    },
+    {
+      "path": "Assets/MotionTennis/Prototype/CharacterRigReview.cs.meta",
+      "bytes": 243,
+      "sha256": "fd24c4d8834301d8385ee2123b6c9ecc2d8b8131ba3933f9879d57adb73b0ced"
+    },
+    {
+      "path": "Assets/MotionTennis/Prototype/CourtReview.meta",
+      "bytes": 172,
+      "sha256": "7bbcf0fcc117b403cde7eeeb15b24e56093451c5648c60170c925f5d64050eb7"
+    },
+    {
+      "path": "Assets/MotionTennis/Prototype/CourtReviewViews.cs",
+      "bytes": 873,
+      "sha256": "d73b2c9b21a9d3b6fcb95b6973c0e1cdbe8b1cfe6b942c466313935b6fb9b7b8"
+    },
+    {
+      "path": "Assets/MotionTennis/Prototype/CourtReviewViews.cs.meta",
+      "bytes": 59,
+      "sha256": "d5c09e402ddf3fba5b49598226e56691543f1c7a520a276db275afcf666ec2a0"
+    },
+    {
+      "path": "Assets/MotionTennis/Prototype/MockLobbyAdapter.cs",
+      "bytes": 15190,
+      "sha256": "ab148b579f4cef93c744f723e71b11983716569af20e607d94eebef9ef62535a"
+    },
+    {
+      "path": "Assets/MotionTennis/Prototype/MockLobbyAdapter.cs.meta",
+      "bytes": 59,
+      "sha256": "30259e372932bd2b1b981f145a72141679b141d687064a5c2ba6567ea8daf103"
+    },
+    {
+      "path": "Assets/MotionTennis/Prototype/MockMatchProvider.cs",
+      "bytes": 7669,
+      "sha256": "18f39ef76d45fa80d7eefbcb73c2fb1cba6aa8f3c343603652f50476260f00d5"
+    },
+    {
+      "path": "Assets/MotionTennis/Prototype/MockMatchProvider.cs.meta",
+      "bytes": 59,
+      "sha256": "70d2cea96032d8540c6b2f9ee1279defab50dcd406d02d0ce534dd8eca0077db"
+    },
+    {
+      "path": "Assets/MotionTennis/Prototype/MotionTennisRallyPractice.unity",
+      "bytes": 324338,
+      "sha256": "d9e078e5143662ed2cd9564852d4afe604e0a414ddad96546b74b9377c8dc2b6"
+    },
+    {
+      "path": "Assets/MotionTennis/Prototype/MotionTennisRallyPractice.unity.meta",
+      "bytes": 155,
+      "sha256": "07ab482fe5e93a0be7b76d964db304519f45731ea13374e3e82c52c33b4c60db"
+    },
+    {
+      "path": "Assets/MotionTennis/Prototype/PreviewHudSimulation.cs",
+      "bytes": 8550,
+      "sha256": "c318c9fd3c56ca336d62f212802cf42cf9627bf54b9fa930aee52891582219d4"
+    },
+    {
+      "path": "Assets/MotionTennis/Prototype/PreviewHudSimulation.cs.meta",
+      "bytes": 59,
+      "sha256": "25d54f9777c1eb35036459388833d5052b406650287e592452ea7899a9a815fb"
+    },
+    {
+      "path": "Assets/MotionTennis/Prototype/RALLY-PRACTICE.md",
+      "bytes": 14700,
+      "sha256": "ef7e02792e6cc72bda07622ce914fa3bd96f2417c84fce1ff9a92795107924e6"
+    },
+    {
+      "path": "Assets/MotionTennis/Prototype/RALLY-PRACTICE.md.meta",
+      "bytes": 155,
+      "sha256": "1d18b3461d34bfbf18b4381277abf0f177fb49695c72d41c8eb5f870763f0417"
+    },
+    {
+      "path": "Assets/MotionTennis/Prototype/RallyPracticeProvider.cs",
+      "bytes": 20174,
+      "sha256": "28a3cbcfb6f9f52b4fd8665d6234a9a0c22898eca7ed5cb2ae35a9286d5ea9d6"
+    },
+    {
+      "path": "Assets/MotionTennis/Prototype/RallyPracticeProvider.cs.meta",
+      "bytes": 243,
+      "sha256": "89088e51ca18dfb1d28e9e2ba1911de293b2f236b3e2912566973895cb8618bc"
+    },
+    {
+      "path": "Assets/MotionTennis/Prototype/RallyPracticeSettings.asset",
+      "bytes": 1166,
+      "sha256": "65e330214aaf66e9fb3d4031cf385eee159671066d248f127448e918456ba530"
+    },
+    {
+      "path": "Assets/MotionTennis/Prototype/RallyPracticeSettings.asset.meta",
+      "bytes": 189,
+      "sha256": "f43ec376cb826bcd035c17630d765a3d97b81f31c6f3cc0b5048e53f36aa086f"
+    },
+    {
+      "path": "Assets/MotionTennis/Prototype/RallyPracticeSettings.cs",
+      "bytes": 3703,
+      "sha256": "34813c384ce4b7a9a5193150d2bbf50de875d54c8cfe2a7a871bba2767754e2b"
+    },
+    {
+      "path": "Assets/MotionTennis/Prototype/RallyPracticeSettings.cs.meta",
+      "bytes": 243,
+      "sha256": "f70ed6dbe22856952514459cff449c67d17c2b35d251475ab1f364698de54f7a"
+    },
+    {
+      "path": "Assets/MotionTennis/Prototype/RallyPracticeSimulation.cs",
+      "bytes": 23666,
+      "sha256": "625f996bb9c0b76be762f64dd05d796e84974fdb0872c9932ad32ab76c793912"
+    },
+    {
+      "path": "Assets/MotionTennis/Prototype/RallyPracticeSimulation.cs.meta",
+      "bytes": 243,
+      "sha256": "394b208109e34f7faf0e95ed8648c72d94f571a358be52a0922215583253dd97"
+    },
+    {
+      "path": "Assets/MotionTennis/Prototype/RallyPracticeVisuals.cs",
+      "bytes": 8701,
+      "sha256": "27ca13917e242e5a6bf32232789db2748471f6ead5eaafc6cd9697d58ac09f5a"
+    },
+    {
+      "path": "Assets/MotionTennis/Prototype/RallyPracticeVisuals.cs.meta",
+      "bytes": 243,
+      "sha256": "dba8143f4207c947e7c860a4f06be2eb661d7494dd9685dc7b1b8f1cd163c812"
+    },
+    {
+      "path": "Assets/MotionTennis/Prototype/Tests.meta",
+      "bytes": 172,
+      "sha256": "2e9634fa39b0a595997090968fcf1df30e3a5a0c169027ee5277a2ca4be4d618"
+    },
+    {
+      "path": "Assets/MotionTennis/Prototype/CourtReview/ReviewBallVisualProxy.asset",
+      "bytes": 40009,
+      "sha256": "902b524e75d58dc7d9dce8ec15017b594c4656da11f42c23dfaba03ce261c1b3"
+    },
+    {
+      "path": "Assets/MotionTennis/Prototype/CourtReview/ReviewBallVisualProxy.asset.meta",
+      "bytes": 188,
+      "sha256": "a9c36052ba97f965d13fea816014516ed059e455549d4f6c0ff29f483a779ba4"
+    },
+    {
+      "path": "Assets/MotionTennis/Prototype/CourtReview/ReviewPlayerProxy.asset",
+      "bytes": 179607,
+      "sha256": "6b08c94fa5c54522384a26d008427ef95c72ba00e5e364a7a149ba7841308bb6"
+    },
+    {
+      "path": "Assets/MotionTennis/Prototype/CourtReview/ReviewPlayerProxy.asset.meta",
+      "bytes": 188,
+      "sha256": "80e8a63139e3109cb38ff99945fbceb3fa2cd2ea764f7431d47b5e11c6eca9fd"
+    },
+    {
+      "path": "Assets/MotionTennis/Prototype/Tests/MotionTennis.Prototype.EditTests.asmdef",
+      "bytes": 233,
+      "sha256": "5d414d78e23ad0755aeb9266de992319ac199301a1f491898a61b7e13a57761f"
+    },
+    {
+      "path": "Assets/MotionTennis/Prototype/Tests/MotionTennis.Prototype.EditTests.asmdef.meta",
+      "bytes": 166,
+      "sha256": "2714a2c4db68544c7c0810ee85a94aca87eed4183bcaf2a1ba3c8c9055751432"
+    },
+    {
+      "path": "Assets/MotionTennis/Prototype/Tests/RallyPracticeTests.cs",
+      "bytes": 13866,
+      "sha256": "3a4f29117f30a3195c9245161fa9e9c96dd5d3ce237986a352fa7e79934bd31f"
+    },
+    {
+      "path": "Assets/MotionTennis/Prototype/Tests/RallyPracticeTests.cs.meta",
+      "bytes": 243,
+      "sha256": "054f02b338f41ec020e438626f13f840a5c838dfc5c3f64d7faa57f73fd57273"
+    },
+    {
+      "path": "Assets/MotionTennis/Scenes/CourtArtPreview.unity",
+      "bytes": 30648,
+      "sha256": "fe30ef5370ad0c0e5f3707bd3b9a60b160ef83d787f6e3a9e145e352c5c35326"
+    },
+    {
+      "path": "Assets/MotionTennis/Scenes/CourtArtPreview.unity.meta",
+      "bytes": 155,
+      "sha256": "bf99e354ce8552b8fa673914385f8e8792aa1e0c9b647ceed305a61c7e2b027d"
+    },
+    {
+      "path": "Assets/MotionTennis/Scenes/MotionTennisCharacters.unity",
+      "bytes": 121801,
+      "sha256": "5778a90ee99713ecfb97a3c83fc0b6afbd69931f56add3c28aec7090edd2964f"
+    },
+    {
+      "path": "Assets/MotionTennis/Scenes/MotionTennisCharacters.unity.meta",
+      "bytes": 155,
+      "sha256": "409b5f522c930e4eb9dfce51c33aa6888fad7514ec00bfde0cf7e803f2e46062"
+    },
+    {
+      "path": "Assets/MotionTennis/Scenes/MotionTennisHUD.unity",
+      "bytes": 322845,
+      "sha256": "a6cd1f15867928d46285268929d4aba4acd446e8e4e8cf4572f2cf679aeb8e26"
+    },
+    {
+      "path": "Assets/MotionTennis/Scenes/MotionTennisHUD.unity.meta",
+      "bytes": 155,
+      "sha256": "b84dcac9339fb6e48c92eb2844c3360955a744c2d9efed17f3dd4e8d54fac683"
+    },
+    {
+      "path": "Assets/MotionTennis/Scenes/MotionTennisLobby.unity",
+      "bytes": 250828,
+      "sha256": "d39e40d6098df221198fc82e93b85c0e865efe276094bb0645c56072a1374d2b"
+    },
+    {
+      "path": "Assets/MotionTennis/Scenes/MotionTennisLobby.unity.meta",
+      "bytes": 155,
+      "sha256": "6b1390f27665280182ae80de08c971cc48d1bc25b373b6929a5869053cd1cb0a"
+    },
+    {
+      "path": "Assets/MotionTennis/Scenes/MotionTennisPiMock.unity",
+      "bytes": 1692,
+      "sha256": "8795bed01b93fc35a3e0584e303264a60bb9190d5b210afcd19025b39c70fcfb"
+    },
+    {
+      "path": "Assets/MotionTennis/Scenes/MotionTennisPiMock.unity.meta",
+      "bytes": 162,
+      "sha256": "e1bf5e80d7bb76be5f5c6795d10e50b6dd748d3a4bfd560bffc5464f721b9d8b"
+    },
+    {
+      "path": "Assets/MotionTennis/Scenes/MotionTennisPiMockCourt.unity",
+      "bytes": 325215,
+      "sha256": "41edfdc3cffab79260c1ee1046044cee8b27f843ce3b33f5292fcf1b3e7b81a9"
+    },
+    {
+      "path": "Assets/MotionTennis/Scenes/MotionTennisPiMockCourt.unity.meta",
+      "bytes": 155,
+      "sha256": "d06e15b55669d42257144e52122f9c1ee931b31663a67521ebdb39a39b3d510a"
+    },
+    {
+      "path": "Assets/MotionTennis/Scenes/MotionTennisPreview.unity",
+      "bytes": 229067,
+      "sha256": "7a376276d6e5b40a355200364d9fa18a34d433a0dbb9d9b1ea75a90995b25228"
+    },
+    {
+      "path": "Assets/MotionTennis/Scenes/MotionTennisPreview.unity.meta",
+      "bytes": 155,
+      "sha256": "f406132964f30b657963326aa2b82da34bf316b7384fa5ed522fba8cc62bd4e2"
+    },
+    {
+      "path": "Assets/MotionTennis/Scenes/MotionTennisSplitScreen.unity",
+      "bytes": 292968,
+      "sha256": "11ba3b94fc98bc2b439f5896b0caac00e7c1b4b78497afe6cba02ec3fdf12e6c"
+    },
+    {
+      "path": "Assets/MotionTennis/Scenes/MotionTennisSplitScreen.unity.meta",
+      "bytes": 155,
+      "sha256": "3b05dcafe197126aa706d85fafbae6c73f19528e1497a190f8f8b3798eebe0dd"
+    },
+    {
+      "path": "Assets/MotionTennis/Scenes/MotionTennisStart.unity",
+      "bytes": 278971,
+      "sha256": "2aa8ee709ef9a5e887375a403a75ad772be86dc5c56028f24dd898122e82839e"
+    },
+    {
+      "path": "Assets/MotionTennis/Scenes/MotionTennisStart.unity.meta",
+      "bytes": 155,
+      "sha256": "b57e7fd3debda0a1de39782ce9e05770eca3a20b337d017fb242a55ce738ef8d"
+    },
+    {
+      "path": "Assets/MotionTennis/Scripts/Art.meta",
+      "bytes": 172,
+      "sha256": "c843c16ead558972d3ec694973becb33dabd2c62f74ce71994016e3741ed2ff8"
+    },
+    {
+      "path": "Assets/MotionTennis/Scripts/Data.meta",
+      "bytes": 172,
+      "sha256": "b263d38de0a9e6c882ef0af16606fa3047e810fddb712f873eaa0f40c1f2c879"
+    },
+    {
+      "path": "Assets/MotionTennis/Scripts/Hud.meta",
+      "bytes": 172,
+      "sha256": "7cc5b580b9565b561295492584ec1f917629bc7dfb9d89ca6854045d7ef062e5"
+    },
+    {
+      "path": "Assets/MotionTennis/Scripts/Input.meta",
+      "bytes": 172,
+      "sha256": "fa9e56169840e10192dc0b72c82f1baa36e8e9d1b8f83c306917defead452a2e"
+    },
+    {
+      "path": "Assets/MotionTennis/Scripts/Lobby.meta",
+      "bytes": 172,
+      "sha256": "411f4fd11623110042dc6cfcbf69baaf39458920ec4ad42eb5fb9d9fc30e91fb"
+    },
+    {
+      "path": "Assets/MotionTennis/Scripts/Network.meta",
+      "bytes": 180,
+      "sha256": "0892c5c03291e12379e400f963c49bd5a6e66f8bf7855225a6c74a40ad1ab30a"
+    },
+    {
+      "path": "Assets/MotionTennis/Scripts/Presentation.meta",
+      "bytes": 172,
+      "sha256": "210ca0d29af59c612eee9b410e28988df1947df3b5da92eb3159c13abe0aed00"
+    },
+    {
+      "path": "Assets/MotionTennis/Scripts/UI.meta",
+      "bytes": 172,
+      "sha256": "4e12cdfe21f6ed9f85eb0cce2e66fde899e2d0cbac9b7588e7d1648e7288315e"
+    },
+    {
+      "path": "Assets/MotionTennis/Scripts/Art/AvatarNameplateOverlay.cs",
+      "bytes": 1887,
+      "sha256": "fb6f5e92f43d0b0a3ead00eae2d2ade428448fd0b7fa30268e0cf2fa89490960"
+    },
+    {
+      "path": "Assets/MotionTennis/Scripts/Art/AvatarNameplateOverlay.cs.meta",
+      "bytes": 243,
+      "sha256": "de9da20601e07094474e2d2345ba89d98719e345fd55f331833151fb588d0b11"
+    },
+    {
+      "path": "Assets/MotionTennis/Scripts/Art/CourtAnchors.cs",
+      "bytes": 442,
+      "sha256": "ccacf3e90cd97e5067f96847d48fd6d1af3db4c1c56d2fdc44707c5bb67e4425"
+    },
+    {
+      "path": "Assets/MotionTennis/Scripts/Art/CourtAnchors.cs.meta",
+      "bytes": 59,
+      "sha256": "d773933c472fff4ba7c3f601b343688942b2db776f7c0625301950a364441bf9"
+    },
+    {
+      "path": "Assets/MotionTennis/Scripts/Art/CourtArtSettings.cs",
+      "bytes": 1822,
+      "sha256": "dce9461da7041460b85e54d1e7d3d53db27a4f0a6e8526569a82578943ca5ae5"
+    },
+    {
+      "path": "Assets/MotionTennis/Scripts/Art/CourtArtSettings.cs.meta",
+      "bytes": 59,
+      "sha256": "aa436d9255df69bf8aa831f98fc7d50c15a35efeeb8369c2ed308113a06164d9"
+    },
+    {
+      "path": "Assets/MotionTennis/Scripts/Art/CourtSpace.cs",
+      "bytes": 817,
+      "sha256": "44387829444a934968b1c0d056fab8dc27615ba85c8e6d914a831c36324af871"
+    },
+    {
+      "path": "Assets/MotionTennis/Scripts/Art/CourtSpace.cs.meta",
+      "bytes": 59,
+      "sha256": "9686267af4978c2711e9992dd35ac9fda67790af570e629ad73e7c1aaa05e3eb"
+    },
+    {
+      "path": "Assets/MotionTennis/Scripts/Art/EquipmentAssetView.cs",
+      "bytes": 2393,
+      "sha256": "6b218481b2d123eee925f06f82aac1981abe222efaa92d44568789c15967c01a"
+    },
+    {
+      "path": "Assets/MotionTennis/Scripts/Art/EquipmentAssetView.cs.meta",
+      "bytes": 243,
+      "sha256": "8cf22db1dd6b81303143d0de8b6c43892fd2ba53ff878c3cfe3df454f2cff4c3"
+    },
+    {
+      "path": "Assets/MotionTennis/Scripts/Art/EquipmentPresentationSettings.cs",
+      "bytes": 952,
+      "sha256": "1b0cddecda534484ff49ebc0806a1de543f7fb493aeb2f1e225f3f8c0018ea43"
+    },
+    {
+      "path": "Assets/MotionTennis/Scripts/Art/EquipmentPresentationSettings.cs.meta",
+      "bytes": 243,
+      "sha256": "57e48f3c48a24dbc6582f7236a3505b276b3543a7fa660548debffd38e90c4a9"
+    },
+    {
+      "path": "Assets/MotionTennis/Scripts/Art/PlayerAppearanceLibrary.cs",
+      "bytes": 430,
+      "sha256": "1b31159c0ed6a8d28d67630e35971fbe84ce162699dda6c99741949480965483"
+    },
+    {
+      "path": "Assets/MotionTennis/Scripts/Art/PlayerAppearanceLibrary.cs.meta",
+      "bytes": 244,
+      "sha256": "8f191473d882e5c0f2766390a9d5f5478702ad90d566ce13290e3390532302ae"
+    },
+    {
+      "path": "Assets/MotionTennis/Scripts/Art/PlayerMotionMath.cs",
+      "bytes": 1868,
+      "sha256": "56b1dba42edd3468095f0269c133006f50a629467562f07efcee9a0a4e242c35"
+    },
+    {
+      "path": "Assets/MotionTennis/Scripts/Art/PlayerMotionMath.cs.meta",
+      "bytes": 244,
+      "sha256": "fca02cc53d02634afea2db09d80e2d43eccec97a3a45bd8c1ada234b4fcafb23"
+    },
+    {
+      "path": "Assets/MotionTennis/Scripts/Art/PlayerMotionPresentation.cs",
+      "bytes": 30194,
+      "sha256": "eac8884b1e1c66fe9bf2d5d3050df24520f4082b6b47db37cd37cf3ad38894f2"
+    },
+    {
+      "path": "Assets/MotionTennis/Scripts/Art/PlayerMotionPresentation.cs.meta",
+      "bytes": 244,
+      "sha256": "ef4caa967043b3cd49a455bbdc4c94c8742a6c1cd0ca241bcedfff23d61a3a18"
+    },
+    {
+      "path": "Assets/MotionTennis/Scripts/Art/PlayerMotionSettings.cs",
+      "bytes": 2767,
+      "sha256": "f7d06d327f3d48eed7fe8b442643961f17188f9ebcdfd36d2f1ce51cc9965c53"
+    },
+    {
+      "path": "Assets/MotionTennis/Scripts/Art/PlayerMotionSettings.cs.meta",
+      "bytes": 244,
+      "sha256": "fb82fa0cf71300971f10e9129506baabcd7c07d459192a434c2eabdd3677a8b1"
+    },
+    {
+      "path": "Assets/MotionTennis/Scripts/Art/RacketPoseMath.cs",
+      "bytes": 1249,
+      "sha256": "5c9d9a99194229d55972806adc4bc46b280ace65c7701c6c5f904a5338c20cae"
+    },
+    {
+      "path": "Assets/MotionTennis/Scripts/Art/RacketPoseMath.cs.meta",
+      "bytes": 243,
+      "sha256": "3249335d27375c9991466bc3fd0d0b78b96d975c5137523c147674f23b7318e9"
+    },
+    {
+      "path": "Assets/MotionTennis/Scripts/Art/TennisPlayerVisual.cs",
+      "bytes": 10932,
+      "sha256": "103c9adffbe49d4110cf39a43c8472e1ee224fd765c932d6546b72570b8046ca"
+    },
+    {
+      "path": "Assets/MotionTennis/Scripts/Art/TennisPlayerVisual.cs.meta",
+      "bytes": 243,
+      "sha256": "a7531ede9cd329c55dc33d6ffff971a387b5a375f4b70fdd62f5db3431a36d1f"
+    },
+    {
+      "path": "Assets/MotionTennis/Scripts/Data/ContactEffectEvent.cs",
+      "bytes": 3100,
+      "sha256": "72c465b83cc9ee2d29298c7d2336171e60d5e7bdbaf70815812e3d05805a1556"
+    },
+    {
+      "path": "Assets/MotionTennis/Scripts/Data/ContactEffectEvent.cs.meta",
+      "bytes": 243,
+      "sha256": "80db3bb041c734312f2164a5b7ec3e085d8a8f26928e9fa80f07e6a34c6e5142"
+    },
+    {
+      "path": "Assets/MotionTennis/Scripts/Data/MatchSnapshot.cs",
+      "bytes": 11749,
+      "sha256": "8c85ced7b1bcb971d1702b3cff295be26a71a0592fbb9dbbde37d78242f18b44"
+    },
+    {
+      "path": "Assets/MotionTennis/Scripts/Data/MatchSnapshot.cs.meta",
+      "bytes": 59,
+      "sha256": "1de2361016697ec673afe2df597e753d7dbfa8c23325579da7ff36e3616137f9"
+    },
+    {
+      "path": "Assets/MotionTennis/Scripts/Data/PresentationFrame.cs",
+      "bytes": 4925,
+      "sha256": "7b202ad719d35db98555cc577caf770a18e08c7d239c8f21ada53f58afac9998"
+    },
+    {
+      "path": "Assets/MotionTennis/Scripts/Data/PresentationFrame.cs.meta",
+      "bytes": 59,
+      "sha256": "d37a56de1598fe4365a26985455903d86ec6f05fcd1b94e3920c25699815436f"
+    },
+    {
+      "path": "Assets/MotionTennis/Scripts/Hud/HudFeedbackBuffer.cs",
+      "bytes": 2793,
+      "sha256": "ce66a32120eb229b4b79e4569af72ef09916f4e506b132de7f7464c906207d1f"
+    },
+    {
+      "path": "Assets/MotionTennis/Scripts/Hud/HudFeedbackBuffer.cs.meta",
+      "bytes": 59,
+      "sha256": "8e99142d2055aba7b61840215c0cc55d803ee55a931f372a0fbb862877fe1c82"
+    },
+    {
+      "path": "Assets/MotionTennis/Scripts/Hud/HudProjection.cs",
+      "bytes": 5121,
+      "sha256": "362370ab3c2404572a06fc77bd790b13a846f94bb033ecc52b22d2e8b2f3f305"
+    },
+    {
+      "path": "Assets/MotionTennis/Scripts/Hud/HudProjection.cs.meta",
+      "bytes": 59,
+      "sha256": "b063eebe4887116ce6daab201485246a7363bbda08b59433b25c6ca2910bd42f"
+    },
+    {
+      "path": "Assets/MotionTennis/Scripts/Hud/InGameHud.cs",
+      "bytes": 11232,
+      "sha256": "67852babb5a748396669f40e6ef1aee2a0955cdcfc3c631e3ba2f9d6872653c6"
+    },
+    {
+      "path": "Assets/MotionTennis/Scripts/Hud/InGameHud.cs.meta",
+      "bytes": 59,
+      "sha256": "4fc929d2ebb4fee8d5f7e3a9410ae21381526b6f055e3f10a59b77163bc8970c"
+    },
+    {
+      "path": "Assets/MotionTennis/Scripts/Input/PresentationInputRouter.cs",
+      "bytes": 5379,
+      "sha256": "77a8c18bdc5cf79a8db10483a8b2d25fb6c166b71b85282e730f91cdedf00eb9"
+    },
+    {
+      "path": "Assets/MotionTennis/Scripts/Input/PresentationInputRouter.cs.meta",
+      "bytes": 59,
+      "sha256": "da821364e04100d3ca40785cb071de576ac85a70815573e647d9515caacaf3cd"
+    },
+    {
+      "path": "Assets/MotionTennis/Scripts/Lobby/LobbyCoordinator.cs",
+      "bytes": 7655,
+      "sha256": "fab943dc40a7abd78a2e27b8d7a5bde8abb397700a1e9291c49f89b4c8545ad3"
+    },
+    {
+      "path": "Assets/MotionTennis/Scripts/Lobby/LobbyCoordinator.cs.meta",
+      "bytes": 59,
+      "sha256": "8e28743f6922c56c0cdf5ad84ebab173ed9d4be213be3c055959f673b625ed79"
+    },
+    {
+      "path": "Assets/MotionTennis/Scripts/Lobby/LobbyPresentation.cs",
+      "bytes": 9129,
+      "sha256": "4c2988aa4fbbae2d0fd87431264351edc5659f78f5ff6f1d7559415103e960f2"
+    },
+    {
+      "path": "Assets/MotionTennis/Scripts/Lobby/LobbyPresentation.cs.meta",
+      "bytes": 59,
+      "sha256": "aad900269cd8cabab5e0ca1ad46e98945119bd48fd59be6e18b1e3221dfa5940"
+    },
+    {
+      "path": "Assets/MotionTennis/Scripts/Lobby/LobbyPresenter.cs",
+      "bytes": 15972,
+      "sha256": "e8c9593365029f55e56fc2e8943e66dcd5529a06a115f0e0c1fcc6e73294a4f5"
+    },
+    {
+      "path": "Assets/MotionTennis/Scripts/Lobby/LobbyPresenter.cs.meta",
+      "bytes": 59,
+      "sha256": "0ea0d2f57943e92397d4e69f0be4c174a982e14098126b295cb7bf98988f39c6"
+    },
+    {
+      "path": "Assets/MotionTennis/Scripts/Lobby/LobbySlotCard.cs",
+      "bytes": 3377,
+      "sha256": "e3005f1285ff848d1988ac4d3c0833f84bb1bbb32d5daa43d70acb09a4709380"
+    },
+    {
+      "path": "Assets/MotionTennis/Scripts/Lobby/LobbySlotCard.cs.meta",
+      "bytes": 59,
+      "sha256": "d86d1a6c22f9dc762780f73d62f836fe52f2ff02d7d53a2c71ea6dd36c51adf8"
+    },
+    {
+      "path": "Assets/MotionTennis/Scripts/Lobby/PiMockLobbyAdapter.cs",
+      "bytes": 11592,
+      "sha256": "bdd5c06a1959e2dd58b16c5c142c6825c64d13caa745ce5eb5ffa77c0c49fd55"
+    },
+    {
+      "path": "Assets/MotionTennis/Scripts/Lobby/PiMockLobbyAdapter.cs.meta",
+      "bytes": 243,
+      "sha256": "ae88330776c1010470c17a4acfced32b251b72c526b7be26c5474405e01f8fba"
+    },
+    {
+      "path": "Assets/MotionTennis/Scripts/Lobby/RacketAssignments.cs",
+      "bytes": 9004,
+      "sha256": "74f2528668c78239f70e0d040d81fb6d8d56592ecb65af18fa65201944b5d5e4"
+    },
+    {
+      "path": "Assets/MotionTennis/Scripts/Lobby/RacketAssignments.cs.meta",
+      "bytes": 243,
+      "sha256": "c33417cf8691c9ca6ee35b3b56a61d5d658efafa4508367560bf857501c68305"
+    },
+    {
+      "path": "Assets/MotionTennis/Scripts/Network/PhysicsPoseAdapter.cs",
+      "bytes": 1488,
+      "sha256": "d8ce3addaa5aaa28033ca2b86d51425550bce845bbd3a6e8a4f339249a3f2c60"
+    },
+    {
+      "path": "Assets/MotionTennis/Scripts/Network/PhysicsPoseAdapter.cs.meta",
+      "bytes": 243,
+      "sha256": "cdd192c915026bc9d1a7eae8c341cc59a9ce4e4055468cd339132f24ddf6ac31"
+    },
+    {
+      "path": "Assets/MotionTennis/Scripts/Network/PiMockExchange.cs",
+      "bytes": 19565,
+      "sha256": "024f06c49c5110a6305a3e2969081ce995d592caae3d827f65673286ddf98f3d"
+    },
+    {
+      "path": "Assets/MotionTennis/Scripts/Network/PiMockExchange.cs.meta",
+      "bytes": 254,
+      "sha256": "927bbe8894faa180fc9d5389e70b0db49eb22e40f1854be76e9a6a4054f375ce"
+    },
+    {
+      "path": "Assets/MotionTennis/Scripts/Network/PiMockRacketPresentation.cs",
+      "bytes": 10651,
+      "sha256": "dfee9bbd7becaf660d5ce6147689d3c3a0a8becc96a614f79c6534afeedb6c82"
+    },
+    {
+      "path": "Assets/MotionTennis/Scripts/Network/PiMockRacketPresentation.cs.meta",
+      "bytes": 243,
+      "sha256": "4422fad68744a437888092476b781f04d4b897900d66d778da7f17aff463409d"
+    },
+    {
+      "path": "Assets/MotionTennis/Scripts/Network/PlayerPoseCalibration.cs",
+      "bytes": 6895,
+      "sha256": "8518c21a24037b203a5b9a272f95051dec359e1b9b2b83a5903f3ac5156f75de"
+    },
+    {
+      "path": "Assets/MotionTennis/Scripts/Network/PlayerPoseCalibration.cs.meta",
+      "bytes": 59,
+      "sha256": "5d6b59ed7e600a0b054f95612fdb76a64e65ce5040316ec689316a9232e42c7e"
+    },
+    {
+      "path": "Assets/MotionTennis/Scripts/Presentation/ContactEffectsPresentation.cs",
+      "bytes": 7972,
+      "sha256": "790a2bf61882b9dddf12e3165d0a44ea62cd8a5c6baaacca77d40bcedb65daa8"
+    },
+    {
+      "path": "Assets/MotionTennis/Scripts/Presentation/ContactEffectsPresentation.cs.meta",
+      "bytes": 243,
+      "sha256": "79d2b609db9bf8f03c884008ef7b1865c014458562eeaef5be56ecb49490a29a"
+    },
+    {
+      "path": "Assets/MotionTennis/Scripts/Presentation/EquipmentWorldPresentation.cs",
+      "bytes": 8710,
+      "sha256": "dd1bd1b3a4f01b99a5449195548b40d495307ff22f77e0c97a0faa753e595191"
+    },
+    {
+      "path": "Assets/MotionTennis/Scripts/Presentation/EquipmentWorldPresentation.cs.meta",
+      "bytes": 243,
+      "sha256": "eb531fd71fab39d562d197b3b5a069da6bc4799dec401de88a08afdde204e69d"
+    },
+    {
+      "path": "Assets/MotionTennis/Scripts/Presentation/SharedMatchWorld.cs",
+      "bytes": 4743,
+      "sha256": "34e5c35efaf56d3fcd2666f74e38084cee2ca6e1416bc7e1894ce726fe0b19d7"
+    },
+    {
+      "path": "Assets/MotionTennis/Scripts/Presentation/SharedMatchWorld.cs.meta",
+      "bytes": 59,
+      "sha256": "f06927537611ffb671a8d8c088a1cd9dc0221384a53db0d8fca2e3d751ea4aa6"
+    },
+    {
+      "path": "Assets/MotionTennis/Scripts/Presentation/SplitScreenDisplay.cs",
+      "bytes": 2406,
+      "sha256": "59b789a77cd67e7964ce074507922279ffd32e43e02a82edf62215227f2a304d"
+    },
+    {
+      "path": "Assets/MotionTennis/Scripts/Presentation/SplitScreenDisplay.cs.meta",
+      "bytes": 59,
+      "sha256": "b572143e1f755c9da64837b1308e8c08debbdfea0155fd4ad147c22d3261df57"
+    },
+    {
+      "path": "Assets/MotionTennis/Scripts/Presentation/TeamCameraRig.cs",
+      "bytes": 3213,
+      "sha256": "948b34680dd07ecd14f860f1701c7247c9f97032ecdfa54caab423279cde107c"
+    },
+    {
+      "path": "Assets/MotionTennis/Scripts/Presentation/TeamCameraRig.cs.meta",
+      "bytes": 59,
+      "sha256": "33aa3622a482cb90e52b17e2f7ff3cfc4c0d732507cf7359e072150ebb60e6d4"
+    },
+    {
+      "path": "Assets/MotionTennis/Scripts/Presentation/TeamSnapshotConsumer.cs",
+      "bytes": 924,
+      "sha256": "01ed184837e3da9d28361406c737534020324741175587988c93de04b475080e"
+    },
+    {
+      "path": "Assets/MotionTennis/Scripts/Presentation/TeamSnapshotConsumer.cs.meta",
+      "bytes": 59,
+      "sha256": "8ff2cb42e2347973cf99d065dcf6c6fff43fec075b713dcabc3a5e349705c931"
+    },
+    {
+      "path": "Assets/MotionTennis/Scripts/UI/ButtonFocusRing.cs",
+      "bytes": 566,
+      "sha256": "436554e7eed9eb54f7d72ed1b9ea9ca7501355d084577aec885fe25bcfb6bfe0"
+    },
+    {
+      "path": "Assets/MotionTennis/Scripts/UI/ButtonFocusRing.cs.meta",
+      "bytes": 59,
+      "sha256": "a8be3912b24f61be4d32a492d7eaad21424f3202459453df312e059dff5423f2"
+    },
+    {
+      "path": "Assets/MotionTennis/Scripts/UI/MenuPreferences.cs",
+      "bytes": 2965,
+      "sha256": "09b25c0dbf3a454c116547adb2ad677cc454e29d85b73aaf5cc3c80c6e788742"
+    },
+    {
+      "path": "Assets/MotionTennis/Scripts/UI/MenuPreferences.cs.meta",
+      "bytes": 59,
+      "sha256": "429352fff1c4a3b19c62f47dd961269d54ffe5d37413f732778dd6854e47d0e6"
+    },
+    {
+      "path": "Assets/MotionTennis/Scripts/UI/MotionTennisTheme.cs",
+      "bytes": 1062,
+      "sha256": "ec417c200e5475fa9adce0f5179022258fb9bdc77d57b2200024a1d5a940ff7f"
+    },
+    {
+      "path": "Assets/MotionTennis/Scripts/UI/MotionTennisTheme.cs.meta",
+      "bytes": 59,
+      "sha256": "9052ec014c1e01606950f948a1438a25395dd47a981e6203a13ae1465659e13b"
+    },
+    {
+      "path": "Assets/MotionTennis/Scripts/UI/PlayerSlotView.cs",
+      "bytes": 1390,
+      "sha256": "bfd0ec4a6515deabadbe678999e8497097af9bc620ed9d424f35b765362827f9"
+    },
+    {
+      "path": "Assets/MotionTennis/Scripts/UI/PlayerSlotView.cs.meta",
+      "bytes": 59,
+      "sha256": "2139aadd9a8433104bd2ccbda542dc636424eaef4fab49d75f7607df14b6dd6b"
+    },
+    {
+      "path": "Assets/MotionTennis/Scripts/UI/PresentationShell.cs",
+      "bytes": 15981,
+      "sha256": "e51d97e0bc1d5c85a5df7bb8c890dfd14d926a0de19cdb2e5105a0afd19d44ad"
+    },
+    {
+      "path": "Assets/MotionTennis/Scripts/UI/PresentationShell.cs.meta",
+      "bytes": 59,
+      "sha256": "b8fee3eac87dd0d727b99b36cc195b60aac8494cb33e16d524dcddefbea2667f"
+    },
+    {
+      "path": "Assets/MotionTennis/Scripts/UI/SelectableFocusRing.cs",
+      "bytes": 603,
+      "sha256": "c62d3e43910fd57d0bbce64b9a7b4a975bacee3715fe29f2ba863dfe67fec54e"
+    },
+    {
+      "path": "Assets/MotionTennis/Scripts/UI/SelectableFocusRing.cs.meta",
+      "bytes": 59,
+      "sha256": "e9a75be15a7aa4d9bf75f155d51b703af55d214d9a8590b57e3f9a30ae2483c7"
+    },
+    {
+      "path": "Assets/MotionTennis/Scripts/UI/StartInterface.cs",
+      "bytes": 7000,
+      "sha256": "096e45e651440db89a242176164344af502fa8f873a447f8d5b96ecb1aa7fc5a"
+    },
+    {
+      "path": "Assets/MotionTennis/Scripts/UI/StartInterface.cs.meta",
+      "bytes": 59,
+      "sha256": "48c4065c9d4f05dfbf8c43f153249733436ec875c72d34340ae1abf2704d281a"
+    },
+    {
+      "path": "Assets/MotionTennis/Scripts/UI/TrainingCueVisibility.cs",
+      "bytes": 691,
+      "sha256": "07bbc5353aa8b20f14b7b3518b3031ed024cb6ecf11470102d00decbec1dc5f2"
+    },
+    {
+      "path": "Assets/MotionTennis/Scripts/UI/TrainingCueVisibility.cs.meta",
+      "bytes": 59,
+      "sha256": "c57828a9fc3cbe485726947deaef70049dc11c94fa0f548e1c53ba4926e8a2ae"
+    },
+    {
+      "path": "Assets/MotionTennis/Tests/EditMode.meta",
+      "bytes": 172,
+      "sha256": "ff38da01cb467ef60ac8533e21ac0c7b8d1d9107db4b0da555b6d1a3cbfb65d9"
+    },
+    {
+      "path": "Assets/MotionTennis/Tests/PlayMode.meta",
+      "bytes": 172,
+      "sha256": "b378863d49edcf2f9265fed83b82299f8b3da2cbd2d1b12cddd6f0e8285389ed"
+    },
+    {
+      "path": "Assets/MotionTennis/Tests/EditMode/CourtAssetTests.cs",
+      "bytes": 9270,
+      "sha256": "1ee94ae58e00f986f64f5d6622f5e7147eff828fd5e4a94045bec6367fe24fec"
+    },
+    {
+      "path": "Assets/MotionTennis/Tests/EditMode/CourtAssetTests.cs.meta",
+      "bytes": 59,
+      "sha256": "d4ec1ce5a9eede015bf5ddc165ddf654017ba007615a48664797951d07bc7837"
+    },
+    {
+      "path": "Assets/MotionTennis/Tests/EditMode/EquipmentPresentationTests.cs",
+      "bytes": 7411,
+      "sha256": "38a1de303b6877f96890e4aaec893b0a32ed238a34faaac7be87b1008cbf483b"
+    },
+    {
+      "path": "Assets/MotionTennis/Tests/EditMode/EquipmentPresentationTests.cs.meta",
+      "bytes": 243,
+      "sha256": "92b2fdea43c9de9b43157613cfe0d7e66dc8e84c330fc32d5ede4751caca829e"
+    },
+    {
+      "path": "Assets/MotionTennis/Tests/EditMode/FoundationVerification.cs",
+      "bytes": 2366,
+      "sha256": "dc97da947558d39d1f50b0e89f26ef9f410e5a155523d1903b445f2ee327a1ff"
+    },
+    {
+      "path": "Assets/MotionTennis/Tests/EditMode/FoundationVerification.cs.meta",
+      "bytes": 59,
+      "sha256": "d4ef1c83b1b45db14c4b2c69767ea054fb72ce2f5e0120d179435f9ceaa3ee9c"
+    },
+    {
+      "path": "Assets/MotionTennis/Tests/EditMode/HudPresentationTests.cs",
+      "bytes": 5180,
+      "sha256": "3f34d1283daa72d91e205c5d974e56301e9527dd2f7f3bd6463d052adce457a6"
+    },
+    {
+      "path": "Assets/MotionTennis/Tests/EditMode/HudPresentationTests.cs.meta",
+      "bytes": 59,
+      "sha256": "689331b798af98bc980cd3bec71ab768b6730b4c3f9a300d987551adedda9eaa"
+    },
+    {
+      "path": "Assets/MotionTennis/Tests/EditMode/LobbyModelTests.cs",
+      "bytes": 8607,
+      "sha256": "30db1eae234fecf79a5fa7912a8f95d9d59dc090cd2ba447fe4436872dc7a998"
+    },
+    {
+      "path": "Assets/MotionTennis/Tests/EditMode/LobbyModelTests.cs.meta",
+      "bytes": 59,
+      "sha256": "3e7f1d4635a2f1e5f10647014bbe13655656c7c012eabdf792aa99c811feb924"
+    },
+    {
+      "path": "Assets/MotionTennis/Tests/EditMode/MotionTennis.Presentation.EditTests.asmdef",
+      "bytes": 274,
+      "sha256": "f912ab1f9e92ea18fac61104d105d7df37583d4b6ca420f1d38b40bad77ee827"
+    },
+    {
+      "path": "Assets/MotionTennis/Tests/EditMode/MotionTennis.Presentation.EditTests.asmdef.meta",
+      "bytes": 166,
+      "sha256": "1fe48b52ca4a1c5df304fddb8cf6b7516d1de7c9166ca6e05ca09e91c3fc16c4"
+    },
+    {
+      "path": "Assets/MotionTennis/Tests/EditMode/PhysicsUdpTests.cs",
+      "bytes": 7056,
+      "sha256": "385da19e5a7ac43a6ca20c4e82549f67101b0b02fa790ba72fbe73f4a8a5a14c"
+    },
+    {
+      "path": "Assets/MotionTennis/Tests/EditMode/PhysicsUdpTests.cs.meta",
+      "bytes": 243,
+      "sha256": "5bb11ba4c0bebc90faa0e668ae58abbb56d25da5a6db0f7485d15dad70649979"
+    },
+    {
+      "path": "Assets/MotionTennis/Tests/EditMode/PiMockLobbyTests.cs",
+      "bytes": 12221,
+      "sha256": "b204579c2002cf079f43ccf0e02fda6e810c246abec0d38e917a56f2e8e3b1b3"
+    },
+    {
+      "path": "Assets/MotionTennis/Tests/EditMode/PiMockLobbyTests.cs.meta",
+      "bytes": 243,
+      "sha256": "22e58d692f91c774268ed9e7c90c345fe8605073a49a69a08484b7e92c36a08c"
+    },
+    {
+      "path": "Assets/MotionTennis/Tests/EditMode/PiMockRacketTests.cs",
+      "bytes": 3872,
+      "sha256": "e434a5dafb83548c02e261c11559063d65712ad720aa539b0fd636ec06595327"
+    },
+    {
+      "path": "Assets/MotionTennis/Tests/EditMode/PiMockRacketTests.cs.meta",
+      "bytes": 243,
+      "sha256": "b09fa931cfc09e5e96002462a66a4538a984a6764ec88a1c0cf55691083a6bc1"
+    },
+    {
+      "path": "Assets/MotionTennis/Tests/EditMode/PiMockTransportTests.cs",
+      "bytes": 10102,
+      "sha256": "3285452b045965621a23530d39a474f0947630c1d3ade45cce800ba6547d96ea"
+    },
+    {
+      "path": "Assets/MotionTennis/Tests/EditMode/PiMockTransportTests.cs.meta",
+      "bytes": 254,
+      "sha256": "6dd08d96851e3fe02edea8f52e2c98b38e8210c46c3ff0221225b76b314561fe"
+    },
+    {
+      "path": "Assets/MotionTennis/Tests/EditMode/PiUnityProtocolTests.cs",
+      "bytes": 6668,
+      "sha256": "46671ae5c66f1055dcc967a9681b0551ef71cb8cbdda8e6643f772ecee6caf25"
+    },
+    {
+      "path": "Assets/MotionTennis/Tests/EditMode/PiUnityProtocolTests.cs.meta",
+      "bytes": 254,
+      "sha256": "1d5a05b7afa3a4c356de241116222c665af0b564cc439daef9b382807f4f3496"
+    },
+    {
+      "path": "Assets/MotionTennis/Tests/EditMode/PlayerMotionTests.cs",
+      "bytes": 9209,
+      "sha256": "9662dc4867f282ef20545a9dce62b0a60b5d1dc5c7ced791366afdbdad3e8fc5"
+    },
+    {
+      "path": "Assets/MotionTennis/Tests/EditMode/PlayerMotionTests.cs.meta",
+      "bytes": 245,
+      "sha256": "bdc12d25074fffabcfa76298c419a83902cd2e7f95e6b1548a82211b23e1a967"
+    },
+    {
+      "path": "Assets/MotionTennis/Tests/EditMode/PlayerPoseCalibrationTests.cs",
+      "bytes": 5491,
+      "sha256": "7d755aa53eba45c4457e8b0325711e72b5c2770a0dc75e0543857e66801fd698"
+    },
+    {
+      "path": "Assets/MotionTennis/Tests/EditMode/PlayerPoseCalibrationTests.cs.meta",
+      "bytes": 243,
+      "sha256": "c6bcdafbbedfa8ce155453fe133b83856b38d37e0c356c8b1020c99613323b0d"
+    },
+    {
+      "path": "Assets/MotionTennis/Tests/EditMode/PresentationDataTests.cs",
+      "bytes": 3484,
+      "sha256": "efbe36e01fd3fed7c39dc9b5f6e277d247ceba0d65435e962ad4a6a8ab03432d"
+    },
+    {
+      "path": "Assets/MotionTennis/Tests/EditMode/PresentationDataTests.cs.meta",
+      "bytes": 59,
+      "sha256": "d10b7d7b62450c77498c1c9c6f5932156098a74c069a04108b88a80aacff78e6"
+    },
+    {
+      "path": "Assets/MotionTennis/Tests/EditMode/RawUdpDiagnosticsTests.cs",
+      "bytes": 5890,
+      "sha256": "21b207ed8b7b5f448f37cc96662aa423b0ffda08bbf88e7383048750b0b4c63b"
+    },
+    {
+      "path": "Assets/MotionTennis/Tests/EditMode/RawUdpDiagnosticsTests.cs.meta",
+      "bytes": 243,
+      "sha256": "e6a5c6dc2bff68781e5f2449daea0aa9c1d98df6405b0b06f8dd2df3f7269ab7"
+    },
+    {
+      "path": "Assets/MotionTennis/Tests/EditMode/UdpPacketCaptureTests.cs",
+      "bytes": 3068,
+      "sha256": "689e156eea2c8bdc06899c9d7caed46ca69b5a443e1ca89c403dcc83945a63a8"
+    },
+    {
+      "path": "Assets/MotionTennis/Tests/EditMode/UdpPacketCaptureTests.cs.meta",
+      "bytes": 243,
+      "sha256": "b54d8665a3fc70ab2e9c186ea9a2e444320ad8d6400853a4b478d18881e7b348"
+    },
+    {
+      "path": "Assets/MotionTennis/Tests/PlayMode/EquipmentWorldLifecycleTests.cs",
+      "bytes": 4369,
+      "sha256": "e2c8344c827b6407f46d0c6f948175c8bf70e6c8071a047158db0f6a58e18f86"
+    },
+    {
+      "path": "Assets/MotionTennis/Tests/PlayMode/EquipmentWorldLifecycleTests.cs.meta",
+      "bytes": 244,
+      "sha256": "ce4ea07c23d949137d4514ab54f4afd49a2d0ae1545b3cea6c1319a5f5677dcb"
+    },
+    {
+      "path": "Assets/MotionTennis/Tests/PlayMode/InGameHudTests.cs",
+      "bytes": 6103,
+      "sha256": "f1fea5180f7dd924065762c26f40767fe48a8a0f4c816ae1c460119aa77ad9a5"
+    },
+    {
+      "path": "Assets/MotionTennis/Tests/PlayMode/InGameHudTests.cs.meta",
+      "bytes": 59,
+      "sha256": "1658ae07374e6b5b8dd773ed1bd02346d902c64be034603ee24725660725e9f9"
+    },
+    {
+      "path": "Assets/MotionTennis/Tests/PlayMode/LobbyFlowTests.cs",
+      "bytes": 7493,
+      "sha256": "69928cd56c7336a0e08cb9e0955ff78cf53be04c44794da36a4667a301837c80"
+    },
+    {
+      "path": "Assets/MotionTennis/Tests/PlayMode/LobbyFlowTests.cs.meta",
+      "bytes": 59,
+      "sha256": "3c2d155a4b6af05b9213debde18f1f2188308c3d7c9d7192829ac608c4d0e42b"
+    },
+    {
+      "path": "Assets/MotionTennis/Tests/PlayMode/MotionTennis.Presentation.PlayTests.asmdef",
+      "bytes": 204,
+      "sha256": "f1d5cc0341cf193d737c6d3952254ceaf6b16841dcc67f736ec4efdbea3abe16"
+    },
+    {
+      "path": "Assets/MotionTennis/Tests/PlayMode/MotionTennis.Presentation.PlayTests.asmdef.meta",
+      "bytes": 166,
+      "sha256": "ece9328206ad656d24f2649e4e51d6856398f0c8f40a7dad369c2830851dac04"
+    },
+    {
+      "path": "Assets/MotionTennis/Tests/PlayMode/PlayerMotionLifecycleTests.cs",
+      "bytes": 6247,
+      "sha256": "85d57ea2041dcbb0402dbbc508627cbde245f28fea1045da320e312280cdf42f"
+    },
+    {
+      "path": "Assets/MotionTennis/Tests/PlayMode/PlayerMotionLifecycleTests.cs.meta",
+      "bytes": 245,
+      "sha256": "b1129ddcac5a90b957bbee61a15c9b3be35235679444c68cd3fb9ec43e19ca91"
+    },
+    {
+      "path": "Assets/MotionTennis/Tests/PlayMode/PresentationShellTests.cs",
+      "bytes": 6096,
+      "sha256": "c649dc216f9e69c2716dccc902c55e4fd43e715e8dea379368cdab32509ef0ec"
+    },
+    {
+      "path": "Assets/MotionTennis/Tests/PlayMode/PresentationShellTests.cs.meta",
+      "bytes": 59,
+      "sha256": "414a0a152bfe8db1cf555b3fe532504c8de383087f737002e99a4047c0326724"
+    },
+    {
+      "path": "Assets/MotionTennis/Tests/PlayMode/RallyPracticePauseTests.cs",
+      "bytes": 5870,
+      "sha256": "4508b628ecb2f700fab8c25f388aa072e8181a9ec4c7f364c618a0ed46bc1797"
+    },
+    {
+      "path": "Assets/MotionTennis/Tests/PlayMode/RallyPracticePauseTests.cs.meta",
+      "bytes": 60,
+      "sha256": "a1b9ddfb0605c62b506714c3be9f877b7907740baac8b4330dbe210a3f55d86d"
+    },
+    {
+      "path": "Assets/MotionTennis/Tests/PlayMode/SplitScreenTests.cs",
+      "bytes": 8005,
+      "sha256": "ab84af5fd155d7382914e1493e8af23eb2b4302c0d6e0e1b9b165197b0e5ba4e"
+    },
+    {
+      "path": "Assets/MotionTennis/Tests/PlayMode/SplitScreenTests.cs.meta",
+      "bytes": 59,
+      "sha256": "0307bec17acfde61bcee839c8d319fe1e6a4bae0ce0cde5b73afcddc2236bcd7"
+    },
+    {
+      "path": "Assets/MotionTennis/Tests/PlayMode/StartInterfaceTests.cs",
+      "bytes": 8964,
+      "sha256": "db296cfc4fc7e856373a8bf6f360b8cd10ee378078c1a5be000f75a05d65a368"
+    },
+    {
+      "path": "Assets/MotionTennis/Tests/PlayMode/StartInterfaceTests.cs.meta",
+      "bytes": 59,
+      "sha256": "2f865524df3862a3ad8fa6d001db5f7c752cf790569d80e7a29d42914d47f006"
+    },
+    {
+      "path": "Assets/MotionTennis/UI/Art.meta",
+      "bytes": 172,
+      "sha256": "9c6e9fd97724b82ba6a2eaddca323d7b2f95e1bc0f9bc741e5e79f797521285a"
+    },
+    {
+      "path": "Assets/MotionTennis/UI/Input.meta",
+      "bytes": 172,
+      "sha256": "277e7f30f08ece7a9ac180f33ddea3c2eb1be5a03b5ed944a8869debf5580017"
+    },
+    {
+      "path": "Assets/MotionTennis/UI/TextMeshPro.meta",
+      "bytes": 172,
+      "sha256": "8529d84d190a68aeb1a16e0a90308081bd30a738dbcc63c63b2a93c53b9a11b3"
+    },
+    {
+      "path": "Assets/MotionTennis/UI/Theme.meta",
+      "bytes": 172,
+      "sha256": "9b64ef73cf960732e1209079924dfec5741a10d47fd24079cca1d76c483fc8d1"
+    },
+    {
+      "path": "Assets/MotionTennis/UI/Art/RoundedPanel.png",
+      "bytes": 613,
+      "sha256": "6ac0bf5880d645a93750e7584b5a03143ab244af7e02b7b7788b83fe3a1a9096"
+    },
+    {
+      "path": "Assets/MotionTennis/UI/Art/RoundedPanel.png.meta",
+      "bytes": 3368,
+      "sha256": "d99ee6d1e4a824c053629340a4c2ce7f4e8b403208504173d02027be2eb904c5"
+    },
+    {
+      "path": "Assets/MotionTennis/UI/Art/StartCourtBackground.png",
+      "bytes": 401849,
+      "sha256": "40dc9870481ff86992e757f00e6860dda62dc58def9b13f57f3c1e6ad1156079"
+    },
+    {
+      "path": "Assets/MotionTennis/UI/Art/StartCourtBackground.png.meta",
+      "bytes": 3364,
+      "sha256": "c89d1b8c2adde59117ade2b7a6f7fdbe6e6a1157c9337398e4b25de68851f442"
+    },
+    {
+      "path": "Assets/MotionTennis/UI/Input/MotionTennis.inputactions",
+      "bytes": 12899,
+      "sha256": "a0c5f8274ce012f824fe4fe9e281b68512a028c6561675451205dd2f5e165eee"
+    },
+    {
+      "path": "Assets/MotionTennis/UI/Input/MotionTennis.inputactions.meta",
+      "bytes": 376,
+      "sha256": "686ad9f5902cb682456921aa557c8108b44a20441d86921eb8cf01b226cfe87e"
+    },
+    {
+      "path": "Assets/MotionTennis/UI/TextMeshPro/Fonts.meta",
+      "bytes": 172,
+      "sha256": "11e80153fa39b86efadb8917ecde12a0402fe0729f2c88f6f8d1999f3fb04748"
+    },
+    {
+      "path": "Assets/MotionTennis/UI/TextMeshPro/Resources.meta",
+      "bytes": 172,
+      "sha256": "167448559db07c9857b206a0f5a0aedcd6a6dad900d618b35b0702d636573805"
+    },
+    {
+      "path": "Assets/MotionTennis/UI/TextMeshPro/Shaders.meta",
+      "bytes": 172,
+      "sha256": "c109eb7e331affedb377f7051df3d4881f8529b65f9593234585713e6e94ed30"
+    },
+    {
+      "path": "Assets/MotionTennis/UI/TextMeshPro/Sprites.meta",
+      "bytes": 172,
+      "sha256": "41e002b97ba2235689fba502d1ee4419f50ea0095cd3632cdc50bc90ca8a94de"
+    },
+    {
+      "path": "Assets/MotionTennis/UI/TextMeshPro/Fonts/LiberationSans - OFL.txt",
+      "bytes": 4469,
+      "sha256": "37f8552e9a874ec10710dc0ede6a9adf168e6609fbd02a507f35629373b85a48"
+    },
+    {
+      "path": "Assets/MotionTennis/UI/TextMeshPro/Fonts/LiberationSans - OFL.txt.meta",
+      "bytes": 177,
+      "sha256": "5dbec32c014c17d94674af5f1494d49b42ba00edd50397f895f088c868ccbf86"
+    },
+    {
+      "path": "Assets/MotionTennis/UI/TextMeshPro/Fonts/LiberationSans.ttf",
+      "bytes": 350200,
+      "sha256": "e5b0af421ea2bfbc1ac8d251d647268087ae82786234c57f757d1f0b90fa8b49"
+    },
+    {
+      "path": "Assets/MotionTennis/UI/TextMeshPro/Fonts/LiberationSans.ttf.meta",
+      "bytes": 414,
+      "sha256": "e2e35a015703584fb119355fa02631764d111c3e112d32519801d46bd697b596"
+    },
+    {
+      "path": "Assets/MotionTennis/UI/TextMeshPro/Resources/Fonts & Materials.meta",
+      "bytes": 191,
+      "sha256": "8917470a9265beb1ef55a28c6a3718eb12ec8004554499998cc345056247995f"
+    },
+    {
+      "path": "Assets/MotionTennis/UI/TextMeshPro/Resources/LineBreaking Following Characters.txt",
+      "bytes": 269,
+      "sha256": "3a73e5ffe2510756dd3c2e982fdc1218b4be82c6e21abde88070d6860e1bc8e6"
+    },
+    {
+      "path": "Assets/MotionTennis/UI/TextMeshPro/Resources/LineBreaking Following Characters.txt.meta",
+      "bytes": 179,
+      "sha256": "d5a86d8b7db6aa3ca6f4a63750eb94e0c42a64909b47d8c6c6f2565845534490"
+    },
+    {
+      "path": "Assets/MotionTennis/UI/TextMeshPro/Resources/LineBreaking Leading Characters.txt",
+      "bytes": 95,
+      "sha256": "62d3f4d5f64aaf885692d2d13a8313f6918e6e4c5aeb3990a43f614652bfd89c"
+    },
+    {
+      "path": "Assets/MotionTennis/UI/TextMeshPro/Resources/LineBreaking Leading Characters.txt.meta",
+      "bytes": 179,
+      "sha256": "6a925814d5e251a0ced6de210db2bacf2de29b4f0dc2991e85c908632e9565e4"
+    },
+    {
+      "path": "Assets/MotionTennis/UI/TextMeshPro/Resources/Sprite Assets.meta",
+      "bytes": 191,
+      "sha256": "5605affac803b81f876f35577f075c9b7e5ea73cf812fdfcc74277bf0f40140e"
+    },
+    {
+      "path": "Assets/MotionTennis/UI/TextMeshPro/Resources/Style Sheets.meta",
+      "bytes": 191,
+      "sha256": "1fdf0423552f46284fb97894f36adcd34d32e595aaf5c7cf1ce38a2349faaf89"
+    },
+    {
+      "path": "Assets/MotionTennis/UI/TextMeshPro/Resources/TMP Settings.asset",
+      "bytes": 1852,
+      "sha256": "7be438062cdc296835a1258b68bcbeb8e9fdc4b01ea27c05a24a1074260f7424"
+    },
+    {
+      "path": "Assets/MotionTennis/UI/TextMeshPro/Resources/TMP Settings.asset.meta",
+      "bytes": 179,
+      "sha256": "a65193b095ec3606789a3191751a837704cf52d4f461993ae7903024c6d43f45"
+    },
+    {
+      "path": "Assets/MotionTennis/UI/TextMeshPro/Resources/Fonts & Materials/LiberationSans SDF - Drop Shadow.mat",
+      "bytes": 2975,
+      "sha256": "b6b65c34e4907dd3006c2217fc8a4cef81b6da24df0a3de8e2288199eb6c5a9d"
+    },
+    {
+      "path": "Assets/MotionTennis/UI/TextMeshPro/Resources/Fonts & Materials/LiberationSans SDF - Drop Shadow.mat.meta",
+      "bytes": 179,
+      "sha256": "ef2eee63b288d47823da38109e3e8c879f4717a82dc662ac2d5e2460dacde698"
+    },
+    {
+      "path": "Assets/MotionTennis/UI/TextMeshPro/Resources/Fonts & Materials/LiberationSans SDF - Fallback.asset",
+      "bytes": 9365,
+      "sha256": "e2d77876f2b90d98ba2424f6fc32b1403ea701de8fd24a8fe8e571ecc3cdc10a"
+    },
+    {
+      "path": "Assets/MotionTennis/UI/TextMeshPro/Resources/Fonts & Materials/LiberationSans SDF - Fallback.asset.meta",
+      "bytes": 179,
+      "sha256": "d6d86504040cf6e736767fda9bdef494afb06d5304384243e2dd703eba3a4a3d"
+    },
+    {
+      "path": "Assets/MotionTennis/UI/TextMeshPro/Resources/Fonts & Materials/LiberationSans SDF - Outline.mat",
+      "bytes": 2889,
+      "sha256": "25874340976d40e9f9e8abf731b7f32e5a478541dead9288140bd60c7a3287d9"
+    },
+    {
+      "path": "Assets/MotionTennis/UI/TextMeshPro/Resources/Fonts & Materials/LiberationSans SDF - Outline.mat.meta",
+      "bytes": 179,
+      "sha256": "a8cf0ee9888a163e892368b4660b9c62a7375e7f8afdb8ee02e5c91ca1cdb355"
+    },
+    {
+      "path": "Assets/MotionTennis/UI/TextMeshPro/Resources/Fonts & Materials/LiberationSans SDF.asset",
+      "bytes": 2256862,
+      "sha256": "c3ff50e3133d989180b187748ffc67903f1fede099a5b85b4fcbd8cb6e8be958"
+    },
+    {
+      "path": "Assets/MotionTennis/UI/TextMeshPro/Resources/Fonts & Materials/LiberationSans SDF.asset.meta",
+      "bytes": 179,
+      "sha256": "37233890984555987cb585551bc885069f2849a9b0d1c2191af073b9376aa10f"
+    },
+    {
+      "path": "Assets/MotionTennis/UI/TextMeshPro/Resources/Sprite Assets/EmojiOne.asset",
+      "bytes": 13441,
+      "sha256": "155fff99f467baa93dd2d0886df466bd242cd5e3c8c60c9d43e9cdad269f7f54"
+    },
+    {
+      "path": "Assets/MotionTennis/UI/TextMeshPro/Resources/Sprite Assets/EmojiOne.asset.meta",
+      "bytes": 179,
+      "sha256": "097525b164260b0fb34b4e0c73b3187c693f4dfe2991f475b5b416dbf07dfbbc"
+    },
+    {
+      "path": "Assets/MotionTennis/UI/TextMeshPro/Resources/Style Sheets/Default Style Sheet.asset",
+      "bytes": 5539,
+      "sha256": "93e073cdb91b7e3d2fa31e2dd13626d7b9d2f327904ba8c3c2b97a3eecfbabac"
+    },
+    {
+      "path": "Assets/MotionTennis/UI/TextMeshPro/Resources/Style Sheets/Default Style Sheet.asset.meta",
+      "bytes": 181,
+      "sha256": "b832663ca09ec7af8c8e816fd91a718b2af6c21ab4f126fa818871ad53bce763"
+    },
+    {
+      "path": "Assets/MotionTennis/UI/TextMeshPro/Shaders/SDFFunctions.hlsl",
+      "bytes": 6021,
+      "sha256": "88cf0f62e4000b71750c059d0886b19504cd1cf10f39bb61ddc11b77a882d417"
+    },
+    {
+      "path": "Assets/MotionTennis/UI/TextMeshPro/Shaders/SDFFunctions.hlsl.meta",
+      "bytes": 230,
+      "sha256": "e1d0c5347b3c55930759f5bc0985e11611a4b2ff22eef24523eb108687bd1642"
+    },
+    {
+      "path": "Assets/MotionTennis/UI/TextMeshPro/Shaders/TMP_Bitmap-Custom-Atlas.shader",
+      "bytes": 3836,
+      "sha256": "42892a52f22bdde6d482cf2da5f35e4b813063fc6fe42189eee5562080079494"
+    },
+    {
+      "path": "Assets/MotionTennis/UI/TextMeshPro/Shaders/TMP_Bitmap-Custom-Atlas.shader.meta",
+      "bytes": 204,
+      "sha256": "91be1d5618a7da33c878e20cf2be3e13b897d4976c70bde0cda7a67dbd502cd2"
+    },
+    {
+      "path": "Assets/MotionTennis/UI/TextMeshPro/Shaders/TMP_Bitmap-Mobile.shader",
+      "bytes": 4071,
+      "sha256": "b50afc7edc8a710f8b4159149b2391e7238b5e4076cc0ea2119090ed29e13b4a"
+    },
+    {
+      "path": "Assets/MotionTennis/UI/TextMeshPro/Shaders/TMP_Bitmap-Mobile.shader.meta",
+      "bytes": 204,
+      "sha256": "7430f3e97ae1b46f34e1ca75508705bb7b944307c41dc568ea728011f327086d"
+    },
+    {
+      "path": "Assets/MotionTennis/UI/TextMeshPro/Shaders/TMP_Bitmap.shader",
+      "bytes": 3839,
+      "sha256": "1d32f34c71276c1321aa0540a2410e15808743a38b2026923045a4dec4a79b58"
+    },
+    {
+      "path": "Assets/MotionTennis/UI/TextMeshPro/Shaders/TMP_Bitmap.shader.meta",
+      "bytes": 204,
+      "sha256": "3d462e6f8ba57f45dc5e6000020db066c36ed5a1a24f74f749727812373c2325"
+    },
+    {
+      "path": "Assets/MotionTennis/UI/TextMeshPro/Shaders/TMP_SDF Overlay.shader",
+      "bytes": 11054,
+      "sha256": "a0d318756cba0f95a7052c387e629d0add3e9a4125c8333f1d1ed591af5f17cb"
+    },
+    {
+      "path": "Assets/MotionTennis/UI/TextMeshPro/Shaders/TMP_SDF Overlay.shader.meta",
+      "bytes": 204,
+      "sha256": "fb8fc84b612e19c169cdf3596195b416e68d227a8987a0eaa90d8c137fb69797"
+    },
+    {
+      "path": "Assets/MotionTennis/UI/TextMeshPro/Shaders/TMP_SDF SSD.shader",
+      "bytes": 12438,
+      "sha256": "2a991951b00b0c052363a1025f655450054325437b3d13c2623a987c8ec77c30"
+    },
+    {
+      "path": "Assets/MotionTennis/UI/TextMeshPro/Shaders/TMP_SDF SSD.shader.meta",
+      "bytes": 204,
+      "sha256": "bea74d576f181a8bb04b8cf02eedd0136540325ecb2824928a3aa52c75adcb13"
+    },
+    {
+      "path": "Assets/MotionTennis/UI/TextMeshPro/Shaders/TMP_SDF-HDRP LIT.shadergraph",
+      "bytes": 287427,
+      "sha256": "bf68062f68b38b588abd1c354f64e905f824d9a2c47f92ebdd70a32989eb2097"
+    },
+    {
+      "path": "Assets/MotionTennis/UI/TextMeshPro/Shaders/TMP_SDF-HDRP LIT.shadergraph.meta",
+      "bytes": 285,
+      "sha256": "d1b70558e8b974d918e13c010db6d375fef815ba530bc2421ab031aa3a784ee8"
+    },
+    {
+      "path": "Assets/MotionTennis/UI/TextMeshPro/Shaders/TMP_SDF-HDRP UNLIT.shadergraph",
+      "bytes": 279909,
+      "sha256": "8a969c2d775079cce4e1c45d5eb6d3964b27d44dc884178363050c74fd5e9742"
+    },
+    {
+      "path": "Assets/MotionTennis/UI/TextMeshPro/Shaders/TMP_SDF-HDRP UNLIT.shadergraph.meta",
+      "bytes": 285,
+      "sha256": "8cd498ce8f6ed2e7c0560d605eb912455cd6fdaf09a4d545d9743f63b3426bd0"
+    },
+    {
+      "path": "Assets/MotionTennis/UI/TextMeshPro/Shaders/TMP_SDF-Mobile Masking.shader",
+      "bytes": 8273,
+      "sha256": "41cff58473557bf760d03513a8c098f43a24e4eeb4c8ccd7d828c045a338a9ed"
+    },
+    {
+      "path": "Assets/MotionTennis/UI/TextMeshPro/Shaders/TMP_SDF-Mobile Masking.shader.meta",
+      "bytes": 204,
+      "sha256": "3744d078f9a8b6d3c5d9bca51e43f9223544fcafaf9396e121f49ea84a0609d3"
+    },
+    {
+      "path": "Assets/MotionTennis/UI/TextMeshPro/Shaders/TMP_SDF-Mobile Overlay.shader",
+      "bytes": 8081,
+      "sha256": "fb286386d0592ce6d63eb736f180b4b0f638ec538b0855aa54767a438ebd1173"
+    },
+    {
+      "path": "Assets/MotionTennis/UI/TextMeshPro/Shaders/TMP_SDF-Mobile Overlay.shader.meta",
+      "bytes": 204,
+      "sha256": "1eeca1536c7506f79d4d877b866a5fb88db8f402634e091b6d78aa9d21c9d18b"
+    },
+    {
+      "path": "Assets/MotionTennis/UI/TextMeshPro/Shaders/TMP_SDF-Mobile SSD.shader",
+      "bytes": 3064,
+      "sha256": "8b30c140f6af9134392fe6ecf4c0676db73f873489ac52adfb47bbd288cb51b8"
+    },
+    {
+      "path": "Assets/MotionTennis/UI/TextMeshPro/Shaders/TMP_SDF-Mobile SSD.shader.meta",
+      "bytes": 204,
+      "sha256": "e3412891b9306b017e60cba4ae4f6d258ee8b161d986dcde9cefb3d60345514d"
+    },
+    {
+      "path": "Assets/MotionTennis/UI/TextMeshPro/Shaders/TMP_SDF-Mobile-2-Pass.shader",
+      "bytes": 11795,
+      "sha256": "4bc2db64befbd0e37e23539f21096ad2fcd9d61b36d2174d208a7d831a0883f7"
+    },
+    {
+      "path": "Assets/MotionTennis/UI/TextMeshPro/Shaders/TMP_SDF-Mobile-2-Pass.shader.meta",
+      "bytes": 204,
+      "sha256": "65ecbce6f1621f2d7ddc5e6004dda5e55e1f58ec6e01178f3691e1e81e01de55"
+    },
+    {
+      "path": "Assets/MotionTennis/UI/TextMeshPro/Shaders/TMP_SDF-Mobile.shader",
+      "bytes": 8074,
+      "sha256": "44c39aabc7e88e7e1feffc1880df754f4adf86b62e9512aa89e9d2d65171aff4"
+    },
+    {
+      "path": "Assets/MotionTennis/UI/TextMeshPro/Shaders/TMP_SDF-Mobile.shader.meta",
+      "bytes": 204,
+      "sha256": "f2112f50c72762d4e6731391495ea11f76975d677b698e9bcfdd38275ea18f9d"
+    },
+    {
+      "path": "Assets/MotionTennis/UI/TextMeshPro/Shaders/TMP_SDF-Surface-Mobile.shader",
+      "bytes": 3523,
+      "sha256": "f9fae5906dd37d89298338953294459975de58a5421e68dd9e82a79794b95509"
+    },
+    {
+      "path": "Assets/MotionTennis/UI/TextMeshPro/Shaders/TMP_SDF-Surface-Mobile.shader.meta",
+      "bytes": 204,
+      "sha256": "95aa060f371ee503a22c0a0b018e029c0328bd82b9317feaa784432b0a787343"
+    },
+    {
+      "path": "Assets/MotionTennis/UI/TextMeshPro/Shaders/TMP_SDF-Surface.shader",
+      "bytes": 4353,
+      "sha256": "5dadb68b56429547918b392626e9af8fd5173936d20bb43cfca58dfa00947257"
+    },
+    {
+      "path": "Assets/MotionTennis/UI/TextMeshPro/Shaders/TMP_SDF-Surface.shader.meta",
+      "bytes": 204,
+      "sha256": "42439f5ac7491998f562e8ede73d64c3512953eb99fb1b49e833f5d9999a7660"
+    },
+    {
+      "path": "Assets/MotionTennis/UI/TextMeshPro/Shaders/TMP_SDF-URP Lit.shadergraph",
+      "bytes": 283866,
+      "sha256": "e0148ce8e5904232a4e711376a45b7af2a007fb9690c5a69c1cb4952a696cdbf"
+    },
+    {
+      "path": "Assets/MotionTennis/UI/TextMeshPro/Shaders/TMP_SDF-URP Lit.shadergraph.meta",
+      "bytes": 285,
+      "sha256": "4c36abf5f2611c9d2cb04e7da8c30e42077503a17cb218020e171b6d3ff664f7"
+    },
+    {
+      "path": "Assets/MotionTennis/UI/TextMeshPro/Shaders/TMP_SDF-URP Unlit.shadergraph",
+      "bytes": 277012,
+      "sha256": "dc15b6819ad87a4b34ed888ae2c274624efc0ada902d1a9e7752d87922414dcc"
+    },
+    {
+      "path": "Assets/MotionTennis/UI/TextMeshPro/Shaders/TMP_SDF-URP Unlit.shadergraph.meta",
+      "bytes": 285,
+      "sha256": "f1ef815e2672fd770f47ee424c64f7ecdbdc642b7475828c29db032586aa10b6"
+    },
+    {
+      "path": "Assets/MotionTennis/UI/TextMeshPro/Shaders/TMP_SDF.shader",
+      "bytes": 11027,
+      "sha256": "10efe6d4728474a09970b857faf37913793e168dc13dbd4d7316b54b37615d97"
+    },
+    {
+      "path": "Assets/MotionTennis/UI/TextMeshPro/Shaders/TMP_SDF.shader.meta",
+      "bytes": 204,
+      "sha256": "0897fb06d170043fffa2d28783b347bbaee87a3f09f08374ca44b2c3848697d6"
+    },
+    {
+      "path": "Assets/MotionTennis/UI/TextMeshPro/Shaders/TMP_Sprite.shader",
+      "bytes": 3446,
+      "sha256": "af669bb9ae136c8099f8e0a94a6933fd2f1e1fb0a6842129939a319fab4b8dbb"
+    },
+    {
+      "path": "Assets/MotionTennis/UI/TextMeshPro/Shaders/TMP_Sprite.shader.meta",
+      "bytes": 204,
+      "sha256": "9609584c5249687f3765f0018a93dfd6445c7e35d5aee4e87556f111c8852819"
+    },
+    {
+      "path": "Assets/MotionTennis/UI/TextMeshPro/Shaders/TMPro_Mobile.cginc",
+      "bytes": 5453,
+      "sha256": "d9d43ddd9810476162f21b42477d9ce2cdc4e6cc7571d354c3253aafc6673ead"
+    },
+    {
+      "path": "Assets/MotionTennis/UI/TextMeshPro/Shaders/TMPro_Mobile.cginc.meta",
+      "bytes": 204,
+      "sha256": "2e16fa15ef884a60a402d8b696f8b09e5315cbb468ba223d256030c7fe2b0667"
+    },
+    {
+      "path": "Assets/MotionTennis/UI/TextMeshPro/Shaders/TMPro_Properties.cginc",
+      "bytes": 2707,
+      "sha256": "66db1f03e8d7a413eba79bcb6602fdb2de710b586f34a6f2584ed6f68f028e90"
+    },
+    {
+      "path": "Assets/MotionTennis/UI/TextMeshPro/Shaders/TMPro_Properties.cginc.meta",
+      "bytes": 204,
+      "sha256": "edace33591894d86d9a4144466fb3606e538d3341030fe22f908551755120ea5"
+    },
+    {
+      "path": "Assets/MotionTennis/UI/TextMeshPro/Shaders/TMPro_Surface.cginc",
+      "bytes": 3515,
+      "sha256": "244b442520282a66363d121c8d2aeeb30bb1e72cbbadbf41ce68d9100322ade5"
+    },
+    {
+      "path": "Assets/MotionTennis/UI/TextMeshPro/Shaders/TMPro_Surface.cginc.meta",
+      "bytes": 204,
+      "sha256": "247746f3a4e39dd24d1ad99e4fae03ae8976586307948b2846529a876dcb0a63"
+    },
+    {
+      "path": "Assets/MotionTennis/UI/TextMeshPro/Shaders/TMPro.cginc",
+      "bytes": 2277,
+      "sha256": "14edb7d7b88caf2b82cae68200abe895e5b5b3474c3fffbf0e9b4b09a4e2467e"
+    },
+    {
+      "path": "Assets/MotionTennis/UI/TextMeshPro/Shaders/TMPro.cginc.meta",
+      "bytes": 215,
+      "sha256": "a9cf9d5431b809e36b8ffff4377b5ebda7d386a36d48838cd134bc09f3caec6c"
+    },
+    {
+      "path": "Assets/MotionTennis/UI/TextMeshPro/Sprites/EmojiOne Attribution.txt",
+      "bytes": 185,
+      "sha256": "4b65f8960e4f4c5c8b35fd139e369265e9bb45667fc16461b2ba01188d464d93"
+    },
+    {
+      "path": "Assets/MotionTennis/UI/TextMeshPro/Sprites/EmojiOne Attribution.txt.meta",
+      "bytes": 158,
+      "sha256": "9fffc8ac513116b8ac394d86d81ca9ac4ec52ee92c63c114d355808384ea16fc"
+    },
+    {
+      "path": "Assets/MotionTennis/UI/TextMeshPro/Sprites/EmojiOne.json",
+      "bytes": 3966,
+      "sha256": "b85c4b3001b6ba82d175f4cd5dab83da467bbc2527d3d447b66919d2d20c4faf"
+    },
+    {
+      "path": "Assets/MotionTennis/UI/TextMeshPro/Sprites/EmojiOne.json.meta",
+      "bytes": 177,
+      "sha256": "ac2c551b5bc7f7d636d54ded634dfc3493e249567283b2efc06d1299f9360061"
+    },
+    {
+      "path": "Assets/MotionTennis/UI/TextMeshPro/Sprites/EmojiOne.png",
+      "bytes": 112319,
+      "sha256": "a87b965a701de3dc31d7401e542b1fc946587f912c51d7a26e46ade9f098bd1a"
+    },
+    {
+      "path": "Assets/MotionTennis/UI/TextMeshPro/Sprites/EmojiOne.png.meta",
+      "bytes": 9784,
+      "sha256": "eb63c0321658b980b138ce5f675d44689b8c7144df43976931e132e7706d1e1a"
+    },
+    {
+      "path": "Assets/MotionTennis/UI/Theme/Courtside.asset",
+      "bytes": 1237,
+      "sha256": "b3fda23f2cd6039535477d14f8fbbcffb88723bfedd8f157276cab57c2185805"
+    },
+    {
+      "path": "Assets/MotionTennis/UI/Theme/Courtside.asset.meta",
+      "bytes": 189,
+      "sha256": "fdd53147d902661d0a9fd9c2cff50aaa5fcccbc7e3ee0d962577f34674f1ba2f"
+    },
+    {
+      "path": "Assets/Scenes/SampleScene.unity",
+      "bytes": 11413,
+      "sha256": "07fce8b04804ddccb3026db5b43d8dc41ba138e49d50d36a5c24877081eacdca"
+    },
+    {
+      "path": "Assets/Scenes/SampleScene.unity.meta",
+      "bytes": 155,
+      "sha256": "b5815a6b12afaf810577bc89041c4ce46516c7cd6609693f8db616f8e5584d80"
+    },
+    {
+      "path": "Assets/Settings/DefaultVolumeProfile.asset",
+      "bytes": 23987,
+      "sha256": "3a6f825e8d07fe8b9f3b52e7d4e2dfa0e22c555b22335adb19f0ecc66dfa38dd"
+    },
+    {
+      "path": "Assets/Settings/DefaultVolumeProfile.asset.meta",
+      "bytes": 189,
+      "sha256": "efbcb026cee6b8e32fdf27018c06b0515296a6ccbb43969e792fea270310700a"
+    },
+    {
+      "path": "Assets/Settings/Mobile_Renderer.asset",
+      "bytes": 1713,
+      "sha256": "aa93274c9521fa941170becec9e87c5fa36b8587eefd5eeb5c0eed0d1d4b1dbe"
+    },
+    {
+      "path": "Assets/Settings/Mobile_Renderer.asset.meta",
+      "bytes": 189,
+      "sha256": "a148ee2b4987b05b8ff7ae5f9bf84916184f77aefddc821dceb551f5a69f8179"
+    },
+    {
+      "path": "Assets/Settings/Mobile_RPAsset.asset",
+      "bytes": 4345,
+      "sha256": "077b30c366ee79c2b0906284297c3433c470b59a7bca563801901512d6cabf64"
+    },
+    {
+      "path": "Assets/Settings/Mobile_RPAsset.asset.meta",
+      "bytes": 189,
+      "sha256": "53ea46647712c615fd1a3f2e0dddfa8559eeedc649e9a1dbf93ff913de28544c"
+    },
+    {
+      "path": "Assets/Settings/PC_Renderer.asset",
+      "bytes": 3439,
+      "sha256": "3d0b01d8ded3327263b6690be128a3de58d17c514943ae42fe743a3e084a9c79"
+    },
+    {
+      "path": "Assets/Settings/PC_Renderer.asset.meta",
+      "bytes": 189,
+      "sha256": "b5df8ddb2708c6ed4c133a5ff9ee95a75cc20e4ee3ed6181366a61aedbaf31ec"
+    },
+    {
+      "path": "Assets/Settings/PC_RPAsset.asset",
+      "bytes": 4364,
+      "sha256": "bcef31006339d245d47d5e8ad208f9f34471618496d08e9f9d06e8d449c71d97"
+    },
+    {
+      "path": "Assets/Settings/PC_RPAsset.asset.meta",
+      "bytes": 189,
+      "sha256": "bb469b9b6f318e9e9bed29c3b2e73e79371c04743c6f95dd6603941f1cd3e53e"
+    },
+    {
+      "path": "Assets/Settings/SampleSceneProfile.asset",
+      "bytes": 3703,
+      "sha256": "a8677d4bac051d24caa11cd622e39f968155ee277bfce132274f1de225692fe9"
+    },
+    {
+      "path": "Assets/Settings/SampleSceneProfile.asset.meta",
+      "bytes": 182,
+      "sha256": "2e23abc214069f0adbf2b2207f1db54be7876629ec2a3681d0f4aa5b61622ef0"
+    },
+    {
+      "path": "Assets/Settings/UniversalRenderPipelineGlobalSettings.asset",
+      "bytes": 23251,
+      "sha256": "d59af9dabca5cfa1e402ba7c50c479d08152803ba993bc28ebc44265875cb8af"
+    },
+    {
+      "path": "Assets/Settings/UniversalRenderPipelineGlobalSettings.asset.meta",
+      "bytes": 189,
+      "sha256": "f61661d8bc8dbe531daf09f6211ef978c7ba145c9207c8e76524396ae0722d7c"
+    },
+    {
+      "path": "Assets/TutorialInfo/Icons.meta",
+      "bytes": 193,
+      "sha256": "546e7d7af6b4d5e17d284c8f1188d05472e681911b8359905ee9b9e20769a106"
+    },
+    {
+      "path": "Assets/TutorialInfo/Layout.wlt",
+      "bytes": 15479,
+      "sha256": "0a18bf035aa7ce914f19f7ce6b60a5a2d33e2371af6f492a8ea7a1bc78755b8b"
+    },
+    {
+      "path": "Assets/TutorialInfo/Layout.wlt.meta",
+      "bytes": 176,
+      "sha256": "b8745a251df078ffa75dbaac0c4c6debecb61ab306b5b119a490ce6c635a11d8"
+    },
+    {
+      "path": "Assets/TutorialInfo/Scripts.meta",
+      "bytes": 193,
+      "sha256": "930d0c8276cea1559a3e315f8500ea6ca8b58d980eee3b44aaa1d461742c47e0"
+    },
+    {
+      "path": "Assets/TutorialInfo/Icons/URP.png",
+      "bytes": 24069,
+      "sha256": "1d17a9ff3537859abe2c008603d29d90cf43191ae77aa386167cc65e53ba03d9"
+    },
+    {
+      "path": "Assets/TutorialInfo/Icons/URP.png.meta",
+      "bytes": 3156,
+      "sha256": "b330f1fcfc4e6ceccc95fc34a38434141603469b135633e1c4e8a03c19f9fdbc"
+    },
+    {
+      "path": "Assets/TutorialInfo/Scripts/Editor.meta",
+      "bytes": 193,
+      "sha256": "7036bdbc8af05799b5fd508484343b35c28a68b390198da4673d34357d7d667f"
+    },
+    {
+      "path": "Assets/TutorialInfo/Scripts/Readme.cs",
+      "bytes": 302,
+      "sha256": "c09c93844f93eb252a6fb39c222d169c63a63e96008fd040b9e7628c3e7ccc2e"
+    },
+    {
+      "path": "Assets/TutorialInfo/Scripts/Readme.cs.meta",
+      "bytes": 317,
+      "sha256": "80a3df9969fab6e656583ee9bbca884d0507e2b7de3417f6ea3118fba901cd60"
+    },
+    {
+      "path": "Assets/TutorialInfo/Scripts/Editor/ReadmeEditor.cs",
+      "bytes": 6677,
+      "sha256": "d2023934bc2be23af69cd930ade85eff41c5db0a6f6666b05324b975befdb5b5"
+    },
+    {
+      "path": "Assets/TutorialInfo/Scripts/Editor/ReadmeEditor.cs.meta",
+      "bytes": 264,
+      "sha256": "f59080b424c16fa13edd105bf006fdbad98c11fce0c921043e63c8877f144cd9"
+    },
+    {
+      "path": "Packages/manifest.json",
+      "bytes": 1915,
+      "sha256": "8b4f3cf6e0a28627558d65b20d05e2ae0290e4e4bca53943e8a51594fba93807"
+    },
+    {
+      "path": "Packages/packages-lock.json",
+      "bytes": 12401,
+      "sha256": "77e2149eab3358c739391d261d204304106bedc140e4003530eef9babe87018f"
+    },
+    {
+      "path": "ProjectSettings/AudioManager.asset",
+      "bytes": 413,
+      "sha256": "aeedeb3243f07b61dbbe854aa08b5ef6f0b5274dd9852ad9f6129dde3e105a31"
+    },
+    {
+      "path": "ProjectSettings/ClusterInputManager.asset",
+      "bytes": 114,
+      "sha256": "40e65dd214bf254955d2c8829ca8ce2130fd3510485560ce012e9a1ddd93e623"
+    },
+    {
+      "path": "ProjectSettings/DynamicsManager.asset",
+      "bytes": 1254,
+      "sha256": "b7c9a9dc08b98990109d4346f68745e15e238de400f96c583e53e1c83c743a78"
+    },
+    {
+      "path": "ProjectSettings/EditorBuildSettings.asset",
+      "bytes": 1377,
+      "sha256": "576f80856b87b8ab75e1fd50376901ee01548deda858f19f77d4bdafd43fb184"
+    },
+    {
+      "path": "ProjectSettings/EditorSettings.asset",
+      "bytes": 1585,
+      "sha256": "32d6a9be4c9aa9795a96bd951820a2d9be1bfefab82ed05a5db111af0863938f"
+    },
+    {
+      "path": "ProjectSettings/GraphicsSettings.asset",
+      "bytes": 2568,
+      "sha256": "9c1bb28a2aac0fee9d3cfd844f6f345fe573f18d35a5c9fd3048b9e9a066c4df"
+    },
+    {
+      "path": "ProjectSettings/InputManager.asset",
+      "bytes": 9731,
+      "sha256": "7a1bb836a1008d26d0860d143e9d9df7ca41731d30a72901b518063819c62df2"
+    },
+    {
+      "path": "ProjectSettings/MemorySettings.asset",
+      "bytes": 1192,
+      "sha256": "1e8379a461b10ae09f3f696911088c16875d63e87ed5f2d95df9e1892703f9fd"
+    },
+    {
+      "path": "ProjectSettings/MultiplayerManager.asset",
+      "bytes": 157,
+      "sha256": "aba89fd1a1ddad182727ad82727e536d27372e90328a8196da2a4560398983dd"
+    },
+    {
+      "path": "ProjectSettings/NavMeshAreas.asset",
+      "bytes": 1308,
+      "sha256": "80106cfa7e6181a1928b142c075f3e510d527441e3d79bc83590e4ac91e7cd66"
+    },
+    {
+      "path": "ProjectSettings/PackageManagerSettings.asset",
+      "bytes": 1003,
+      "sha256": "a7dabba589abe7fc2b45bd3d3fba3fe9be97043492703f716da2d9131c13a807"
+    },
+    {
+      "path": "ProjectSettings/Physics2DSettings.asset",
+      "bytes": 2028,
+      "sha256": "e3cbdbf0be15244b7b67d2f07bdb8e8981911c11a8c7fe8035f5261272fec658"
+    },
+    {
+      "path": "ProjectSettings/PresetManager.asset",
+      "bytes": 146,
+      "sha256": "29c125923fe6e29f90190d4fce1c82d660e7051546e2c9d02908d18c9cf2436c"
+    },
+    {
+      "path": "ProjectSettings/ProjectSettings.asset",
+      "bytes": 25200,
+      "sha256": "36cc23c2324ba57f93a94b9e6a20600ae0ad709aac4ac6b7877b035b93c0f0a2"
+    },
+    {
+      "path": "ProjectSettings/ProjectVersion.txt",
+      "bytes": 83,
+      "sha256": "d051963ba1e7b218237c753ef33fda6a57a437b78806b46d7ecef12c9e3af2db"
+    },
+    {
+      "path": "ProjectSettings/QualitySettings.asset",
+      "bytes": 3662,
+      "sha256": "6814d6cc3eb850dd7d2a069a8b17ba9f7591deba8b1758a855978bd9c8627643"
+    },
+    {
+      "path": "ProjectSettings/SceneTemplateSettings.json",
+      "bytes": 3535,
+      "sha256": "bb9098b3bfcde78d93e264b96f7b77b5430e64e8c57a7aad7f5a5d9c3945e16a"
+    },
+    {
+      "path": "ProjectSettings/ShaderGraphSettings.asset",
+      "bytes": 556,
+      "sha256": "cdba1e5d65bcf6e3269d76ed3e60b6c21f98322002996642c9d74f1eb89f6b91"
+    },
+    {
+      "path": "ProjectSettings/TagManager.asset",
+      "bytes": 657,
+      "sha256": "23fc56b484aa3d7edf5914cd3591f7a823ccef5e3f3496f8a51f30388ead63dc"
+    },
+    {
+      "path": "ProjectSettings/TimeManager.asset",
+      "bytes": 202,
+      "sha256": "1a83e54adbbda7c9f4851103a0c6ab7f6448a3343d4ea5b7620452fa08416ecd"
+    },
+    {
+      "path": "ProjectSettings/UnityConnectSettings.asset",
+      "bytes": 1063,
+      "sha256": "b7dd1e8290598f5ce86919ba1c98b42b766c8c42191a30fa2c4d12195c4ecd00"
+    },
+    {
+      "path": "ProjectSettings/URPProjectSettings.asset",
+      "bytes": 411,
+      "sha256": "596d5c8bf4f957b03684c949bebc252ae1918f25415a1147a00684c4b086efda"
+    },
+    {
+      "path": "ProjectSettings/VersionControlSettings.asset",
+      "bytes": 188,
+      "sha256": "e7bda45bf7a394745fee1316e6c71fa676004d591ad1f3aa247fd3e4ceb86071"
+    },
+    {
+      "path": "ProjectSettings/VFXManager.asset",
+      "bytes": 308,
+      "sha256": "f066c6483919961332415ee64204f74fe52f38c02e82892eb02b7a5b2e381f0e"
+    },
+    {
+      "path": "ProjectSettings/XRSettings.asset",
+      "bytes": 158,
+      "sha256": "edd2beb4a2e388312b4b7da241aa51070434005d82c59363f1237dd2e567585f"
+    },
+    {
+      "path": "Tools/PiMock/generate_contract.py",
+      "bytes": 4257,
+      "sha256": "a981976981c41bdaf1746429b51c6891d6e85f2ac8a0e6a3ea8bb0998a6204b1"
+    },
+    {
+      "path": "Tools/PiMock/legacy_tcp_mock.py",
+      "bytes": 33799,
+      "sha256": "70329125468483a7ff9db8369c56e095de34edac8ad407df65193e3627870908"
+    },
+    {
+      "path": "Tools/PiMock/motion_profiles.py",
+      "bytes": 7085,
+      "sha256": "8751adc9c651c5ad2738b0a88e22b891f95fb7930caf484b4268d11d955ef728"
+    },
+    {
+      "path": "Tools/PiMock/pi_mock.py",
+      "bytes": 13469,
+      "sha256": "b6c895c55bf989a386fbae258b5aba7d5f62add1b3d39446f0a14048f3f5d1f1"
+    },
+    {
+      "path": "Tools/PiMock/README.md",
+      "bytes": 18212,
+      "sha256": "0de4d1341c4f0b99bcb3c944d93ea95612397ff7531ae74859419e0766f289e3"
+    },
+    {
+      "path": "Tools/PiMock/test_motion_profiles.py",
+      "bytes": 6007,
+      "sha256": "7e3282dadc8328bfa28262ce5b88fcb021998119953f1a715ebfec74123f3376"
+    },
+    {
+      "path": "Tools/PiMock/test_physics_udp.py",
+      "bytes": 3081,
+      "sha256": "0a5d5e44f4d2e59a82faa75118de4f8739b5faec76ef29f13ae154909c0032e3"
+    },
+    {
+      "path": "Tools/PiMock/test_wire.py",
+      "bytes": 10558,
+      "sha256": "6a5d41eee5d51c775500640a2e1e2b5c3c8a5b9f14fa1f3580b9ca81dee53aca"
+    },
+    {
+      "path": "Tools/PiMock/wire.py",
+      "bytes": 7632,
+      "sha256": "935d84419484915879b4fcc2f8b327e1948716a7c5e01600f8a6b3e9a5d66ae2"
+    },
+    {
+      "path": "Tools/PiMock/write_unity_assets.py",
+      "bytes": 3574,
+      "sha256": "a86bed570e4ce317b5e776bc557bbe972a26bcb58bbad9a151c39c8aa8b231ea"
+    },
+    {
+      "path": "Tools/PiMock/Captures/.gitignore",
+      "bytes": 25,
+      "sha256": "aae815b9313ef60fb99d51bec324f3de1cea5256d6bbf58a660578b3e2d5815c"
+    },
+    {
+      "path": "Tools/PiMock/Captures/README.md",
+      "bytes": 2718,
+      "sha256": "8efe3951209be1500c0430aed925793653d2410cb7cdf1e7100c48c64a03429c"
+    },
+    {
+      "path": "Tools/PiMock/contract/examples.json",
+      "bytes": 27550,
+      "sha256": "a33fc2e5301b75b61c25ea54bb76ddac19da6f1d4d6660cf1ec816c707573cb6"
+    },
+    {
+      "path": "Tools/PiMock/contract/pi_unity_v04.proto",
+      "bytes": 14268,
+      "sha256": "bac3d664ccc2ee75218598775730097d48a3756b361335dcaee43f1581b8c62a"
+    },
+    {
+      "path": "Tools/PiMock/contract/pi-unity-v04-profile.json",
+      "bytes": 2562,
+      "sha256": "9e78877bcdd3c962f0be25421bed50d58ec0533512458df74da6ffe8d0c76e92"
+    },
+    {
+      "path": "Tools/PiMock/contract/schema.json",
+      "bytes": 28345,
+      "sha256": "17a977099d47660e23cba6dbbc522f1e45b55fc8d78ce55ed748463cfbff8939"
+    },
+    {
+      "path": "SourceAssets/MotionTennis/Characters/.gitignore",
+      "bytes": 48,
+      "sha256": "2e174617fda944858a783aa27cb8fd4341de4a2770b20b79388dbe4569ff22bb"
+    },
+    {
+      "path": "SourceAssets/MotionTennis/Characters/build_players.py",
+      "bytes": 29730,
+      "sha256": "fd2e545de81f24dd78309b82bf08d8a9ba0d435b7a8655d57a197b7089f1059b"
+    },
+    {
+      "path": "SourceAssets/MotionTennis/Characters/inspect_atlas_data.py",
+      "bytes": 1763,
+      "sha256": "e68a5b93751ac1f07814bb4ee0a3d2152fae40ec9d5254969cb66daf8bbd8ecb"
+    },
+    {
+      "path": "SourceAssets/MotionTennis/Characters/MotionTennisPlayers.blend",
+      "bytes": 2498350,
+      "sha256": "c282317aa6f85cd9c9900cf37ce0d0359f579215c40433461c23dac40576c80f"
+    },
+    {
+      "path": "SourceAssets/MotionTennis/Characters/player-motion-spec.json",
+      "bytes": 2947,
+      "sha256": "7dc5e789d6a4ba0007f29499238e01e96ab80bddac30c852127ad463e2e8de6a"
+    },
+    {
+      "path": "SourceAssets/MotionTennis/Characters/GeneratedExports/A1.fbx",
+      "bytes": 687756,
+      "sha256": "f5bb57d115903da29d0fa2cd3cf0b94eec504f74ae8bd926aaf404c058293a24"
+    },
+    {
+      "path": "SourceAssets/MotionTennis/Characters/GeneratedExports/A2.fbx",
+      "bytes": 701372,
+      "sha256": "a29f1077c2438e3b8d9419001323378eebfba6312e4bf9d2724f737368e1e86d"
+    },
+    {
+      "path": "SourceAssets/MotionTennis/Characters/GeneratedExports/B1.fbx",
+      "bytes": 721884,
+      "sha256": "6357ca79ecd236d33505c2a95a34773c39f7b3e28897cf1508342f879c6fe96d"
+    },
+    {
+      "path": "SourceAssets/MotionTennis/Characters/GeneratedExports/B2.fbx",
+      "bytes": 698012,
+      "sha256": "07bfac5f55e3c20ba7425b3cc26828951d25bfb01b36cea46548ad3234a5fcc6"
+    },
+    {
+      "path": "SourceAssets/MotionTennis/Characters/GeneratedExports/Base.fbx",
+      "bytes": 638172,
+      "sha256": "cec153ba9612ccc32ddae34693da1a6005b1895b62a8ccc4833ad7b467588ff9"
+    },
+    {
+      "path": "SourceAssets/MotionTennis/Characters/GeneratedExports/SeparateRacket.fbx",
+      "bytes": 93644,
+      "sha256": "c23f8df3315b2bf6999c17318b3b87fcd4310d52e9f70bca09a4b34eaf53f10b"
+    },
+    {
+      "path": "SourceAssets/MotionTennis/Equipment/.gitignore",
+      "bytes": 33,
+      "sha256": "f4ec151c763052261e02fdb3095c3e5d4f91997cc6d3c3e6d190f0913f628388"
+    },
+    {
+      "path": "SourceAssets/MotionTennis/Equipment/build_equipment.py",
+      "bytes": 12253,
+      "sha256": "41b22d18f94e6619ca63e17d64d198d9f06611a192345e6381d116bf6ecd02ba"
+    },
+    {
+      "path": "SourceAssets/MotionTennis/Equipment/MotionTennisEquipment.blend",
+      "bytes": 166387,
+      "sha256": "914bd43b65bd6a0e7463fe3a70b00f2b3d169629ebde9faf7142c47144c6f2cc"
+    },
+    {
+      "path": "SourceAssets/MotionTennis/Equipment/GeneratedExports/BallProxy.fbx",
+      "bytes": 36316,
+      "sha256": "45dc7630c516425bd07180b1cc014bb13cfb98540d23f4015a310b01f79cc968"
+    },
+    {
+      "path": "SourceAssets/MotionTennis/Equipment/GeneratedExports/RacketCoral.fbx",
+      "bytes": 71020,
+      "sha256": "af294368e17b20c147881b8119b41067466cbb7d2e9732a49b6d84f609bc9f8a"
+    },
+    {
+      "path": "SourceAssets/MotionTennis/Equipment/GeneratedExports/RacketProxy.fbx",
+      "bytes": 38204,
+      "sha256": "69dcf48ba8c3698e494b52161b32ae41baa150f3e69e87728b2ab02ad24fad0f"
+    },
+    {
+      "path": "SourceAssets/MotionTennis/Equipment/GeneratedExports/RacketTeal.fbx",
+      "bytes": 71324,
+      "sha256": "d81a013bbe60dd5ad0dc0a0f8a9ddde958e211f12cccbc68e745e9c06026b014"
+    },
+    {
+      "path": "SourceAssets/MotionTennis/Equipment/GeneratedExports/TennisBall.fbx",
+      "bytes": 54652,
+      "sha256": "418fc8deea79f14cc06bc09fb8f63d09b00088947b11fef0cd80c6ce141d5df2"
+    },
+    {
+      "path": "Design/Court-Art-Configuration.json",
+      "bytes": 546,
+      "sha256": "2073a383837ee24a2b4cc8406e68e1f664608756368651a711adbfa82cf04278"
+    },
+    {
+      "path": "Design/Court-Art-Handoff.md",
+      "bytes": 6439,
+      "sha256": "948ccf0448604f4f337e2a9d893079274fae8ea4d64bf55b8751aff2eabc992f"
+    },
+    {
+      "path": "Design/HUD-Handoff.md",
+      "bytes": 5371,
+      "sha256": "edc1ba24cb4cfd18c6b8934a6e0292833f06758942a23796c1bf8426079514dd"
+    },
+    {
+      "path": "Design/Lobby-Handoff.md",
+      "bytes": 8001,
+      "sha256": "74a199d30ef4d75c6b96d7d643e1d425e437fd82fa8357ce5bdab2edccf82cae"
+    },
+    {
+      "path": "Design/motion-tennis-design-tokens.json",
+      "bytes": 2114,
+      "sha256": "fd9fe32369ea013129ebb132a5058b6c843a10b320127950a6664a34fa6ae2d0"
+    },
+    {
+      "path": "Design/MotionTennis-Visual-Direction.md",
+      "bytes": 18460,
+      "sha256": "eebf19202be26e07a44108c9effd231d3b0239f0100b28b95294074009fdd3d1"
+    },
+    {
+      "path": "Design/Split-Screen-Handoff.md",
+      "bytes": 6512,
+      "sha256": "b1a2daa22e635cab760a712a316e51dd18185478028bcaedcb074f4024fec84e"
+    },
+    {
+      "path": "Design/Start-Interface-Handoff.md",
+      "bytes": 6179,
+      "sha256": "d54457502c0fbe510ae270ad5e582aa14f8fa3b4a426bfb6575f54b030b1ddf0"
+    },
+    {
+      "path": "Design/Unity-Presentation-Foundation-Handoff.md",
+      "bytes": 6425,
+      "sha256": "eb13e9265315962f6f95fea8894ca4d4a591d1a5a64223bea56ec3e132106327"
+    },
+    {
+      "path": "Design/Court-Previews/overhead-layout.png",
+      "bytes": 245653,
+      "sha256": "852a447e66da45d1d02d5833847340ff90b8613e64b84ac1011d2e080fcf9c7d"
+    },
+    {
+      "path": "Design/Court-Previews/team-a-1280x360.png",
+      "bytes": 201411,
+      "sha256": "9ec6b38fbec22a24e00c78877741a70a65c47d3fd989cebfec1c7100ee04eb85"
+    },
+    {
+      "path": "Design/Court-Previews/team-a-1920x540.png",
+      "bytes": 401849,
+      "sha256": "40dc9870481ff86992e757f00e6860dda62dc58def9b13f57f3c1e6ad1156079"
+    },
+    {
+      "path": "Design/Court-Previews/team-b-1280x360.png",
+      "bytes": 192877,
+      "sha256": "707450255f07b143b24c04dd768545225954082f24f797237464b23ca40f3e10"
+    },
+    {
+      "path": "Design/Court-Previews/team-b-1920x540.png",
+      "bytes": 383591,
+      "sha256": "075f0f73619e0c8c09e1f10afe9cf86dc0ce81d6ccbd0b993f5cc61e485869e7"
+    },
+    {
+      "path": "Design/Court-Previews/two-team-review-1920x1080.png",
+      "bytes": 785876,
+      "sha256": "a89e9640f980c5e728a592e74558d7bc6d070123a9e8338bca4e77d3a7bfd240"
+    },
+    {
+      "path": "Design/References/lobby.png",
+      "bytes": 57482,
+      "sha256": "9c2943f0006b5cd61ee74ffb4e951b0337563f3c1637ec82afd10f8b6ff26f04"
+    },
+    {
+      "path": "Design/References/match.png",
+      "bytes": 136423,
+      "sha256": "775ff8062a81e8b9e5cdd3b410c890644e3fac30a7c4319d10674e3fd2f77711"
+    },
+    {
+      "path": "Design/References/reconnect.png",
+      "bytes": 95157,
+      "sha256": "4917a7902de56cbc2f28f2d81a6fd169d830d2563fc1754b445abde5b96a0ea2"
+    },
+    {
+      "path": "Design/References/results.png",
+      "bytes": 44435,
+      "sha256": "dad8390e130045d6a7a0378a507ecab6318cff804000ba0d3ce8a8c7a7540bea"
+    },
+    {
+      "path": "Design/References/start.png",
+      "bytes": 98137,
+      "sha256": "80f3566984c32cccbe9b7f80256486de91a5ef5a683b9985b83b251281301fe9"
+    },
+    {
+      "path": "Design/SplitScreen-Previews/endchange-1280x720.png",
+      "bytes": 367003,
+      "sha256": "07f420b3b247d46e26790c9e6df5e3eae643bc0fad08b2caf601a9747d1a7ae6"
+    },
+    {
+      "path": "Design/SplitScreen-Previews/endchange-1920x1080.png",
+      "bytes": 671747,
+      "sha256": "0619aafd8a8f6addf6ab20a2751060ba9bf4a34968532d2cf4782a7a4584b494"
+    },
+    {
+      "path": "Design/SplitScreen-Previews/highball-1280x720.png",
+      "bytes": 339009,
+      "sha256": "753196ef729111bcb2054ce78d9fa6a0e1a0acb3de7c8c819d232eb8da2a6e73"
+    },
+    {
+      "path": "Design/SplitScreen-Previews/highball-1920x1080.png",
+      "bytes": 615253,
+      "sha256": "c182975030614b705f06c5b45cdcf6300c6e01f9d9e3eeeb5a85026d2ab9874a"
+    },
+    {
+      "path": "Design/SplitScreen-Previews/paused-1280x720.png",
+      "bytes": 364010,
+      "sha256": "cf59cec47fea8bfb9ccae2c9615a336b8850ea458137c89427554932f5775f26"
+    },
+    {
+      "path": "Design/SplitScreen-Previews/paused-1920x1080.png",
+      "bytes": 667076,
+      "sha256": "de7f67b16b6c22d8e177bda81f2d692d76303609d5cd9c105c4892a43cb403e1"
+    },
+    {
+      "path": "Design/SplitScreen-Previews/rally-1280x720.png",
+      "bytes": 362899,
+      "sha256": "a640303a9c28473500eb17d0a49b2a6c1e4fa439369b9715d967eb9d63543981"
+    },
+    {
+      "path": "Design/SplitScreen-Previews/rally-1920x1080.png",
+      "bytes": 665650,
+      "sha256": "bbe522293918e22164a7ca8a95168fb5a1b928e9c49ccb5344b776215eb5f8a3"
+    },
+    {
+      "path": "Design/SplitScreen-Previews/verification.json",
+      "bytes": 3849,
+      "sha256": "37f7b873bfcf8374cf575962c16b70b7ad3e87336dcb5dd67ff0201ac3502a55"
+    },
+    {
+      "path": "Design/Start-Previews/connected-unavailable-1280x720.png",
+      "bytes": 184651,
+      "sha256": "6a7287ff406d63f3705bf1056ce5a784bdfb0149ab921162b69ef673fc4a8ccf"
+    },
+    {
+      "path": "Design/Start-Previews/connected-unavailable-1920x1080.png",
+      "bytes": 322731,
+      "sha256": "15a1d26fb5f2183d9cc60b81f34c09325e9053cbde17d7b769278926928b1a0c"
+    },
+    {
+      "path": "Design/Start-Previews/how-to-play-1280x720.png",
+      "bytes": 212412,
+      "sha256": "3e901b5870eb7beab46a8ff9a022806ca25053236f3e1b48b903aedb9f5f0ccf"
+    },
+    {
+      "path": "Design/Start-Previews/how-to-play-1920x1080.png",
+      "bytes": 369677,
+      "sha256": "dbfcacbcf367ed1f7afd7da30a90c4201c81d70968302b18250828a888e04445"
+    },
+    {
+      "path": "Design/Start-Previews/keyboard-setup-1280x720.png",
+      "bytes": 192892,
+      "sha256": "80f13348629c6063ce967f93af243aef1084f51cbd47df531fdc85cc9e5e7e01"
+    },
+    {
+      "path": "Design/Start-Previews/keyboard-setup-1920x1080.png",
+      "bytes": 330948,
+      "sha256": "7f7ef77765836db61bd2b7c5cf3a3b3d35d10a2be5b04e0608aee1bb78c0bfa1"
+    },
+    {
+      "path": "Design/Start-Previews/lobby-1280x720.png",
+      "bytes": 89895,
+      "sha256": "4726d4d8fd3e8b8bc4fbdf904cf6dd43d340956b2331807f8e9aae0b77e0a48d"
+    },
+    {
+      "path": "Design/Start-Previews/lobby-1920x1080.png",
+      "bytes": 142569,
+      "sha256": "ef5a64e89eb23b07aab973ad9624a84539183246743a86c72d1e5daa94a09ace"
+    },
+    {
+      "path": "Design/Start-Previews/settings-1280x720.png",
+      "bytes": 165192,
+      "sha256": "c341ae6aea8c3edb1a0e2ca4f3f86d4cfb8edf5653336bee3b8103abf60c0208"
+    },
+    {
+      "path": "Design/Start-Previews/settings-1920x1080.png",
+      "bytes": 292620,
+      "sha256": "2b9d67ac8cd18a3c728bc6de369ff39d4fa51ca20e44a3cf5843e798e2ba794f"
+    },
+    {
+      "path": "Design/Start-Previews/start-1280x720.png",
+      "bytes": 301721,
+      "sha256": "6701e059d8fb8ccbf3f2ece347d36d5d695f6477e3d17d472cb063177e2cc42f"
+    },
+    {
+      "path": "Design/Start-Previews/start-1920x1080.png",
+      "bytes": 535663,
+      "sha256": "241286ca86f4446d5cb54accfabc84669bb2e8e6b83f8e1bba1c9b0d8ea3d13f"
+    },
+    {
+      "path": "Design/Start-Previews/verification.txt",
+      "bytes": 271,
+      "sha256": "b4e8e8f00e9949700fbb35a9f8df5decf1d40477b329b47b357fc5d32af09322"
+    },
+    {
+      "path": "MOTION_TENNIS_UNITY_PROMPTS.md",
+      "bytes": 37016,
+      "sha256": "af0220f8927a242860725a96ecb03dea3ab77fa507ffb2c37eb6915bda459841"
+    }
+  ]
+}

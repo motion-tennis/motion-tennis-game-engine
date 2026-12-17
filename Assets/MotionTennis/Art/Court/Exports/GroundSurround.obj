@@ -1,0 +1,18 @@
+# Motion Tennis editable venue art. RH Y-up, metres, reflected X, reversed face winding.
+mtllib SharedVenue.mtl
+o Ground_Surround_1
+v 18.5 -0.045 -24
+v 18.5 -0.045 24
+v -18.5 -0.045 24
+v -18.5 -0.045 -24
+vt 0 0
+vt 0 1
+vt 1 1
+vt 1 0
+vn 0 1 0
+vn 0 1 0
+vn 0 1 0
+vn 0 1 0
+usemtl Grass
+f 1/1/1 3/3/3 2/2/2
+f 1/1/1 4/4/4 3/3/3

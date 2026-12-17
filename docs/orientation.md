@@ -1,8 +1,16 @@
 # Game engine orientation
 
+**Current entry point, 2026-12-17:** the existing Unity game is now at this
+repository root. Open this folder in Unity Hub with the version in
+ProjectSettings/ProjectVersion.txt, then open MotionTennisPiMockCourt. See
+[Unity game startup](unity-game.md) and [the bounded import record](unity-game-import.md).
+The v0.3 storage/service design below is preserved as historical context for
+src/ and tests/. It does not override the user's imported Unity preview or the
+later Unity-authority decision. This import does not advance shared stages.
+
 [Repository home](../README.md) · [Local workflow](workflow.md) · [Current project status](https://github.com/motion-tennis/documentation/blob/main/docs/project-status.md) · [Shared stages](https://github.com/motion-tennis/documentation/blob/main/docs/project-stages.md)
 
-## Purpose and boundary
+## Historical state-store purpose and boundary
 
 This repository is the Windows committed-state service and separate Unity game client with C# for Motion Tennis. The intended game is four-human doubles with Pi-controlled automatic movement, human pose/IMU racket gestures and two elevated team views. The state service stores one versioned match; it does not calculate a competing result on the PC.
 
@@ -16,7 +24,7 @@ This repository is the Windows committed-state service and separate Unity game c
 
 Pi owns ball motion, avatar roots/headings, contact/rule decisions, serving and score changes. This service owns storage/versioning of accepted state. Unity owns presentation, including camera transforms and nonauthoritative interpolation; its physics must not advance authoritative state. GPU tracking is a separate repository/process on the same laptop.
 
-## What exists
+## Historical implementation baseline before the Unity import
 
 The repository contains documentation, a local Unity RTT diagnostic project and the S1 in-memory C# state-store library with host checks. It has no network state service, generated full-match codec, game renderer or measured game performance. Unity/C# is selected for the client and C# for the separate headless committed-state service under [ADR 0012](https://github.com/motion-tennis/documentation/blob/main/docs/adr/0012-unity-game-engine.md). The RTT diagnostic is not the game runtime. See the [S1 store handoff](s1-state-store.md) for exact evidence and limitations. The verified Unity Editor/LTS release, .NET/runtime target and game packages remain open until pinned.
 

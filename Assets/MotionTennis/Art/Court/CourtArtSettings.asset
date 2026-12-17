@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7324a3bf8656d2d4c8cdd138cea72687, type: 3}
+  m_Name: CourtArtSettings
+  m_EditorClassIdentifier: MotionTennis.Presentation::MotionTennis.Presentation.CourtArtSettings
+  Status: Proposed visual dimensions only. Not authoritative collision or tennis-rule
+    configuration.
+  CourtLength: 24
+  DoublesWidth: 11
+  SinglesWidth: 8.2
+  ServiceDistance: 6.4
+  LineWidth: 0.05
+  BaselineWidth: 0.08
+  CenterMarkLength: 0.15
+  NetSpan: 12.8
+  NetPostHeight: 1.07
+  NetCenterHeight: 0.92
+  NetTapeHeight: 0.055
+  RunoffWidth: 22
+  RunoffLength: 40
+  TriangleBudget: 60000

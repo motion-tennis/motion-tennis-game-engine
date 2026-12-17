@@ -1,0 +1,54 @@
+{
+  "name": "Motion Tennis Courtside",
+  "status": "proposed_design_reference",
+  "revision": 1,
+  "colors": {
+    "ink": "#142F3A",
+    "paper": "#F6F3EB",
+    "surface": "#FFFEFA",
+    "mutedInk": "#52636B",
+    "border": "#D5DBD6",
+    "teamA": "#37AAA5",
+    "teamAText": "#126B69",
+    "teamB": "#EE9C82",
+    "teamBText": "#98452F",
+    "ballAndPrimary": "#E0EF58",
+    "court": "#388F91",
+    "runoff": "#286E73",
+    "ready": "#1D7254",
+    "warning": "#F4C56A",
+    "error": "#AB393D"
+  },
+  "typography": {
+    "displayPreviewFamily": "Bahnschrift, sans-serif",
+    "uiPreviewFamily": "Segoe UI, sans-serif",
+    "unityFontAssetsIncluded": false,
+    "1920x1080": { "wordmark": 96, "title": 48, "body": 30, "player": 30, "points": 48, "support": 24, "details": 22 },
+    "1280x720": { "wordmark": 64, "title": 34, "body": 22, "player": 22, "points": 36, "support": 20, "details": 18 }
+  },
+  "layout": {
+    "referenceResolution": [1920, 1080],
+    "secondaryResolution": [1280, 720],
+    "spacingGrid": 8,
+    "cardRadius": 24,
+    "buttonRadius": 16,
+    "badgeRadius": 10,
+    "buttonHeight1080p": 72,
+    "buttonHeight720p": 56,
+    "safeArea1080p": { "horizontal": 48, "vertical": 36 },
+    "safeArea720p": { "horizontal": 32, "vertical": 24 },
+    "focusWidth": 3,
+    "focusOffset": 4,
+    "split": "horizontal",
+    "topViewport": "Team A",
+    "bottomViewport": "Team B"
+  },
+  "motion": { "controlMs": 140, "screenMs": 200, "reducedMotion": "immediate_or_short_opacity", "ordinaryHitCameraShake": false },
+  "previewInput": { "A1": "F", "A2": "G", "B1": "K", "B2": "L", "manualMovement": false },
+  "semanticStates": {
+    "ready": { "label": "Ready", "symbol": "check", "color": "ready" },
+    "waiting": { "label": "Waiting for Player", "symbol": "circle", "color": "mutedInk" },
+    "technicalFailure": { "label": "Connection interrupted", "symbol": "alert", "color": "error", "persistWhenDiagnosticsHidden": true }
+  },
+  "implementation": { "unityAssetsIncluded": false, "realControllerConnectionsIncluded": false, "authoritativeStateOwner": "Raspberry Pi", "localPreviewIsMock": true }
+}

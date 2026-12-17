@@ -1,0 +1,61 @@
+{
+  "profile_id": "pi-unity-body-local-v04-r1",
+  "status": "reviewable_interface_candidate_not_runtime_acceptance",
+  "version": {"major": 0, "minor": 4},
+  "authority": "unity_ball_avatars_rules_score_serve",
+  "pose_frame": "calibrated_player_reference_right_handed_metres",
+  "gesture_kinds": ["NONE", "TOSS", "OVERHEAD"],
+  "players": 4,
+  "maximum_wire_uint64": "72057594037927935",
+  "limits": {
+    "envelope_bytes": 8192,
+    "reason_utf8_bytes": 128,
+    "batch_inputs": 8,
+    "batch_per_controller": 2,
+    "data_outbound_frames": 4,
+    "control_outbound_frames": 16,
+    "controller_pending_inputs": 16,
+    "retained_batches": 512,
+    "retained_commands": 64,
+    "position_component_abs_m": 3.0,
+    "linear_speed_m_s": 100.0,
+    "angular_speed_rad_s": 100.0,
+    "quaternion_norm_error": 0.001,
+    "cue_duration_ms": 50
+  },
+  "ports": {"data_tcp_unity": 41010, "control_tcp_unity": 41041},
+  "framing": "uint32_big_endian_envelope_length_then_one_protobuf_envelope",
+  "rates": {"controller_input_hz": 200, "batch_release_us": 5000, "unity_physics_step_us": 5000, "render_target_hz": 60},
+  "timing_us": {
+    "heartbeat_interval": 250000,
+    "control_connection_expiry": 1000000,
+    "device_status_interval": 250000,
+    "camera_connection_expiry": 1000000,
+    "controller_local_expiry": 50000,
+    "maximum_imu_age": 30000,
+    "maximum_pose_age": 80000,
+    "maximum_pose_prediction": 50000,
+    "maximum_capture_alignment_error": 25000,
+    "maximum_serve_gesture_age": 250000,
+    "clock_map_refresh": 1000000,
+    "clock_map_maximum_age": 5000000,
+    "clock_map_maximum_uncertainty": 2000,
+    "dedup_retention": 2000000,
+    "command_retry": 250000,
+    "command_expiry": 1000000,
+    "data_frame_assembly_expiry": 50000,
+    "control_frame_assembly_expiry": 1000000
+  },
+  "racket_collision_half_extents_m": {"x": 0.13, "y": 0.17, "z": 0.01},
+  "channels": {
+    "control": ["hello", "hello_result", "match_setup", "command_result", "control_command", "clock_request", "clock_response", "clock_map", "heartbeat", "device_status", "protocol_error"],
+    "data": ["hello", "hello_result", "racket_batch", "result_batch", "protocol_error"]
+  },
+  "sender_roles": {
+    "hello": ["PI"], "hello_result": ["UNITY"],
+    "match_setup": ["UNITY"], "command_result": ["PI"], "control_command": ["UNITY"],
+    "clock_request": ["PI"], "clock_response": ["UNITY"], "clock_map": ["PI"],
+    "heartbeat": ["PI", "UNITY"], "device_status": ["PI"],
+    "racket_batch": ["PI"], "result_batch": ["UNITY"], "protocol_error": ["PI", "UNITY"]
+  }
+}

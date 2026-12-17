@@ -1,0 +1,5 @@
+{
+  "name": "MotionTennis.Presentation",
+  "rootNamespace": "MotionTennis.Presentation",
+  "references": ["Unity.InputSystem", "Unity.ugui", "Unity.TextMeshPro", "MotionTennis.Protocol.V04", "MotionTennis.PhysicsUdp"]
+}

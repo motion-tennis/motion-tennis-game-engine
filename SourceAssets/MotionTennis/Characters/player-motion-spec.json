@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "implementation": "Procedural Unity bone animation; not baked FBX animation clips",
+  "runtimeSource": "Assets/MotionTennis/Scripts/Art/PlayerMotionPresentation.cs",
+  "mathSource": "Assets/MotionTennis/Scripts/Art/PlayerMotionMath.cs",
+  "editableParameters": "Assets/MotionTennis/Art/Characters/Resources/MotionTennis/Players/PlayerMotionSettings.asset",
+  "meshAndSkinSource": "SourceAssets/MotionTennis/Characters/MotionTennisPlayers.blend",
+  "geometryExports": "Assets/MotionTennis/Art/Characters/Resources/MotionTennis/Players/{Base,A1,A2,B1,B2}.fbx",
+  "poseOwner": "PlayerMotionPresentation; Animator disabled once; root motion disabled",
+  "rootOwner": "SharedMatchWorld applies the shared snapshot; the pose driver writes only visual bones",
+  "states": ["Idle", "Starting", "Moving", "Stopping", "Forehand", "Backhand", "Overhead", "Toss", "Paused", "Review"],
+  "clock": "Cosmetic unscaled render time, delta capped at 0.1s, frozen for technical pause; never a contact clock",
+  "idle": {
+    "phase": "slot index * 1.73 seconds",
+    "breathing": "sin((clock + phase) * 2pi / BreathingPeriodSeconds)",
+    "weightShift": "WeightShiftM * sin(clock * 0.77 + phase); feet remain planted through two-bone IK",
+    "head": "product of slow sine waves plus limited look toward snapshot ball"
+  },
+  "locomotion": {
+    "velocity": "CourtSpace-converted shared snapshot velocity, exponential visual smoothing",
+    "footPhase": "left=0, right=0.5; cycle rate blends with normalized speed",
+    "stance": "fixed world target; earlier lift on excessive leg reach or body-centre crossing",
+    "swing": "smoothstep travel toward a velocity-predicted landing plus a short sine height arc",
+    "ik": "analytical two-bone legs; knee bend faces the body's anatomical front; foot orientation follows reference basis",
+    "floor": "flat court at snapshot avatar root height; no production collision/ground query"
+  },
+  "stroke": {
+    "durationParameter": "SwingSeconds",
+    "weights": "anticipation ends at 0.56; strike rises over 0.34..0.56; recovery over 0.66..1",
+    "limits": "restrained shoulder, torso, elbow and wrist rotations; selected hand socket follows its bones",
+    "source": "deduplicated local swing-attempt timestamp; toss/overhead metadata captured before simulator phase transition",
+    "authority": "none; an attempted visual swing is not a successful contact"
+  },
+  "sourceDataInspection": "A1 FBX all three LODs and shared PNG sampled with Blender; distinct skin/hair/team/shoe colors and nonempty UV0 confirmed in atlas-data-diagnosis.json",
+  "atlasTypeRepair": "Canonical character and equipment PNG metadata had TextureCube shape 2; corrected to Texture2D shape 1 with original GUIDs. Import callbacks enforce Texture2D. Unity reimport/render confirmation remains user-owned.",
+  "unityCompilationExecuted": false,
+  "unityTestsExecuted": false,
+  "cameraAndDeformationChecksExecuted": false
+}

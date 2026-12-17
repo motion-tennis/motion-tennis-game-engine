@@ -1,0 +1,6 @@
+{
+  "name": "MotionTennis.Protocol.V04",
+  "rootNamespace": "MotionTennis.Protocol.V04",
+  "noEngineReferences": true,
+  "references": []
+}

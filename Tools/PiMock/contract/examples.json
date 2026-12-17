@@ -1,0 +1,775 @@
+{
+  "hello": {
+    "envelope_bytes": 128,
+    "framed_hex": "0000008010041864221050505050505050505050505050505050280130c0843d3801421052525252525252525252525252525252a2014d08011220bac3d664ccc2ee75218598775730097d48a3756b361335dcaee43f1581b8c62a1a209e78877bcdd3c962f0be25421bed50d58ec0533512458df74da6ffe8d0c76e9220c80128b2c002",
+    "decoded": {
+      "minor": 4,
+      "sender_id": 100,
+      "sender_session_id": "UFBQUFBQUFBQUFBQUFBQUA==",
+      "message_seq": "1",
+      "sent_time_us": "1000000",
+      "clock_id": 1,
+      "run_id": "UlJSUlJSUlJSUlJSUlJSUg==",
+      "hello": {
+        "role": "ROLE_PI",
+        "schema_sha256": "usPWZMzC7nUhhZh3VzAJfUijdWs2EzXcruQ/FYG4xio=",
+        "profile_sha256": "nniHe83TyWLwviVCG+1Q1Y7AUzUSRY33Tab/6NDHbpI=",
+        "input_hz": 200,
+        "data_port": 41010
+      }
+    }
+  },
+  "hello_result": {
+    "envelope_bytes": 142,
+    "framed_hex": "0000008e100418c801221055555555555555555555555555555555280130c0843d38024210525252525252525252525252525252524a1047474747474747474747474747474747aa0148080120022a20bac3d664ccc2ee75218598775730097d48a3756b361335dcaee43f1581b8c62a32209e78877bcdd3c962f0be25421bed50d58ec0533512458df74da6ffe8d0c76e92",
+    "decoded": {
+      "minor": 4,
+      "sender_id": 200,
+      "sender_session_id": "VVVVVVVVVVVVVVVVVVVVVQ==",
+      "message_seq": "1",
+      "sent_time_us": "1000000",
+      "clock_id": 2,
+      "run_id": "UlJSUlJSUlJSUlJSUlJSUg==",
+      "game_session_id": "R0dHR0dHR0dHR0dHR0dHRw==",
+      "hello_result": {
+        "accepted": true,
+        "role": "ROLE_UNITY",
+        "schema_sha256": "usPWZMzC7nUhhZh3VzAJfUijdWs2EzXcruQ/FYG4xio=",
+        "profile_sha256": "nniHe83TyWLwviVCG+1Q1Y7AUzUSRY33Tab/6NDHbpI="
+      }
+    }
+  },
+  "match_setup": {
+    "envelope_bytes": 127,
+    "framed_hex": "0000007f100418c801221055555555555555555555555555555555280130c0843d38024210525252525252525252525252525252524a1047474747474747474747474747474747b20139080110011a31080110ad021a104343434343434343434343434343434322105454545454545454545454545454545428093001380140012001",
+    "decoded": {
+      "minor": 4,
+      "sender_id": 200,
+      "sender_session_id": "VVVVVVVVVVVVVVVVVVVVVQ==",
+      "message_seq": "1",
+      "sent_time_us": "1000000",
+      "clock_id": 2,
+      "run_id": "UlJSUlJSUlJSUlJSUlJSUg==",
+      "game_session_id": "R0dHR0dHR0dHR0dHR0dHRw==",
+      "match_setup": {
+        "command_id": "1",
+        "roster_revision": 1,
+        "players": [
+          {
+            "player_slot": 1,
+            "controller_id": 301,
+            "controller_session_id": "Q0NDQ0NDQ0NDQ0NDQ0NDQw==",
+            "tracking_session_id": "VFRUVFRUVFRUVFRUVFRUVA==",
+            "person_id": 9,
+            "association_version": 1,
+            "calibration_id": 1,
+            "hand": "HAND_RIGHT"
+          }
+        ],
+        "diagnostic_mode": true
+      }
+    }
+  },
+  "command_result": {
+    "envelope_bytes": 77,
+    "framed_hex": "0000004d10041864221050505050505050505050505050505050280130c0843d38014210525252525252525252525252525252524a1047474747474747474747474747474747ba01080801100118013001",
+    "decoded": {
+      "minor": 4,
+      "sender_id": 100,
+      "sender_session_id": "UFBQUFBQUFBQUFBQUFBQUA==",
+      "message_seq": "1",
+      "sent_time_us": "1000000",
+      "clock_id": 1,
+      "run_id": "UlJSUlJSUlJSUlJSUlJSUg==",
+      "game_session_id": "R0dHR0dHR0dHR0dHR0dHRw==",
+      "command_result": {
+        "command_id": "1",
+        "kind": "COMMAND_SETUP",
+        "accepted": true,
+        "roster_revision": 1
+      }
+    }
+  },
+  "control_command": {
+    "envelope_bytes": 76,
+    "framed_hex": "0000004c100418c801221055555555555555555555555555555555280130c0843d38024210525252525252525252525252525252524a1047474747474747474747474747474747c20106080210012001",
+    "decoded": {
+      "minor": 4,
+      "sender_id": 200,
+      "sender_session_id": "VVVVVVVVVVVVVVVVVVVVVQ==",
+      "message_seq": "1",
+      "sent_time_us": "1000000",
+      "clock_id": 2,
+      "run_id": "UlJSUlJSUlJSUlJSUlJSUg==",
+      "game_session_id": "R0dHR0dHR0dHR0dHR0dHRw==",
+      "control_command": {
+        "command_id": "2",
+        "operation": "CONTROL_PAUSE",
+        "expected_roster_revision": 1
+      }
+    }
+  },
+  "clock_request": {
+    "envelope_bytes": 75,
+    "framed_hex": "0000004b10041864221050505050505050505050505050505050280130c0843d38014210525252525252525252525252525252524a1047474747474747474747474747474747ca0106080110c0843d",
+    "decoded": {
+      "minor": 4,
+      "sender_id": 100,
+      "sender_session_id": "UFBQUFBQUFBQUFBQUFBQUA==",
+      "message_seq": "1",
+      "sent_time_us": "1000000",
+      "clock_id": 1,
+      "run_id": "UlJSUlJSUlJSUlJSUlJSUg==",
+      "game_session_id": "R0dHR0dHR0dHR0dHR0dHRw==",
+      "clock_request": {
+        "exchange_id": "1",
+        "pi_send_us": "1000000"
+      }
+    }
+  },
+  "clock_response": {
+    "envelope_bytes": 84,
+    "framed_hex": "00000054100418c801221055555555555555555555555555555555280130c0843d38024210525252525252525252525252525252524a1047474747474747474747474747474747d2010e080110c0843d18e0914320ea9143",
+    "decoded": {
+      "minor": 4,
+      "sender_id": 200,
+      "sender_session_id": "VVVVVVVVVVVVVVVVVVVVVQ==",
+      "message_seq": "1",
+      "sent_time_us": "1000000",
+      "clock_id": 2,
+      "run_id": "UlJSUlJSUlJSUlJSUlJSUg==",
+      "game_session_id": "R0dHR0dHR0dHR0dHR0dHRw==",
+      "clock_response": {
+        "exchange_id": "1",
+        "pi_send_us": "1000000",
+        "unity_receive_us": "1100000",
+        "unity_send_us": "1100010"
+      }
+    }
+  },
+  "clock_map": {
+    "envelope_bytes": 119,
+    "framed_hex": "0000007710041864221050505050505050505050505050505050280130c0843d38014210525252525252525252525252525252524a1047474747474747474747474747474747da01320801121055555555555555555555555555555555180220e0914328c0843d31000000000000f03f38f40340809bee0248904e",
+    "decoded": {
+      "minor": 4,
+      "sender_id": 100,
+      "sender_session_id": "UFBQUFBQUFBQUFBQUFBQUA==",
+      "message_seq": "1",
+      "sent_time_us": "1000000",
+      "clock_id": 1,
+      "run_id": "UlJSUlJSUlJSUlJSUlJSUg==",
+      "game_session_id": "R0dHR0dHR0dHR0dHR0dHRw==",
+      "clock_map": {
+        "mapping_id": "1",
+        "unity_session_id": "VVVVVVVVVVVVVVVVVVVVVQ==",
+        "unity_clock_id": 2,
+        "unity_anchor_us": "1100000",
+        "pi_anchor_us": "1000000",
+        "rate": 1.0,
+        "uncertainty_us": 500,
+        "valid_until_pi_us": "6000000",
+        "rate_uncertainty_ppb": 10000
+      }
+    }
+  },
+  "heartbeat": {
+    "envelope_bytes": 73,
+    "framed_hex": "0000004910041864221050505050505050505050505050505050280130c0843d38014210525252525252525252525252525252524a1047474747474747474747474747474747e2010408011003",
+    "decoded": {
+      "minor": 4,
+      "sender_id": 100,
+      "sender_session_id": "UFBQUFBQUFBQUFBQUFBQUA==",
+      "message_seq": "1",
+      "sent_time_us": "1000000",
+      "clock_id": 1,
+      "run_id": "UlJSUlJSUlJSUlJSUlJSUg==",
+      "game_session_id": "R0dHR0dHR0dHR0dHR0dHRw==",
+      "heartbeat": {
+        "heartbeat_seq": "1",
+        "state": "NODE_READY"
+      }
+    }
+  },
+  "device_status": {
+    "envelope_bytes": 149,
+    "framed_hex": "0000009510041864221050505050505050505050505050505050280130c0843d38014210525252525252525252525252525252524a1047474747474747474747474747474747ea01500801122508ad02121043434343434343434343434343434343180320c0843d2a0608011003180130011a230803121054545454545454545454545454545454180120a0e83b28b0b63c30013a01092001",
+    "decoded": {
+      "minor": 4,
+      "sender_id": 100,
+      "sender_session_id": "UFBQUFBQUFBQUFBQUFBQUA==",
+      "message_seq": "1",
+      "sent_time_us": "1000000",
+      "clock_id": 1,
+      "run_id": "UlJSUlJSUlJSUlJSUlJSUg==",
+      "game_session_id": "R0dHR0dHR0dHR0dHR0dHRw==",
+      "device_status": {
+        "roster_revision": 1,
+        "controllers": [
+          {
+            "controller_id": 301,
+            "controller_session_id": "Q0NDQ0NDQ0NDQ0NDQ0NDQw==",
+            "link_state": "NODE_READY",
+            "last_seen_pi_us": "1000000",
+            "health": {
+              "heartbeat_seq": "1",
+              "state": "NODE_READY",
+              "association_version": 1
+            },
+            "calibration_id": 1
+          }
+        ],
+        "camera": {
+          "state": "NODE_READY",
+          "tracking_session_id": "VFRUVFRUVFRUVFRUVFRUVA==",
+          "frame_id": "1",
+          "capture_pi_us": "980000",
+          "last_frame_received_pi_us": "990000",
+          "timing_valid": true,
+          "person_ids": [
+            9
+          ]
+        },
+        "ready_slot_mask": 1
+      }
+    }
+  },
+  "racket_batch": {
+    "envelope_bytes": 178,
+    "framed_hex": "000000b210041864221050505050505050505050505050505050280130c0843d38014210525252525252525252525252525252524a1047474747474747474747474747474747f2016d080110011a670a1708ad021210434343434343434343434343434343431801100118012001280130a0f73638b0b63c40a0e83b480150b8dd3c5801600268d00f72130a0a0dcdcc4c3e150000003f1205250000803f7a050d0000803f8201051d0000003f8801019001019a0100",
+    "decoded": {
+      "minor": 4,
+      "sender_id": 100,
+      "sender_session_id": "UFBQUFBQUFBQUFBQUFBQUA==",
+      "message_seq": "1",
+      "sent_time_us": "1000000",
+      "clock_id": 1,
+      "run_id": "UlJSUlJSUlJSUlJSUlJSUg==",
+      "game_session_id": "R0dHR0dHR0dHR0dHR0dHRw==",
+      "racket_batch": {
+        "batch_id": "1",
+        "roster_revision": 1,
+        "inputs": [
+          {
+            "transaction": {
+              "controller_id": 301,
+              "controller_session_id": "Q0NDQ0NDQ0NDQ0NDQ0NDQw==",
+              "request_seq": "1"
+            },
+            "sample_id": "1",
+            "player_slot": 1,
+            "association_version": 1,
+            "calibration_id": 1,
+            "t0_controller_us": "900000",
+            "imu_pi_us": "990000",
+            "pose_pi_us": "980000",
+            "pose_frame_id": "1",
+            "fusion_pi_us": "995000",
+            "controller_mapping_id": "1",
+            "tracking_mapping_id": "2",
+            "time_uncertainty_us": 2000,
+            "pose": {
+              "position_m": {
+                "x": 0.2,
+                "y": 0.5
+              },
+              "orientation": {
+                "w": 1.0
+              }
+            },
+            "linear_velocity_m_s": {
+              "x": 1.0
+            },
+            "angular_velocity_rad_s": {
+              "z": 0.5
+            },
+            "velocity_valid": true,
+            "quality": "QUALITY_VALID",
+            "serve": {}
+          }
+        ]
+      }
+    }
+  },
+  "result_batch": {
+    "envelope_bytes": 154,
+    "framed_hex": "0000009a100418c801221055555555555555555555555555555555280130c0843d38024210525252525252525252525252525252524a1047474747474747474747474747474747fa0154080110011a4e0a1708ad02121043434343434343434343434343434343180110011801200228c80130c0843d38014215080112050d0000803f1a051d0000803f25000020415a0d080110011d0000003f20142801",
+    "decoded": {
+      "minor": 4,
+      "sender_id": 200,
+      "sender_session_id": "VVVVVVVVVVVVVVVVVVVVVQ==",
+      "message_seq": "1",
+      "sent_time_us": "1000000",
+      "clock_id": 2,
+      "run_id": "UlJSUlJSUlJSUlJSUlJSUg==",
+      "game_session_id": "R0dHR0dHR0dHR0dHR0dHRw==",
+      "result_batch": {
+        "batch_id": "1",
+        "roster_revision": 1,
+        "results": [
+          {
+            "transaction": {
+              "controller_id": 301,
+              "controller_session_id": "Q0NDQ0NDQ0NDQ0NDQ0NDQw==",
+              "request_seq": "1"
+            },
+            "sample_id": "1",
+            "player_slot": 1,
+            "disposition": "INPUT_HIT",
+            "simulation_tick": "200",
+            "evaluated_pi_us": "1000000",
+            "unity_mapping_id": "1",
+            "contact": {
+              "contact_id": "1",
+              "world_position_m": {
+                "x": 1.0
+              },
+              "world_normal": {
+                "z": 1.0
+              },
+              "relative_speed_m_s": 10.0
+            },
+            "cue": {
+              "kind": "CUE_HIT",
+              "cue_id": "1",
+              "intensity": 0.5,
+              "duration_ms": 20,
+              "electrical_eligible": true
+            }
+          }
+        ]
+      }
+    }
+  },
+  "protocol_error": {
+    "envelope_bytes": 90,
+    "framed_hex": "0000005a10041864221050505050505050505050505050505050280130c0843d38014210525252525252525252525252525252524a1047474747474747474747474747474747820215080110051a0f496e76616c6964206d657373616765",
+    "decoded": {
+      "minor": 4,
+      "sender_id": 100,
+      "sender_session_id": "UFBQUFBQUFBQUFBQUFBQUA==",
+      "message_seq": "1",
+      "sent_time_us": "1000000",
+      "clock_id": 1,
+      "run_id": "UlJSUlJSUlJSUlJSUlJSUg==",
+      "game_session_id": "R0dHR0dHR0dHR0dHR0dHRw==",
+      "protocol_error": {
+        "offending_message_seq": "1",
+        "code": "ERROR_MESSAGE",
+        "reason": "Invalid message"
+      }
+    }
+  },
+  "racket_toss_example": {
+    "envelope_bytes": 186,
+    "framed_hex": "000000ba10041864221050505050505050505050505050505050280130c0843d38014210525252525252525252525252525252524a1047474747474747474747474747474747f20175080110011a6f0a1708ad021210434343434343434343434343434343431801100118012001280130a0f73638b0b63c40a0e83b480150b8dd3c5801600268d00f72130a0a0dcdcc4c3e150000003f1205250000803f7a050d0000803f8201051d0000003f8801019001019a01080801100118b0b63c",
+    "decoded": {
+      "minor": 4,
+      "sender_id": 100,
+      "sender_session_id": "UFBQUFBQUFBQUFBQUFBQUA==",
+      "message_seq": "1",
+      "sent_time_us": "1000000",
+      "clock_id": 1,
+      "run_id": "UlJSUlJSUlJSUlJSUlJSUg==",
+      "game_session_id": "R0dHR0dHR0dHR0dHR0dHRw==",
+      "racket_batch": {
+        "batch_id": "1",
+        "roster_revision": 1,
+        "inputs": [
+          {
+            "transaction": {
+              "controller_id": 301,
+              "controller_session_id": "Q0NDQ0NDQ0NDQ0NDQ0NDQw==",
+              "request_seq": "1"
+            },
+            "sample_id": "1",
+            "player_slot": 1,
+            "association_version": 1,
+            "calibration_id": 1,
+            "t0_controller_us": "900000",
+            "imu_pi_us": "990000",
+            "pose_pi_us": "980000",
+            "pose_frame_id": "1",
+            "fusion_pi_us": "995000",
+            "controller_mapping_id": "1",
+            "tracking_mapping_id": "2",
+            "time_uncertainty_us": 2000,
+            "pose": {
+              "position_m": {
+                "x": 0.2,
+                "y": 0.5
+              },
+              "orientation": {
+                "w": 1.0
+              }
+            },
+            "linear_velocity_m_s": {
+              "x": 1.0
+            },
+            "angular_velocity_rad_s": {
+              "z": 0.5
+            },
+            "velocity_valid": true,
+            "quality": "QUALITY_VALID",
+            "serve": {
+              "kind": "GESTURE_TOSS",
+              "gesture_id": "1",
+              "observed_pi_us": "990000"
+            }
+          }
+        ]
+      }
+    }
+  },
+  "ignored_serve_valid_pose_example": {
+    "envelope_bytes": 122,
+    "framed_hex": "0000007a100418c801221055555555555555555555555555555555280130c0843d38024210525252525252525252525252525252524a1047474747474747474747474747474747fa0134080110011a2e0a1708ad02121043434343434343434343434343434343180110011801200128c80130c0843d3801480150035a00",
+    "decoded": {
+      "minor": 4,
+      "sender_id": 200,
+      "sender_session_id": "VVVVVVVVVVVVVVVVVVVVVQ==",
+      "message_seq": "1",
+      "sent_time_us": "1000000",
+      "clock_id": 2,
+      "run_id": "UlJSUlJSUlJSUlJSUlJSUg==",
+      "game_session_id": "R0dHR0dHR0dHR0dHR0dHRw==",
+      "result_batch": {
+        "batch_id": "1",
+        "roster_revision": 1,
+        "results": [
+          {
+            "transaction": {
+              "controller_id": 301,
+              "controller_session_id": "Q0NDQ0NDQ0NDQ0NDQ0NDQw==",
+              "request_seq": "1"
+            },
+            "sample_id": "1",
+            "player_slot": 1,
+            "disposition": "INPUT_NO_CONTACT",
+            "simulation_tick": "200",
+            "evaluated_pi_us": "1000000",
+            "unity_mapping_id": "1",
+            "gesture_id": "1",
+            "serve_disposition": "SERVE_IGNORED_PHASE",
+            "cue": {}
+          }
+        ]
+      }
+    }
+  },
+  "eight_input_example": {
+    "envelope_bytes": 914,
+    "framed_hex": "0000039210041864221050505050505050505050505050505050280130c0843d38014210525252525252525252525252525252524a1047474747474747474747474747474747f201cc06080110011a670a1708ad021210414141414141414141414141414141411801100118012001280130a0f73638b0b63c40a0e83b480150b8dd3c5801600268d00f72130a0a0dcdcc4c3e150000003f1205250000803f7a050d0000803f8201051d0000003f8801019001019a01001a670a1708ad021210414141414141414141414141414141411802100218012001280130a0f73638b0b63c40a0e83b480150b8dd3c5801600268d00f72130a0a0dcdcc4c3e150000003f1205250000803f7a050d0000803f8201051d0000003f8801019001019a01001a670a1708ae021210424242424242424242424242424242421801100118022001280130a0f73638b0b63c40a0e83b480150b8dd3c5801600268d00f72130a0a0dcdcc4c3e150000003f1205250000803f7a050d0000803f8201051d0000003f8801019001019a01001a670a1708ae021210424242424242424242424242424242421802100218022001280130a0f73638b0b63c40a0e83b480150b8dd3c5801600268d00f72130a0a0dcdcc4c3e150000003f1205250000803f7a050d0000803f8201051d0000003f8801019001019a01001a670a1708af021210434343434343434343434343434343431801100118032001280130a0f73638b0b63c40a0e83b480150b8dd3c5801600268d00f72130a0a0dcdcc4c3e150000003f1205250000803f7a050d0000803f8201051d0000003f8801019001019a01001a670a1708af021210434343434343434343434343434343431802100218032001280130a0f73638b0b63c40a0e83b480150b8dd3c5801600268d00f72130a0a0dcdcc4c3e150000003f1205250000803f7a050d0000803f8201051d0000003f8801019001019a01001a670a1708b0021210444444444444444444444444444444441801100118042001280130a0f73638b0b63c40a0e83b480150b8dd3c5801600268d00f72130a0a0dcdcc4c3e150000003f1205250000803f7a050d0000803f8201051d0000003f8801019001019a01001a670a1708b0021210444444444444444444444444444444441802100218042001280130a0f73638b0b63c40a0e83b480150b8dd3c5801600268d00f72130a0a0dcdcc4c3e150000003f1205250000803f7a050d0000803f8201051d0000003f8801019001019a0100",
+    "decoded": {
+      "minor": 4,
+      "sender_id": 100,
+      "sender_session_id": "UFBQUFBQUFBQUFBQUFBQUA==",
+      "message_seq": "1",
+      "sent_time_us": "1000000",
+      "clock_id": 1,
+      "run_id": "UlJSUlJSUlJSUlJSUlJSUg==",
+      "game_session_id": "R0dHR0dHR0dHR0dHR0dHRw==",
+      "racket_batch": {
+        "batch_id": "1",
+        "roster_revision": 1,
+        "inputs": [
+          {
+            "transaction": {
+              "controller_id": 301,
+              "controller_session_id": "QUFBQUFBQUFBQUFBQUFBQQ==",
+              "request_seq": "1"
+            },
+            "sample_id": "1",
+            "player_slot": 1,
+            "association_version": 1,
+            "calibration_id": 1,
+            "t0_controller_us": "900000",
+            "imu_pi_us": "990000",
+            "pose_pi_us": "980000",
+            "pose_frame_id": "1",
+            "fusion_pi_us": "995000",
+            "controller_mapping_id": "1",
+            "tracking_mapping_id": "2",
+            "time_uncertainty_us": 2000,
+            "pose": {
+              "position_m": {
+                "x": 0.2,
+                "y": 0.5
+              },
+              "orientation": {
+                "w": 1.0
+              }
+            },
+            "linear_velocity_m_s": {
+              "x": 1.0
+            },
+            "angular_velocity_rad_s": {
+              "z": 0.5
+            },
+            "velocity_valid": true,
+            "quality": "QUALITY_VALID",
+            "serve": {}
+          },
+          {
+            "transaction": {
+              "controller_id": 301,
+              "controller_session_id": "QUFBQUFBQUFBQUFBQUFBQQ==",
+              "request_seq": "2"
+            },
+            "sample_id": "2",
+            "player_slot": 1,
+            "association_version": 1,
+            "calibration_id": 1,
+            "t0_controller_us": "900000",
+            "imu_pi_us": "990000",
+            "pose_pi_us": "980000",
+            "pose_frame_id": "1",
+            "fusion_pi_us": "995000",
+            "controller_mapping_id": "1",
+            "tracking_mapping_id": "2",
+            "time_uncertainty_us": 2000,
+            "pose": {
+              "position_m": {
+                "x": 0.2,
+                "y": 0.5
+              },
+              "orientation": {
+                "w": 1.0
+              }
+            },
+            "linear_velocity_m_s": {
+              "x": 1.0
+            },
+            "angular_velocity_rad_s": {
+              "z": 0.5
+            },
+            "velocity_valid": true,
+            "quality": "QUALITY_VALID",
+            "serve": {}
+          },
+          {
+            "transaction": {
+              "controller_id": 302,
+              "controller_session_id": "QkJCQkJCQkJCQkJCQkJCQg==",
+              "request_seq": "1"
+            },
+            "sample_id": "1",
+            "player_slot": 2,
+            "association_version": 1,
+            "calibration_id": 1,
+            "t0_controller_us": "900000",
+            "imu_pi_us": "990000",
+            "pose_pi_us": "980000",
+            "pose_frame_id": "1",
+            "fusion_pi_us": "995000",
+            "controller_mapping_id": "1",
+            "tracking_mapping_id": "2",
+            "time_uncertainty_us": 2000,
+            "pose": {
+              "position_m": {
+                "x": 0.2,
+                "y": 0.5
+              },
+              "orientation": {
+                "w": 1.0
+              }
+            },
+            "linear_velocity_m_s": {
+              "x": 1.0
+            },
+            "angular_velocity_rad_s": {
+              "z": 0.5
+            },
+            "velocity_valid": true,
+            "quality": "QUALITY_VALID",
+            "serve": {}
+          },
+          {
+            "transaction": {
+              "controller_id": 302,
+              "controller_session_id": "QkJCQkJCQkJCQkJCQkJCQg==",
+              "request_seq": "2"
+            },
+            "sample_id": "2",
+            "player_slot": 2,
+            "association_version": 1,
+            "calibration_id": 1,
+            "t0_controller_us": "900000",
+            "imu_pi_us": "990000",
+            "pose_pi_us": "980000",
+            "pose_frame_id": "1",
+            "fusion_pi_us": "995000",
+            "controller_mapping_id": "1",
+            "tracking_mapping_id": "2",
+            "time_uncertainty_us": 2000,
+            "pose": {
+              "position_m": {
+                "x": 0.2,
+                "y": 0.5
+              },
+              "orientation": {
+                "w": 1.0
+              }
+            },
+            "linear_velocity_m_s": {
+              "x": 1.0
+            },
+            "angular_velocity_rad_s": {
+              "z": 0.5
+            },
+            "velocity_valid": true,
+            "quality": "QUALITY_VALID",
+            "serve": {}
+          },
+          {
+            "transaction": {
+              "controller_id": 303,
+              "controller_session_id": "Q0NDQ0NDQ0NDQ0NDQ0NDQw==",
+              "request_seq": "1"
+            },
+            "sample_id": "1",
+            "player_slot": 3,
+            "association_version": 1,
+            "calibration_id": 1,
+            "t0_controller_us": "900000",
+            "imu_pi_us": "990000",
+            "pose_pi_us": "980000",
+            "pose_frame_id": "1",
+            "fusion_pi_us": "995000",
+            "controller_mapping_id": "1",
+            "tracking_mapping_id": "2",
+            "time_uncertainty_us": 2000,
+            "pose": {
+              "position_m": {
+                "x": 0.2,
+                "y": 0.5
+              },
+              "orientation": {
+                "w": 1.0
+              }
+            },
+            "linear_velocity_m_s": {
+              "x": 1.0
+            },
+            "angular_velocity_rad_s": {
+              "z": 0.5
+            },
+            "velocity_valid": true,
+            "quality": "QUALITY_VALID",
+            "serve": {}
+          },
+          {
+            "transaction": {
+              "controller_id": 303,
+              "controller_session_id": "Q0NDQ0NDQ0NDQ0NDQ0NDQw==",
+              "request_seq": "2"
+            },
+            "sample_id": "2",
+            "player_slot": 3,
+            "association_version": 1,
+            "calibration_id": 1,
+            "t0_controller_us": "900000",
+            "imu_pi_us": "990000",
+            "pose_pi_us": "980000",
+            "pose_frame_id": "1",
+            "fusion_pi_us": "995000",
+            "controller_mapping_id": "1",
+            "tracking_mapping_id": "2",
+            "time_uncertainty_us": 2000,
+            "pose": {
+              "position_m": {
+                "x": 0.2,
+                "y": 0.5
+              },
+              "orientation": {
+                "w": 1.0
+              }
+            },
+            "linear_velocity_m_s": {
+              "x": 1.0
+            },
+            "angular_velocity_rad_s": {
+              "z": 0.5
+            },
+            "velocity_valid": true,
+            "quality": "QUALITY_VALID",
+            "serve": {}
+          },
+          {
+            "transaction": {
+              "controller_id": 304,
+              "controller_session_id": "RERERERERERERERERERERA==",
+              "request_seq": "1"
+            },
+            "sample_id": "1",
+            "player_slot": 4,
+            "association_version": 1,
+            "calibration_id": 1,
+            "t0_controller_us": "900000",
+            "imu_pi_us": "990000",
+            "pose_pi_us": "980000",
+            "pose_frame_id": "1",
+            "fusion_pi_us": "995000",
+            "controller_mapping_id": "1",
+            "tracking_mapping_id": "2",
+            "time_uncertainty_us": 2000,
+            "pose": {
+              "position_m": {
+                "x": 0.2,
+                "y": 0.5
+              },
+              "orientation": {
+                "w": 1.0
+              }
+            },
+            "linear_velocity_m_s": {
+              "x": 1.0
+            },
+            "angular_velocity_rad_s": {
+              "z": 0.5
+            },
+            "velocity_valid": true,
+            "quality": "QUALITY_VALID",
+            "serve": {}
+          },
+          {
+            "transaction": {
+              "controller_id": 304,
+              "controller_session_id": "RERERERERERERERERERERA==",
+              "request_seq": "2"
+            },
+            "sample_id": "2",
+            "player_slot": 4,
+            "association_version": 1,
+            "calibration_id": 1,
+            "t0_controller_us": "900000",
+            "imu_pi_us": "990000",
+            "pose_pi_us": "980000",
+            "pose_frame_id": "1",
+            "fusion_pi_us": "995000",
+            "controller_mapping_id": "1",
+            "tracking_mapping_id": "2",
+            "time_uncertainty_us": 2000,
+            "pose": {
+              "position_m": {
+                "x": 0.2,
+                "y": 0.5
+              },
+              "orientation": {
+                "w": 1.0
+              }
+            },
+            "linear_velocity_m_s": {
+              "x": 1.0
+            },
+            "angular_velocity_rad_s": {
+              "z": 0.5
+            },
+            "velocity_valid": true,
+            "quality": "QUALITY_VALID",
+            "serve": {}
+          }
+        ]
+      }
+    }
+  }
+}

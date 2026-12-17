@@ -1,0 +1,10 @@
+# Right-handed, Y-up, metre OBJ. Unity asset +X is exported as -X.
+o AxisProbe
+v 0 0 0
+v -1 0 0
+v 0 2 0
+v 0 0 3
+f 1 3 2
+f 1 2 4
+f 1 4 3
+f 2 3 4

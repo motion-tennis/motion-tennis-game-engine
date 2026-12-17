@@ -1,0 +1,4 @@
+Unity 6000.2.0f1 / URP 17.2.0
+12 real UI renders at 1920x1080 and 1280x720.
+Checked active first-use text bounds/overflow, all menu controls, Local Preview lobby and absent connected provider.
+Static court background is a render of the delivered court, not a live match.

@@ -1,0 +1,6 @@
+{
+  "name": "MotionTennis.Presentation.Editor",
+  "rootNamespace": "MotionTennis.Presentation.Editor",
+  "references": ["MotionTennis.Presentation", "MotionTennis.Protocol.V04", "Unity.InputSystem", "Unity.ugui", "Unity.TextMeshPro", "Unity.RenderPipelines.Universal.Runtime"],
+  "includePlatforms": ["Editor"]
+}

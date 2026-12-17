@@ -1,0 +1,5 @@
+{
+  "name": "MotionTennis.Presentation.PlayTests",
+  "references": ["MotionTennis.Presentation", "Unity.InputSystem", "Unity.ugui", "Unity.TextMeshPro"],
+  "optionalUnityReferences": ["TestAssemblies"]
+}

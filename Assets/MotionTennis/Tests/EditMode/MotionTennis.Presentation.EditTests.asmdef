@@ -1,0 +1,6 @@
+{
+  "name": "MotionTennis.Presentation.EditTests",
+  "references": ["MotionTennis.Presentation", "MotionTennis.Presentation.Editor", "MotionTennis.Protocol.V04", "MotionTennis.PhysicsUdp"],
+  "includePlatforms": ["Editor"],
+  "optionalUnityReferences": ["TestAssemblies"]
+}

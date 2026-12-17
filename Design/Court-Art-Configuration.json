@@ -1,0 +1,17 @@
+{
+    "status": "proposed_visual_only_not_physics",
+    "units": "metres",
+    "courtLength": 24.0,
+    "doublesWidth": 11.0,
+    "singlesWidth": 8.199999809265137,
+    "serviceDistance": 6.400000095367432,
+    "lineWidth": 0.05000000074505806,
+    "baselineWidth": 0.07999999821186066,
+    "centerMarkLength": 0.15000000596046449,
+    "netSpan": 12.800000190734864,
+    "netPostHeight": 1.0700000524520875,
+    "netCenterHeight": 0.9200000166893005,
+    "netTapeHeight": 0.054999999701976779,
+    "runoffWidth": 22.0,
+    "runoffLength": 40.0
+}

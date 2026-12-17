@@ -1,5 +1,12 @@
 # Game engine staged workflow
 
+**Unity import exception, 2026-12-17:** the user authorized integrating the
+already implemented Unity game into this repository. The task is recorded in
+[Unity game import](unity-game-import.md), with startup in [Unity game](unity-game.md).
+The table below describes the historical state-store plan; its Pi-owned ball
+wording is not the authority of the imported Unity/Pi UDP preview. The central
+stage remains S1; no multiplayer/hardware/timing acceptance is asserted.
+
 [Repository home](../README.md) · [Orientation](orientation.md) · [Project status](https://github.com/motion-tennis/documentation/blob/main/docs/project-status.md) · [Canonical stages and gates](https://github.com/motion-tennis/documentation/blob/main/docs/project-stages.md) · [Shared task and handoff process](https://github.com/motion-tennis/documentation/blob/main/docs/contribution-workflow.md)
 
 The central project status determines what is active. This table translates the shared stages into local work; it is not a separate schedule, acceptance record or instruction to implement every row. A completed task does not open the next stage.
